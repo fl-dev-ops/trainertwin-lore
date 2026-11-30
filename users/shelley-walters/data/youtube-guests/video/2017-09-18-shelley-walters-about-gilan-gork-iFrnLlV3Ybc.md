@@ -12,7 +12,7 @@ model: universal-3-5-pro
 transcript: true
 speaker_count: 1
 speakers:
-  speaker_1: null
+  speaker_1: 'Shelley Walters'
 ---
 
 speaker_1: In the speaking industry theres no shortage of people wholl tell you that theyre great speakers Theyll tell you that theyre thought leaders and they will tell you that theyre influencers What makes Gilan Gork remarkable and unique is that he lives it Gilan has had an enormous influence on me Hes made me a better speaker Hes influenced my ability to sell and hes done that not only through the content that he delivers but really through the person that he is When you bring him into your organization you can expect that people will be influenced not only by the key messages that he brings in such a relevant and entertaining entertaining way but also because of the character that he is You can rely on Gilan to bring you a session that is going to be hugely entertaining but also informative and youll know that your audience members will be not only inspired and who doesnt like to be inspired but theyll be challenged and equipped You cannot go wrong booking Gilan Gork for your next event
