@@ -6,7 +6,7 @@
       "aliases": [
         "sales coaching"
       ],
-      "count": 24
+      "count": 22
     },
     "sales-training": {
       "id": "sales-training",
@@ -14,23 +14,21 @@
       "aliases": [
         "sales training"
       ],
-      "count": 17
-    },
-    "course-description": {
-      "id": "course-description",
-      "preferred": "course description",
-      "aliases": [
-        "course description",
-        "course introduction",
-        "course overview"
-      ],
-      "count": 11
+      "count": 18
     },
     "keynote-speaking": {
       "id": "keynote-speaking",
       "preferred": "keynote speaking",
       "aliases": [
         "keynote speaking"
+      ],
+      "count": 8
+    },
+    "course-description": {
+      "id": "course-description",
+      "preferred": "course description",
+      "aliases": [
+        "course description"
       ],
       "count": 8
     },
@@ -63,6 +61,15 @@
       "preferred": "content marketing course",
       "aliases": [
         "content marketing course"
+      ],
+      "count": 3
+    },
+    "course-overview": {
+      "id": "course-overview",
+      "preferred": "course overview",
+      "aliases": [
+        "course introduction",
+        "course overview"
       ],
       "count": 3
     },
@@ -531,67 +538,11 @@
       ],
       "count": 1
     },
-    "event-booking": {
-      "id": "event-booking",
-      "preferred": "event booking",
-      "aliases": [
-        "event booking"
-      ],
-      "count": 1
-    },
     "pipeline-inspection": {
       "id": "pipeline-inspection",
       "preferred": "pipeline inspection",
       "aliases": [
         "pipeline inspection"
-      ],
-      "count": 1
-    },
-    "sales-team-management": {
-      "id": "sales-team-management",
-      "preferred": "sales team management",
-      "aliases": [
-        "sales team management"
-      ],
-      "count": 1
-    },
-    "event-management": {
-      "id": "event-management",
-      "preferred": "event management",
-      "aliases": [
-        "event management"
-      ],
-      "count": 1
-    },
-    "sales-manager-enablement": {
-      "id": "sales-manager-enablement",
-      "preferred": "sales manager enablement",
-      "aliases": [
-        "sales manager enablement"
-      ],
-      "count": 1
-    },
-    "leadership-development": {
-      "id": "leadership-development",
-      "preferred": "leadership development",
-      "aliases": [
-        "leadership development"
-      ],
-      "count": 1
-    },
-    "needs-discovery": {
-      "id": "needs-discovery",
-      "preferred": "needs discovery",
-      "aliases": [
-        "needs discovery"
-      ],
-      "count": 1
-    },
-    "peer-performance-feedback": {
-      "id": "peer-performance-feedback",
-      "preferred": "peer performance feedback",
-      "aliases": [
-        "peer performance feedback"
       ],
       "count": 1
     },
@@ -626,6 +577,54 @@
         "rapid-fire interview"
       ],
       "count": 1
+    },
+    "interview": {
+      "id": "interview",
+      "preferred": "interview",
+      "aliases": [
+        "interview"
+      ],
+      "count": 1
+    },
+    "event-operations": {
+      "id": "event-operations",
+      "preferred": "event operations",
+      "aliases": [
+        "event operations"
+      ],
+      "count": 1
+    },
+    "account-nurturing": {
+      "id": "account-nurturing",
+      "preferred": "account nurturing",
+      "aliases": [
+        "account nurturing"
+      ],
+      "count": 1
+    },
+    "sales-discovery": {
+      "id": "sales-discovery",
+      "preferred": "sales discovery",
+      "aliases": [
+        "sales discovery"
+      ],
+      "count": 1
+    },
+    "masterminds": {
+      "id": "masterminds",
+      "preferred": "masterminds",
+      "aliases": [
+        "masterminds"
+      ],
+      "count": 1
+    },
+    "post-call-debrief": {
+      "id": "post-call-debrief",
+      "preferred": "post-call debrief",
+      "aliases": [
+        "post-call debrief"
+      ],
+      "count": 1
     }
   },
   "situation": {
@@ -633,10 +632,9 @@
       "id": "leading-through-chaos",
       "preferred": "leading through chaos",
       "aliases": [
-        "leadership under pressure",
         "leading through chaos"
       ],
-      "count": 4
+      "count": 3
     },
     "power-outages-disrupting-sales-work": {
       "id": "power-outages-disrupting-sales-work",
@@ -764,6 +762,14 @@
       "preferred": "working through a long weekend on an international rollout",
       "aliases": [
         "working through a long weekend on an international rollout"
+      ],
+      "count": 1
+    },
+    "leadership-under-pressure": {
+      "id": "leadership-under-pressure",
+      "preferred": "leadership under pressure",
+      "aliases": [
+        "leadership under pressure"
       ],
       "count": 1
     },
@@ -1071,142 +1077,6 @@
       ],
       "count": 1
     },
-    "competing-against-commoditized-pricing": {
-      "id": "competing-against-commoditized-pricing",
-      "preferred": "competing against commoditized pricing",
-      "aliases": [
-        "competing against commoditized pricing"
-      ],
-      "count": 1
-    },
-    "client-directs-questions-to-male-colleagues": {
-      "id": "client-directs-questions-to-male-colleagues",
-      "preferred": "client directs questions to male colleagues",
-      "aliases": [
-        "client directs questions to male colleagues"
-      ],
-      "count": 1
-    },
-    "eroding-commission-structures-demoralizing-top-reps": {
-      "id": "eroding-commission-structures-demoralizing-top-reps",
-      "preferred": "eroding commission structures demoralizing top reps",
-      "aliases": [
-        "eroding commission structures demoralizing top reps"
-      ],
-      "count": 1
-    },
-    "finance-challenges-sales-headcount-and-cost": {
-      "id": "finance-challenges-sales-headcount-and-cost",
-      "preferred": "finance challenges sales headcount and cost",
-      "aliases": [
-        "finance challenges sales headcount and cost"
-      ],
-      "count": 1
-    },
-    "long-multi-year-contract-sales-cycles": {
-      "id": "long-multi-year-contract-sales-cycles",
-      "preferred": "long multi-year contract sales cycles",
-      "aliases": [
-        "long multi-year contract sales cycles"
-      ],
-      "count": 1
-    },
-    "staying-top-of-mind-during-long-contract-periods": {
-      "id": "staying-top-of-mind-during-long-contract-periods",
-      "preferred": "staying top-of-mind during long contract periods",
-      "aliases": [
-        "staying top-of-mind during long contract periods"
-      ],
-      "count": 1
-    },
-    "top-closer-promoted-to-people-manager": {
-      "id": "top-closer-promoted-to-people-manager",
-      "preferred": "top closer promoted to people manager",
-      "aliases": [
-        "top closer promoted to people manager"
-      ],
-      "count": 1
-    },
-    "presenting-roi-business-cases-to-buyers": {
-      "id": "presenting-roi-business-cases-to-buyers",
-      "preferred": "presenting ROI business cases to buyers",
-      "aliases": [
-        "presenting ROI business cases to buyers"
-      ],
-      "count": 1
-    },
-    "asking-for-the-business-directly": {
-      "id": "asking-for-the-business-directly",
-      "preferred": "asking for the business directly",
-      "aliases": [
-        "asking for the business directly"
-      ],
-      "count": 1
-    },
-    "bias-against-direct-female-executives": {
-      "id": "bias-against-direct-female-executives",
-      "preferred": "bias against direct female executives",
-      "aliases": [
-        "bias against direct female executives"
-      ],
-      "count": 1
-    },
-    "handling-interpersonal-conflict-early-in-teams": {
-      "id": "handling-interpersonal-conflict-early-in-teams",
-      "preferred": "handling interpersonal conflict early in teams",
-      "aliases": [
-        "handling interpersonal conflict early in teams"
-      ],
-      "count": 1
-    },
-    "client-rejects-proposal-right-before-presentation": {
-      "id": "client-rejects-proposal-right-before-presentation",
-      "preferred": "client rejects proposal right before presentation",
-      "aliases": [
-        "client rejects proposal right before presentation"
-      ],
-      "count": 1
-    },
-    "buyer-rejects-social-rapport-building": {
-      "id": "buyer-rejects-social-rapport-building",
-      "preferred": "buyer rejects social rapport building",
-      "aliases": [
-        "buyer rejects social rapport building"
-      ],
-      "count": 1
-    },
-    "misinterpreting-folded-arms-or-lack-of-eye-contact": {
-      "id": "misinterpreting-folded-arms-or-lack-of-eye-contact",
-      "preferred": "misinterpreting folded arms or lack of eye contact",
-      "aliases": [
-        "misinterpreting folded arms or lack of eye contact"
-      ],
-      "count": 1
-    },
-    "getting-defensive-over-uncomfortable-feedback": {
-      "id": "getting-defensive-over-uncomfortable-feedback",
-      "preferred": "getting defensive over uncomfortable feedback",
-      "aliases": [
-        "getting defensive over uncomfortable feedback"
-      ],
-      "count": 1
-    },
-    "reaching-out-to-contacts-after-years-of-no-contact": {
-      "id": "reaching-out-to-contacts-after-years-of-no-contact",
-      "preferred": "reaching out to contacts after years of no contact",
-      "aliases": [
-        "reaching out to contacts after years of no contact"
-      ],
-      "count": 1
-    },
-    "team-member-going-through-personal-trauma-or-divorce": {
-      "id": "team-member-going-through-personal-trauma-or-divorce",
-      "preferred": "team member going through personal trauma or divorce",
-      "aliases": [
-        "team member going through personal trauma or divorce"
-      ],
-      "count": 1
-    },
     "technological-disruption": {
       "id": "technological-disruption",
       "preferred": "technological disruption",
@@ -1254,6 +1124,190 @@
         "navigating complex B2B buying groups"
       ],
       "count": 1
+    },
+    "competing-on-price": {
+      "id": "competing-on-price",
+      "preferred": "competing on price",
+      "aliases": [
+        "competing on price"
+      ],
+      "count": 1
+    },
+    "internal-territory-disputes": {
+      "id": "internal-territory-disputes",
+      "preferred": "internal territory disputes",
+      "aliases": [
+        "internal territory disputes"
+      ],
+      "count": 1
+    },
+    "gender-bias-in-presentations": {
+      "id": "gender-bias-in-presentations",
+      "preferred": "gender bias in presentations",
+      "aliases": [
+        "gender bias in presentations"
+      ],
+      "count": 1
+    },
+    "eroding-sales-incentives": {
+      "id": "eroding-sales-incentives",
+      "preferred": "eroding sales incentives",
+      "aliases": [
+        "eroding sales incentives"
+      ],
+      "count": 1
+    },
+    "finance-questioning-sales-overhead": {
+      "id": "finance-questioning-sales-overhead",
+      "preferred": "finance questioning sales overhead",
+      "aliases": [
+        "finance questioning sales overhead"
+      ],
+      "count": 1
+    },
+    "long-sales-cycles": {
+      "id": "long-sales-cycles",
+      "preferred": "long sales cycles",
+      "aliases": [
+        "long sales cycles"
+      ],
+      "count": 1
+    },
+    "managers-closing-for-reps": {
+      "id": "managers-closing-for-reps",
+      "preferred": "managers closing for reps",
+      "aliases": [
+        "managers closing for reps"
+      ],
+      "count": 1
+    },
+    "top-producer-failing-as-manager": {
+      "id": "top-producer-failing-as-manager",
+      "preferred": "top producer failing as manager",
+      "aliases": [
+        "top producer failing as manager"
+      ],
+      "count": 1
+    },
+    "hesitation-to-ask-for-signature": {
+      "id": "hesitation-to-ask-for-signature",
+      "preferred": "hesitation to ask for signature",
+      "aliases": [
+        "hesitation to ask for signature"
+      ],
+      "count": 1
+    },
+    "evaluating-direct-communication": {
+      "id": "evaluating-direct-communication",
+      "preferred": "evaluating direct communication",
+      "aliases": [
+        "evaluating direct communication"
+      ],
+      "count": 1
+    },
+    "interpersonal-friction": {
+      "id": "interpersonal-friction",
+      "preferred": "interpersonal friction",
+      "aliases": [
+        "interpersonal friction"
+      ],
+      "count": 1
+    },
+    "managing-older-team-members": {
+      "id": "managing-older-team-members",
+      "preferred": "managing older team members",
+      "aliases": [
+        "managing older team members"
+      ],
+      "count": 1
+    },
+    "entitlement-in-junior-hires": {
+      "id": "entitlement-in-junior-hires",
+      "preferred": "entitlement in junior hires",
+      "aliases": [
+        "entitlement in junior hires"
+      ],
+      "count": 1
+    },
+    "dealing-with-deal-rejection": {
+      "id": "dealing-with-deal-rejection",
+      "preferred": "dealing with deal rejection",
+      "aliases": [
+        "dealing with deal rejection"
+      ],
+      "count": 1
+    },
+    "selling-to-cross-functional-teams": {
+      "id": "selling-to-cross-functional-teams",
+      "preferred": "selling to cross-functional teams",
+      "aliases": [
+        "selling to cross-functional teams"
+      ],
+      "count": 1
+    },
+    "time-poor-decision-makers": {
+      "id": "time-poor-decision-makers",
+      "preferred": "time-poor decision makers",
+      "aliases": [
+        "time-poor decision makers"
+      ],
+      "count": 1
+    },
+    "misinterpreted-text-messages": {
+      "id": "misinterpreted-text-messages",
+      "preferred": "misinterpreted text messages",
+      "aliases": [
+        "misinterpreted text messages"
+      ],
+      "count": 1
+    },
+    "defensive-reactions-to-critique": {
+      "id": "defensive-reactions-to-critique",
+      "preferred": "defensive reactions to critique",
+      "aliases": [
+        "defensive reactions to critique"
+      ],
+      "count": 1
+    },
+    "handling-uncomfortable-conversations": {
+      "id": "handling-uncomfortable-conversations",
+      "preferred": "handling uncomfortable conversations",
+      "aliases": [
+        "handling uncomfortable conversations"
+      ],
+      "count": 1
+    },
+    "reconnecting-with-lapsed-contacts": {
+      "id": "reconnecting-with-lapsed-contacts",
+      "preferred": "reconnecting with lapsed contacts",
+      "aliases": [
+        "reconnecting with lapsed contacts"
+      ],
+      "count": 1
+    },
+    "rep-facing-personal-trauma": {
+      "id": "rep-facing-personal-trauma",
+      "preferred": "rep facing personal trauma",
+      "aliases": [
+        "rep facing personal trauma"
+      ],
+      "count": 1
+    },
+    "supporting-employees-in-hardship": {
+      "id": "supporting-employees-in-hardship",
+      "preferred": "supporting employees in hardship",
+      "aliases": [
+        "supporting employees in hardship"
+      ],
+      "count": 1
+    },
+    "choosing-a-sales-leader": {
+      "id": "choosing-a-sales-leader",
+      "preferred": "choosing a sales leader",
+      "aliases": [
+        "choosing a sales leader"
+      ],
+      "count": 1
     }
   },
   "topic": {
@@ -1281,11 +1335,29 @@
       ],
       "count": 5
     },
+    "career-progression": {
+      "id": "career-progression",
+      "preferred": "career progression",
+      "aliases": [
+        "career advancement",
+        "career progression",
+        "career trajectory"
+      ],
+      "count": 5
+    },
     "k-bler-ross-change-model": {
       "id": "k-bler-ross-change-model",
       "preferred": "Kübler-Ross Change Model",
       "aliases": [
         "Kübler-Ross Change Model"
+      ],
+      "count": 4
+    },
+    "sales-management": {
+      "id": "sales-management",
+      "preferred": "sales management",
+      "aliases": [
+        "sales management"
       ],
       "count": 4
     },
@@ -1297,6 +1369,14 @@
       ],
       "count": 4
     },
+    "sales-forecasting": {
+      "id": "sales-forecasting",
+      "preferred": "sales forecasting",
+      "aliases": [
+        "sales forecasting"
+      ],
+      "count": 4
+    },
     "sales-leadership": {
       "id": "sales-leadership",
       "preferred": "sales leadership",
@@ -1305,11 +1385,11 @@
       ],
       "count": 3
     },
-    "sales-management": {
-      "id": "sales-management",
-      "preferred": "sales management",
+    "sales-coaching": {
+      "id": "sales-coaching",
+      "preferred": "sales coaching",
       "aliases": [
-        "sales management"
+        "sales coaching"
       ],
       "count": 3
     },
@@ -1326,14 +1406,6 @@
       "preferred": "consultative selling",
       "aliases": [
         "consultative selling"
-      ],
-      "count": 3
-    },
-    "sales-forecasting": {
-      "id": "sales-forecasting",
-      "preferred": "sales forecasting",
-      "aliases": [
-        "sales forecasting"
       ],
       "count": 3
     },
@@ -1354,6 +1426,15 @@
       ],
       "count": 3
     },
+    "company-culture": {
+      "id": "company-culture",
+      "preferred": "company culture",
+      "aliases": [
+        "company culture",
+        "workplace culture"
+      ],
+      "count": 3
+    },
     "objection-handling": {
       "id": "objection-handling",
       "preferred": "objection handling",
@@ -1369,6 +1450,16 @@
       "aliases": [
         "questioning skills",
         "questioning techniques"
+      ],
+      "count": 3
+    },
+    "rapport-building": {
+      "id": "rapport-building",
+      "preferred": "rapport building",
+      "aliases": [
+        "building rapport",
+        "rapport building",
+        "relationship building"
       ],
       "count": 3
     },
@@ -1396,11 +1487,11 @@
       ],
       "count": 2
     },
-    "sales-coaching": {
-      "id": "sales-coaching",
-      "preferred": "sales coaching",
+    "work-life-balance": {
+      "id": "work-life-balance",
+      "preferred": "work-life balance",
       "aliases": [
-        "sales coaching"
+        "work-life balance"
       ],
       "count": 2
     },
@@ -1412,11 +1503,11 @@
       ],
       "count": 2
     },
-    "sales-management-transition": {
-      "id": "sales-management-transition",
-      "preferred": "sales management transition",
+    "resilience": {
+      "id": "resilience",
+      "preferred": "resilience",
       "aliases": [
-        "sales management transition"
+        "resilience"
       ],
       "count": 2
     },
@@ -1433,14 +1524,6 @@
       "preferred": "sales keynotes",
       "aliases": [
         "sales keynotes"
-      ],
-      "count": 2
-    },
-    "career-transition-to-sales": {
-      "id": "career-transition-to-sales",
-      "preferred": "career transition to sales",
-      "aliases": [
-        "career transition to sales"
       ],
       "count": 2
     },
@@ -1484,14 +1567,6 @@
       ],
       "count": 2
     },
-    "closing-the-sale": {
-      "id": "closing-the-sale",
-      "preferred": "closing the sale",
-      "aliases": [
-        "closing the sale"
-      ],
-      "count": 2
-    },
     "sales-prospecting": {
       "id": "sales-prospecting",
       "preferred": "sales prospecting",
@@ -1505,6 +1580,14 @@
       "preferred": "meeting facilitation",
       "aliases": [
         "meeting facilitation"
+      ],
+      "count": 2
+    },
+    "sales-resilience": {
+      "id": "sales-resilience",
+      "preferred": "sales resilience",
+      "aliases": [
+        "sales resilience"
       ],
       "count": 2
     },
@@ -1524,12 +1607,19 @@
       ],
       "count": 2
     },
-    "workplace-culture": {
-      "id": "workplace-culture",
-      "preferred": "workplace culture",
+    "sales-metrics": {
+      "id": "sales-metrics",
+      "preferred": "sales metrics",
       "aliases": [
-        "company culture",
-        "workplace culture"
+        "sales metrics"
+      ],
+      "count": 2
+    },
+    "sales-discipline": {
+      "id": "sales-discipline",
+      "preferred": "sales discipline",
+      "aliases": [
+        "sales discipline"
       ],
       "count": 2
     },
@@ -1551,12 +1641,21 @@
       ],
       "count": 2
     },
-    "rapport-building": {
-      "id": "rapport-building",
-      "preferred": "rapport building",
+    "closing-the-sale": {
+      "id": "closing-the-sale",
+      "preferred": "closing the sale",
       "aliases": [
-        "building rapport",
-        "rapport building"
+        "closing techniques",
+        "closing the sale"
+      ],
+      "count": 2
+    },
+    "personality-traits-in-sales": {
+      "id": "personality-traits-in-sales",
+      "preferred": "personality traits in sales",
+      "aliases": [
+        "personality traits in sales",
+        "sales personality types"
       ],
       "count": 2
     },
@@ -1816,14 +1915,6 @@
       ],
       "count": 1
     },
-    "work-life-balance": {
-      "id": "work-life-balance",
-      "preferred": "work-life balance",
-      "aliases": [
-        "work-life balance"
-      ],
-      "count": 1
-    },
     "commitment": {
       "id": "commitment",
       "preferred": "commitment",
@@ -2032,14 +2123,6 @@
       ],
       "count": 1
     },
-    "resilience": {
-      "id": "resilience",
-      "preferred": "resilience",
-      "aliases": [
-        "resilience"
-      ],
-      "count": 1
-    },
     "sales-training-procurement": {
       "id": "sales-training-procurement",
       "preferred": "sales training procurement",
@@ -2192,6 +2275,14 @@
       ],
       "count": 1
     },
+    "sales-management-transition": {
+      "id": "sales-management-transition",
+      "preferred": "sales management transition",
+      "aliases": [
+        "sales management transition"
+      ],
+      "count": 1
+    },
     "enterprise-deal-strategy": {
       "id": "enterprise-deal-strategy",
       "preferred": "enterprise deal strategy",
@@ -2237,6 +2328,14 @@
       "preferred": "commercial leadership",
       "aliases": [
         "commercial leadership"
+      ],
+      "count": 1
+    },
+    "career-transition-to-sales": {
+      "id": "career-transition-to-sales",
+      "preferred": "career transition to sales",
+      "aliases": [
+        "career transition to sales"
       ],
       "count": 1
     },
@@ -2736,14 +2835,6 @@
       ],
       "count": 1
     },
-    "personality-traits-in-sales": {
-      "id": "personality-traits-in-sales",
-      "preferred": "personality traits in sales",
-      "aliases": [
-        "personality traits in sales"
-      ],
-      "count": 1
-    },
     "remote-selling-technical-setup": {
       "id": "remote-selling-technical-setup",
       "preferred": "remote selling technical setup",
@@ -2765,14 +2856,6 @@
       "preferred": "body language in sales",
       "aliases": [
         "body language in sales"
-      ],
-      "count": 1
-    },
-    "sales-resilience": {
-      "id": "sales-resilience",
-      "preferred": "sales resilience",
-      "aliases": [
-        "sales resilience"
       ],
       "count": 1
     },
@@ -2992,14 +3075,6 @@
       ],
       "count": 1
     },
-    "sales-keynote-speaker": {
-      "id": "sales-keynote-speaker",
-      "preferred": "sales keynote speaker",
-      "aliases": [
-        "sales keynote speaker"
-      ],
-      "count": 1
-    },
     "negotiation-styles": {
       "id": "negotiation-styles",
       "preferred": "negotiation styles",
@@ -3013,14 +3088,6 @@
       "preferred": "leading and lagging indicators",
       "aliases": [
         "leading and lagging indicators"
-      ],
-      "count": 1
-    },
-    "sales-metrics": {
-      "id": "sales-metrics",
-      "preferred": "sales metrics",
-      "aliases": [
-        "sales metrics"
       ],
       "count": 1
     },
@@ -3120,611 +3187,11 @@
       ],
       "count": 1
     },
-    "sales-career-perspectives": {
-      "id": "sales-career-perspectives",
-      "preferred": "sales career perspectives",
-      "aliases": [
-        "sales career perspectives"
-      ],
-      "count": 1
-    },
-    "customer-centric-problem-solving": {
-      "id": "customer-centric-problem-solving",
-      "preferred": "customer-centric problem solving",
-      "aliases": [
-        "customer-centric problem solving"
-      ],
-      "count": 1
-    },
-    "sales-process-and-training": {
-      "id": "sales-process-and-training",
-      "preferred": "sales process and training",
-      "aliases": [
-        "sales process and training"
-      ],
-      "count": 1
-    },
-    "value-based-selling": {
-      "id": "value-based-selling",
-      "preferred": "value-based selling",
-      "aliases": [
-        "value-based selling"
-      ],
-      "count": 1
-    },
-    "sales-team-dynamics": {
-      "id": "sales-team-dynamics",
-      "preferred": "sales team dynamics",
-      "aliases": [
-        "sales team dynamics"
-      ],
-      "count": 1
-    },
-    "organizational-sales-culture": {
-      "id": "organizational-sales-culture",
-      "preferred": "organizational sales culture",
-      "aliases": [
-        "organizational sales culture"
-      ],
-      "count": 1
-    },
-    "professionalism-in-enterprise-sales": {
-      "id": "professionalism-in-enterprise-sales",
-      "preferred": "professionalism in enterprise sales",
-      "aliases": [
-        "professionalism in enterprise sales"
-      ],
-      "count": 1
-    },
-    "boardroom-presentations": {
-      "id": "boardroom-presentations",
-      "preferred": "boardroom presentations",
-      "aliases": [
-        "boardroom presentations"
-      ],
-      "count": 1
-    },
-    "empathy-and-accountability-in-leadership": {
-      "id": "empathy-and-accountability-in-leadership",
-      "preferred": "empathy and accountability in leadership",
-      "aliases": [
-        "empathy and accountability in leadership"
-      ],
-      "count": 1
-    },
-    "protective-sales-leadership": {
-      "id": "protective-sales-leadership",
-      "preferred": "protective sales leadership",
-      "aliases": [
-        "protective sales leadership"
-      ],
-      "count": 1
-    },
-    "commission-driven-performance": {
-      "id": "commission-driven-performance",
-      "preferred": "commission-driven performance",
-      "aliases": [
-        "commission-driven performance"
-      ],
-      "count": 1
-    },
-    "sales-compensation-plans": {
-      "id": "sales-compensation-plans",
-      "preferred": "sales compensation plans",
-      "aliases": [
-        "sales compensation plans"
-      ],
-      "count": 1
-    },
-    "retaining-top-performers": {
-      "id": "retaining-top-performers",
-      "preferred": "retaining top performers",
-      "aliases": [
-        "retaining top performers"
-      ],
-      "count": 1
-    },
-    "sales-performance-volatility": {
-      "id": "sales-performance-volatility",
-      "preferred": "sales performance volatility",
-      "aliases": [
-        "sales performance volatility"
-      ],
-      "count": 1
-    },
-    "finance-and-sales-alignment": {
-      "id": "finance-and-sales-alignment",
-      "preferred": "finance and sales alignment",
-      "aliases": [
-        "finance and sales alignment"
-      ],
-      "count": 1
-    },
-    "internal-stakeholder-management": {
-      "id": "internal-stakeholder-management",
-      "preferred": "internal stakeholder management",
-      "aliases": [
-        "internal stakeholder management"
-      ],
-      "count": 1
-    },
-    "crisis-operations-execution": {
-      "id": "crisis-operations-execution",
-      "preferred": "crisis operations execution",
-      "aliases": [
-        "crisis operations execution"
-      ],
-      "count": 1
-    },
-    "operational-adaptability": {
-      "id": "operational-adaptability",
-      "preferred": "operational adaptability",
-      "aliases": [
-        "operational adaptability"
-      ],
-      "count": 1
-    },
-    "management-promotion": {
-      "id": "management-promotion",
-      "preferred": "management promotion",
-      "aliases": [
-        "management promotion"
-      ],
-      "count": 1
-    },
-    "work-ethic-and-commitment": {
-      "id": "work-ethic-and-commitment",
-      "preferred": "work ethic and commitment",
-      "aliases": [
-        "work ethic and commitment"
-      ],
-      "count": 1
-    },
-    "executive-compensation-transition": {
-      "id": "executive-compensation-transition",
-      "preferred": "executive compensation transition",
-      "aliases": [
-        "executive compensation transition"
-      ],
-      "count": 1
-    },
-    "p-l-accountability": {
-      "id": "p-l-accountability",
-      "preferred": "P&L accountability",
-      "aliases": [
-        "P&L accountability"
-      ],
-      "count": 1
-    },
-    "value-creation-in-sales": {
-      "id": "value-creation-in-sales",
-      "preferred": "value creation in sales",
-      "aliases": [
-        "value creation in sales"
-      ],
-      "count": 1
-    },
-    "bottom-up-revenue-budgeting": {
-      "id": "bottom-up-revenue-budgeting",
-      "preferred": "bottom-up revenue budgeting",
-      "aliases": [
-        "bottom-up revenue budgeting"
-      ],
-      "count": 1
-    },
-    "account-retention-strategy": {
-      "id": "account-retention-strategy",
-      "preferred": "account retention strategy",
-      "aliases": [
-        "account retention strategy"
-      ],
-      "count": 1
-    },
-    "sales-leadership-readiness": {
-      "id": "sales-leadership-readiness",
-      "preferred": "sales leadership readiness",
-      "aliases": [
-        "sales leadership readiness"
-      ],
-      "count": 1
-    },
-    "hunter-mindset-vs-leadership-skills": {
-      "id": "hunter-mindset-vs-leadership-skills",
-      "preferred": "hunter mindset vs leadership skills",
-      "aliases": [
-        "hunter mindset vs leadership skills"
-      ],
-      "count": 1
-    },
-    "promotion-competency-bridging": {
-      "id": "promotion-competency-bridging",
-      "preferred": "promotion competency bridging",
-      "aliases": [
-        "promotion competency bridging"
-      ],
-      "count": 1
-    },
-    "career-self-awareness": {
-      "id": "career-self-awareness",
-      "preferred": "career self-awareness",
-      "aliases": [
-        "career self-awareness"
-      ],
-      "count": 1
-    },
-    "corporate-experience-before-entrepreneurship": {
-      "id": "corporate-experience-before-entrepreneurship",
-      "preferred": "corporate experience before entrepreneurship",
-      "aliases": [
-        "corporate experience before entrepreneurship"
-      ],
-      "count": 1
-    },
-    "authentic-career-direction": {
-      "id": "authentic-career-direction",
-      "preferred": "authentic career direction",
-      "aliases": [
-        "authentic career direction"
-      ],
-      "count": 1
-    },
-    "mid-career-reassessment": {
-      "id": "mid-career-reassessment",
-      "preferred": "mid-career reassessment",
-      "aliases": [
-        "mid-career reassessment"
-      ],
-      "count": 1
-    },
-    "fractional-consulting-and-retirement-models": {
-      "id": "fractional-consulting-and-retirement-models",
-      "preferred": "fractional consulting and retirement models",
-      "aliases": [
-        "fractional consulting and retirement models"
-      ],
-      "count": 1
-    },
-    "lifelong-professional-contribution": {
-      "id": "lifelong-professional-contribution",
-      "preferred": "lifelong professional contribution",
-      "aliases": [
-        "lifelong professional contribution"
-      ],
-      "count": 1
-    },
-    "discovery-and-emotional-intelligence": {
-      "id": "discovery-and-emotional-intelligence",
-      "preferred": "discovery and emotional intelligence",
-      "aliases": [
-        "discovery and emotional intelligence"
-      ],
-      "count": 1
-    },
-    "collaborative-relationship-building": {
-      "id": "collaborative-relationship-building",
-      "preferred": "collaborative relationship building",
-      "aliases": [
-        "collaborative relationship building"
-      ],
-      "count": 1
-    },
-    "assertiveness-in-partner-execution": {
-      "id": "assertiveness-in-partner-execution",
-      "preferred": "assertiveness in partner execution",
-      "aliases": [
-        "assertiveness in partner execution"
-      ],
-      "count": 1
-    },
-    "assertive-boardroom-communication": {
-      "id": "assertive-boardroom-communication",
-      "preferred": "assertive boardroom communication",
-      "aliases": [
-        "assertive boardroom communication"
-      ],
-      "count": 1
-    },
-    "complementary-team-strengths": {
-      "id": "complementary-team-strengths",
-      "preferred": "complementary team strengths",
-      "aliases": [
-        "complementary team strengths"
-      ],
-      "count": 1
-    },
-    "team-storming-dynamics": {
-      "id": "team-storming-dynamics",
-      "preferred": "team storming dynamics",
-      "aliases": [
-        "team storming dynamics"
-      ],
-      "count": 1
-    },
-    "generational-workplace-communication": {
-      "id": "generational-workplace-communication",
-      "preferred": "generational workplace communication",
-      "aliases": [
-        "generational workplace communication"
-      ],
-      "count": 1
-    },
-    "cultural-adaptation-and-standards": {
-      "id": "cultural-adaptation-and-standards",
-      "preferred": "cultural adaptation and standards",
-      "aliases": [
-        "cultural adaptation and standards"
-      ],
-      "count": 1
-    },
-    "patience-and-career-progression": {
-      "id": "patience-and-career-progression",
-      "preferred": "patience and career progression",
-      "aliases": [
-        "patience and career progression"
-      ],
-      "count": 1
-    },
-    "work-ethic-and-sales-professionalization": {
-      "id": "work-ethic-and-sales-professionalization",
-      "preferred": "work ethic and sales professionalization",
-      "aliases": [
-        "work ethic and sales professionalization"
-      ],
-      "count": 1
-    },
-    "enterprise-sales-enablement": {
-      "id": "enterprise-sales-enablement",
-      "preferred": "enterprise sales enablement",
-      "aliases": [
-        "enterprise sales enablement"
-      ],
-      "count": 1
-    },
-    "rejection-resilience": {
-      "id": "rejection-resilience",
-      "preferred": "rejection resilience",
-      "aliases": [
-        "rejection resilience"
-      ],
-      "count": 1
-    },
-    "sales-management-kpis-and-development": {
-      "id": "sales-management-kpis-and-development",
-      "preferred": "sales management KPIs and development",
-      "aliases": [
-        "sales management KPIs and development"
-      ],
-      "count": 1
-    },
-    "complex-buying-committee-dynamics": {
-      "id": "complex-buying-committee-dynamics",
-      "preferred": "complex buying committee dynamics",
-      "aliases": [
-        "complex buying committee dynamics"
-      ],
-      "count": 1
-    },
-    "value-led-sales-engagement": {
-      "id": "value-led-sales-engagement",
-      "preferred": "value-led sales engagement",
-      "aliases": [
-        "value-led sales engagement"
-      ],
-      "count": 1
-    },
-    "relationship-earning-through-delivery": {
-      "id": "relationship-earning-through-delivery",
-      "preferred": "relationship earning through delivery",
-      "aliases": [
-        "relationship earning through delivery"
-      ],
-      "count": 1
-    },
-    "values-alignment-with-clients": {
-      "id": "values-alignment-with-clients",
-      "preferred": "values alignment with clients",
-      "aliases": [
-        "values alignment with clients"
-      ],
-      "count": 1
-    },
-    "mutual-respect-across-commercial-teams": {
-      "id": "mutual-respect-across-commercial-teams",
-      "preferred": "mutual respect across commercial teams",
-      "aliases": [
-        "mutual respect across commercial teams"
-      ],
-      "count": 1
-    },
-    "cross-cultural-body-language": {
-      "id": "cross-cultural-body-language",
-      "preferred": "cross-cultural body language",
-      "aliases": [
-        "cross-cultural body language"
-      ],
-      "count": 1
-    },
-    "clear-interpersonal-communication": {
-      "id": "clear-interpersonal-communication",
-      "preferred": "clear interpersonal communication",
-      "aliases": [
-        "clear interpersonal communication"
-      ],
-      "count": 1
-    },
-    "giving-constructive-feedback": {
-      "id": "giving-constructive-feedback",
-      "preferred": "giving constructive feedback",
-      "aliases": [
-        "giving constructive feedback"
-      ],
-      "count": 1
-    },
-    "receiving-difficult-feedback": {
-      "id": "receiving-difficult-feedback",
-      "preferred": "receiving difficult feedback",
-      "aliases": [
-        "receiving difficult feedback"
-      ],
-      "count": 1
-    },
-    "defensiveness-in-coaching": {
-      "id": "defensiveness-in-coaching",
-      "preferred": "defensiveness in coaching",
-      "aliases": [
-        "defensiveness in coaching"
-      ],
-      "count": 1
-    },
-    "mastermind-peer-accountability": {
-      "id": "mastermind-peer-accountability",
-      "preferred": "mastermind peer accountability",
-      "aliases": [
-        "mastermind peer accountability"
-      ],
-      "count": 1
-    },
-    "embracing-workplace-discomfort": {
-      "id": "embracing-workplace-discomfort",
-      "preferred": "embracing workplace discomfort",
-      "aliases": [
-        "embracing workplace discomfort"
-      ],
-      "count": 1
-    },
-    "early-career-operational-stamina": {
-      "id": "early-career-operational-stamina",
-      "preferred": "early career operational stamina",
-      "aliases": [
-        "early career operational stamina"
-      ],
-      "count": 1
-    },
-    "operational-execution-discipline": {
-      "id": "operational-execution-discipline",
-      "preferred": "operational execution discipline",
-      "aliases": [
-        "operational execution discipline"
-      ],
-      "count": 1
-    },
-    "entrepreneurship-realities": {
-      "id": "entrepreneurship-realities",
-      "preferred": "entrepreneurship realities",
-      "aliases": [
-        "entrepreneurship realities"
-      ],
-      "count": 1
-    },
-    "servant-leadership-in-sales": {
-      "id": "servant-leadership-in-sales",
-      "preferred": "servant leadership in sales",
-      "aliases": [
-        "servant leadership in sales"
-      ],
-      "count": 1
-    },
-    "networking-and-relationship-maintenance": {
-      "id": "networking-and-relationship-maintenance",
-      "preferred": "networking and relationship maintenance",
-      "aliases": [
-        "networking and relationship maintenance"
-      ],
-      "count": 1
-    },
-    "relationship-grace-in-business": {
-      "id": "relationship-grace-in-business",
-      "preferred": "relationship grace in business",
-      "aliases": [
-        "relationship grace in business"
-      ],
-      "count": 1
-    },
-    "work-life-integration": {
-      "id": "work-life-integration",
-      "preferred": "work-life integration",
-      "aliases": [
-        "work-life integration"
-      ],
-      "count": 1
-    },
-    "resilience-through-adversity": {
-      "id": "resilience-through-adversity",
-      "preferred": "resilience through adversity",
-      "aliases": [
-        "resilience through adversity"
-      ],
-      "count": 1
-    },
-    "empathetic-leadership-during-crisis": {
-      "id": "empathetic-leadership-during-crisis",
-      "preferred": "empathetic leadership during crisis",
-      "aliases": [
-        "empathetic leadership during crisis"
-      ],
-      "count": 1
-    },
-    "employee-loyalty-and-commitment": {
-      "id": "employee-loyalty-and-commitment",
-      "preferred": "employee loyalty and commitment",
-      "aliases": [
-        "employee loyalty and commitment"
-      ],
-      "count": 1
-    },
-    "executive-mentorship-and-coaching": {
-      "id": "executive-mentorship-and-coaching",
-      "preferred": "executive mentorship and coaching",
-      "aliases": [
-        "executive mentorship and coaching"
-      ],
-      "count": 1
-    },
-    "sales-pipeline-discipline": {
-      "id": "sales-pipeline-discipline",
-      "preferred": "sales pipeline discipline",
-      "aliases": [
-        "sales pipeline discipline"
-      ],
-      "count": 1
-    },
-    "career-advancement-through-output": {
-      "id": "career-advancement-through-output",
-      "preferred": "career advancement through output",
-      "aliases": [
-        "career advancement through output"
-      ],
-      "count": 1
-    },
-    "post-call-coaching-feedback": {
-      "id": "post-call-coaching-feedback",
-      "preferred": "post-call coaching feedback",
-      "aliases": [
-        "post-call coaching feedback"
-      ],
-      "count": 1
-    },
-    "adaptability-and-career-longevity": {
-      "id": "adaptability-and-career-longevity",
-      "preferred": "adaptability and career longevity",
-      "aliases": [
-        "adaptability and career longevity"
-      ],
-      "count": 1
-    },
     "skill-development": {
       "id": "skill-development",
       "preferred": "skill development",
       "aliases": [
         "skill development"
-      ],
-      "count": 1
-    },
-    "career-progression": {
-      "id": "career-progression",
-      "preferred": "career progression",
-      "aliases": [
-        "career progression"
       ],
       "count": 1
     },
@@ -3869,6 +3336,566 @@
       "preferred": "remote sales training",
       "aliases": [
         "remote sales training"
+      ],
+      "count": 1
+    },
+    "keynote-speaking": {
+      "id": "keynote-speaking",
+      "preferred": "keynote speaking",
+      "aliases": [
+        "keynote speaking"
+      ],
+      "count": 1
+    },
+    "career-beginnings": {
+      "id": "career-beginnings",
+      "preferred": "career beginnings",
+      "aliases": [
+        "career beginnings"
+      ],
+      "count": 1
+    },
+    "career-transition": {
+      "id": "career-transition",
+      "preferred": "career transition",
+      "aliases": [
+        "career transition"
+      ],
+      "count": 1
+    },
+    "value-based-selling": {
+      "id": "value-based-selling",
+      "preferred": "value-based selling",
+      "aliases": [
+        "value-based selling"
+      ],
+      "count": 1
+    },
+    "diversity-and-inclusion": {
+      "id": "diversity-and-inclusion",
+      "preferred": "diversity and inclusion",
+      "aliases": [
+        "diversity and inclusion"
+      ],
+      "count": 1
+    },
+    "women-in-sales": {
+      "id": "women-in-sales",
+      "preferred": "women in sales",
+      "aliases": [
+        "women in sales"
+      ],
+      "count": 1
+    },
+    "professionalism": {
+      "id": "professionalism",
+      "preferred": "professionalism",
+      "aliases": [
+        "professionalism"
+      ],
+      "count": 1
+    },
+    "gender-stereotypes": {
+      "id": "gender-stereotypes",
+      "preferred": "gender stereotypes",
+      "aliases": [
+        "gender stereotypes"
+      ],
+      "count": 1
+    },
+    "meeting-dynamics": {
+      "id": "meeting-dynamics",
+      "preferred": "meeting dynamics",
+      "aliases": [
+        "meeting dynamics"
+      ],
+      "count": 1
+    },
+    "leadership-style": {
+      "id": "leadership-style",
+      "preferred": "leadership style",
+      "aliases": [
+        "leadership style"
+      ],
+      "count": 1
+    },
+    "empathy-and-accountability": {
+      "id": "empathy-and-accountability",
+      "preferred": "empathy and accountability",
+      "aliases": [
+        "empathy and accountability"
+      ],
+      "count": 1
+    },
+    "team-support": {
+      "id": "team-support",
+      "preferred": "team support",
+      "aliases": [
+        "team support"
+      ],
+      "count": 1
+    },
+    "sales-compensation": {
+      "id": "sales-compensation",
+      "preferred": "sales compensation",
+      "aliases": [
+        "sales compensation"
+      ],
+      "count": 1
+    },
+    "leadership-credibility": {
+      "id": "leadership-credibility",
+      "preferred": "leadership credibility",
+      "aliases": [
+        "leadership credibility"
+      ],
+      "count": 1
+    },
+    "commission-structures": {
+      "id": "commission-structures",
+      "preferred": "commission structures",
+      "aliases": [
+        "commission structures"
+      ],
+      "count": 1
+    },
+    "cross-departmental-alignment": {
+      "id": "cross-departmental-alignment",
+      "preferred": "cross-departmental alignment",
+      "aliases": [
+        "cross-departmental alignment"
+      ],
+      "count": 1
+    },
+    "crisis-management": {
+      "id": "crisis-management",
+      "preferred": "crisis management",
+      "aliases": [
+        "crisis management"
+      ],
+      "count": 1
+    },
+    "leadership-transition": {
+      "id": "leadership-transition",
+      "preferred": "leadership transition",
+      "aliases": [
+        "leadership transition"
+      ],
+      "count": 1
+    },
+    "p-l-responsibility": {
+      "id": "p-l-responsibility",
+      "preferred": "p&l responsibility",
+      "aliases": [
+        "p&l responsibility"
+      ],
+      "count": 1
+    },
+    "executive-growth": {
+      "id": "executive-growth",
+      "preferred": "executive growth",
+      "aliases": [
+        "executive growth"
+      ],
+      "count": 1
+    },
+    "sales-motivation": {
+      "id": "sales-motivation",
+      "preferred": "sales motivation",
+      "aliases": [
+        "sales motivation"
+      ],
+      "count": 1
+    },
+    "value-creation": {
+      "id": "value-creation",
+      "preferred": "value creation",
+      "aliases": [
+        "value creation"
+      ],
+      "count": 1
+    },
+    "client-retention": {
+      "id": "client-retention",
+      "preferred": "client retention",
+      "aliases": [
+        "client retention"
+      ],
+      "count": 1
+    },
+    "promotion-pitfalls": {
+      "id": "promotion-pitfalls",
+      "preferred": "promotion pitfalls",
+      "aliases": [
+        "promotion pitfalls"
+      ],
+      "count": 1
+    },
+    "management-training": {
+      "id": "management-training",
+      "preferred": "management training",
+      "aliases": [
+        "management training"
+      ],
+      "count": 1
+    },
+    "career-self-awareness": {
+      "id": "career-self-awareness",
+      "preferred": "career self-awareness",
+      "aliases": [
+        "career self-awareness"
+      ],
+      "count": 1
+    },
+    "entrepreneurship-transition": {
+      "id": "entrepreneurship-transition",
+      "preferred": "entrepreneurship transition",
+      "aliases": [
+        "entrepreneurship transition"
+      ],
+      "count": 1
+    },
+    "career-alignment": {
+      "id": "career-alignment",
+      "preferred": "career alignment",
+      "aliases": [
+        "career alignment"
+      ],
+      "count": 1
+    },
+    "executive-coaching": {
+      "id": "executive-coaching",
+      "preferred": "executive coaching",
+      "aliases": [
+        "executive coaching"
+      ],
+      "count": 1
+    },
+    "career-longevity": {
+      "id": "career-longevity",
+      "preferred": "career longevity",
+      "aliases": [
+        "career longevity"
+      ],
+      "count": 1
+    },
+    "emotional-intelligence": {
+      "id": "emotional-intelligence",
+      "preferred": "emotional intelligence",
+      "aliases": [
+        "emotional intelligence"
+      ],
+      "count": 1
+    },
+    "needs-discovery": {
+      "id": "needs-discovery",
+      "preferred": "needs discovery",
+      "aliases": [
+        "needs discovery"
+      ],
+      "count": 1
+    },
+    "collaborative-selling": {
+      "id": "collaborative-selling",
+      "preferred": "collaborative selling",
+      "aliases": [
+        "collaborative selling"
+      ],
+      "count": 1
+    },
+    "leadership-bias": {
+      "id": "leadership-bias",
+      "preferred": "leadership bias",
+      "aliases": [
+        "leadership bias"
+      ],
+      "count": 1
+    },
+    "women-in-leadership": {
+      "id": "women-in-leadership",
+      "preferred": "women in leadership",
+      "aliases": [
+        "women in leadership"
+      ],
+      "count": 1
+    },
+    "team-collaboration": {
+      "id": "team-collaboration",
+      "preferred": "team collaboration",
+      "aliases": [
+        "team collaboration"
+      ],
+      "count": 1
+    },
+    "team-development-stages": {
+      "id": "team-development-stages",
+      "preferred": "team development stages",
+      "aliases": [
+        "team development stages"
+      ],
+      "count": 1
+    },
+    "mentorship": {
+      "id": "mentorship",
+      "preferred": "mentorship",
+      "aliases": [
+        "mentorship"
+      ],
+      "count": 1
+    },
+    "operational-excellence": {
+      "id": "operational-excellence",
+      "preferred": "operational excellence",
+      "aliases": [
+        "operational excellence"
+      ],
+      "count": 1
+    },
+    "cultural-adaptability": {
+      "id": "cultural-adaptability",
+      "preferred": "cultural adaptability",
+      "aliases": [
+        "cultural adaptability"
+      ],
+      "count": 1
+    },
+    "work-ethic": {
+      "id": "work-ethic",
+      "preferred": "work ethic",
+      "aliases": [
+        "work ethic"
+      ],
+      "count": 1
+    },
+    "professional-sales-perception": {
+      "id": "professional-sales-perception",
+      "preferred": "professional sales perception",
+      "aliases": [
+        "professional sales perception"
+      ],
+      "count": 1
+    },
+    "sales-enablement": {
+      "id": "sales-enablement",
+      "preferred": "sales enablement",
+      "aliases": [
+        "sales enablement"
+      ],
+      "count": 1
+    },
+    "kpi-alignment": {
+      "id": "kpi-alignment",
+      "preferred": "kpi alignment",
+      "aliases": [
+        "kpi alignment"
+      ],
+      "count": 1
+    },
+    "talent-growth": {
+      "id": "talent-growth",
+      "preferred": "talent growth",
+      "aliases": [
+        "talent growth"
+      ],
+      "count": 1
+    },
+    "buying-committees": {
+      "id": "buying-committees",
+      "preferred": "buying committees",
+      "aliases": [
+        "buying committees"
+      ],
+      "count": 1
+    },
+    "client-engagement": {
+      "id": "client-engagement",
+      "preferred": "client engagement",
+      "aliases": [
+        "client engagement"
+      ],
+      "count": 1
+    },
+    "female-decision-makers": {
+      "id": "female-decision-makers",
+      "preferred": "female decision makers",
+      "aliases": [
+        "female decision makers"
+      ],
+      "count": 1
+    },
+    "gender-dynamics": {
+      "id": "gender-dynamics",
+      "preferred": "gender dynamics",
+      "aliases": [
+        "gender dynamics"
+      ],
+      "count": 1
+    },
+    "cross-cultural-communication": {
+      "id": "cross-cultural-communication",
+      "preferred": "cross-cultural communication",
+      "aliases": [
+        "cross-cultural communication"
+      ],
+      "count": 1
+    },
+    "communication-clarity": {
+      "id": "communication-clarity",
+      "preferred": "communication clarity",
+      "aliases": [
+        "communication clarity"
+      ],
+      "count": 1
+    },
+    "constructive-feedback": {
+      "id": "constructive-feedback",
+      "preferred": "constructive feedback",
+      "aliases": [
+        "constructive feedback"
+      ],
+      "count": 1
+    },
+    "receiving-feedback": {
+      "id": "receiving-feedback",
+      "preferred": "receiving feedback",
+      "aliases": [
+        "receiving feedback"
+      ],
+      "count": 1
+    },
+    "performance-feedback": {
+      "id": "performance-feedback",
+      "preferred": "performance feedback",
+      "aliases": [
+        "performance feedback"
+      ],
+      "count": 1
+    },
+    "peer-accountability": {
+      "id": "peer-accountability",
+      "preferred": "peer accountability",
+      "aliases": [
+        "peer accountability"
+      ],
+      "count": 1
+    },
+    "executive-presence": {
+      "id": "executive-presence",
+      "preferred": "executive presence",
+      "aliases": [
+        "executive presence"
+      ],
+      "count": 1
+    },
+    "early-career-dedication": {
+      "id": "early-career-dedication",
+      "preferred": "early career dedication",
+      "aliases": [
+        "early career dedication"
+      ],
+      "count": 1
+    },
+    "grit-and-perseverance": {
+      "id": "grit-and-perseverance",
+      "preferred": "grit and perseverance",
+      "aliases": [
+        "grit and perseverance"
+      ],
+      "count": 1
+    },
+    "leadership-responsibility": {
+      "id": "leadership-responsibility",
+      "preferred": "leadership responsibility",
+      "aliases": [
+        "leadership responsibility"
+      ],
+      "count": 1
+    },
+    "servant-leadership": {
+      "id": "servant-leadership",
+      "preferred": "servant leadership",
+      "aliases": [
+        "servant leadership"
+      ],
+      "count": 1
+    },
+    "professional-networking": {
+      "id": "professional-networking",
+      "preferred": "professional networking",
+      "aliases": [
+        "professional networking"
+      ],
+      "count": 1
+    },
+    "relationship-management": {
+      "id": "relationship-management",
+      "preferred": "relationship management",
+      "aliases": [
+        "relationship management"
+      ],
+      "count": 1
+    },
+    "work-life-integration": {
+      "id": "work-life-integration",
+      "preferred": "work-life integration",
+      "aliases": [
+        "work-life integration"
+      ],
+      "count": 1
+    },
+    "parenting-and-leadership": {
+      "id": "parenting-and-leadership",
+      "preferred": "parenting and leadership",
+      "aliases": [
+        "parenting and leadership"
+      ],
+      "count": 1
+    },
+    "empathetic-management": {
+      "id": "empathetic-management",
+      "preferred": "empathetic management",
+      "aliases": [
+        "empathetic management"
+      ],
+      "count": 1
+    },
+    "employee-retention": {
+      "id": "employee-retention",
+      "preferred": "employee retention",
+      "aliases": [
+        "employee retention"
+      ],
+      "count": 1
+    },
+    "workplace-alliances": {
+      "id": "workplace-alliances",
+      "preferred": "workplace alliances",
+      "aliases": [
+        "workplace alliances"
+      ],
+      "count": 1
+    },
+    "executive-mentorship": {
+      "id": "executive-mentorship",
+      "preferred": "executive mentorship",
+      "aliases": [
+        "executive mentorship"
+      ],
+      "count": 1
+    },
+    "upward-feedback": {
+      "id": "upward-feedback",
+      "preferred": "upward feedback",
+      "aliases": [
+        "upward feedback"
+      ],
+      "count": 1
+    },
+    "youth-career-guidance": {
+      "id": "youth-career-guidance",
+      "preferred": "youth career guidance",
+      "aliases": [
+        "youth career guidance"
       ],
       "count": 1
     }

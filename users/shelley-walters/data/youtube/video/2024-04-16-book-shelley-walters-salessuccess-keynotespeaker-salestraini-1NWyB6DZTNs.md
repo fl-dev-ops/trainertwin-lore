@@ -14,7 +14,7 @@ model: universal-3-5-pro
 transcript: true
 speaker_count: 1
 speakers:
-  speaker_1: 'Shelley Walters'
+  speaker_1: 'Narrator (promo voiceover, not Shelley)'
 ---
 
 speaker_1: Elevate your sales event with Shelley Walters South Africas top recommended sales speaker ranked by EO alongside Trevor Noah and Simon Sinek Dont wait to secure a strategy call today Dates are limited so book now
