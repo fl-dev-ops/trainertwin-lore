@@ -1,0 +1,1605 @@
+{
+  "activity": {
+    "job-posting": {
+      "id": "job-posting",
+      "preferred": "job posting",
+      "aliases": [
+        "job announcement",
+        "job posting"
+      ],
+      "count": 4
+    },
+    "social-media-update": {
+      "id": "social-media-update",
+      "preferred": "social media update",
+      "aliases": [
+        "social media update"
+      ],
+      "count": 2
+    },
+    "social-media-post": {
+      "id": "social-media-post",
+      "preferred": "social media post",
+      "aliases": [
+        "social media post"
+      ],
+      "count": 1
+    },
+    "test-drive": {
+      "id": "test-drive",
+      "preferred": "test drive",
+      "aliases": [
+        "test drive"
+      ],
+      "count": 1
+    },
+    "product-announcement": {
+      "id": "product-announcement",
+      "preferred": "product announcement",
+      "aliases": [
+        "product announcement"
+      ],
+      "count": 1
+    },
+    "desert-driving": {
+      "id": "desert-driving",
+      "preferred": "desert driving",
+      "aliases": [
+        "desert driving"
+      ],
+      "count": 1
+    },
+    "post-tracking": {
+      "id": "post-tracking",
+      "preferred": "post tracking",
+      "aliases": [
+        "post tracking"
+      ],
+      "count": 1
+    },
+    "media-coverage": {
+      "id": "media-coverage",
+      "preferred": "media coverage",
+      "aliases": [
+        "media coverage"
+      ],
+      "count": 1
+    },
+    "training": {
+      "id": "training",
+      "preferred": "training",
+      "aliases": [
+        "training"
+      ],
+      "count": 1
+    },
+    "press-release": {
+      "id": "press-release",
+      "preferred": "press release",
+      "aliases": [
+        "press release"
+      ],
+      "count": 1
+    },
+    "webinar-registration": {
+      "id": "webinar-registration",
+      "preferred": "webinar registration",
+      "aliases": [
+        "webinar registration"
+      ],
+      "count": 1
+    },
+    "virtual-event": {
+      "id": "virtual-event",
+      "preferred": "virtual event",
+      "aliases": [
+        "virtual event"
+      ],
+      "count": 1
+    },
+    "business-announcement": {
+      "id": "business-announcement",
+      "preferred": "business announcement",
+      "aliases": [
+        "business announcement"
+      ],
+      "count": 1
+    },
+    "recruitment-announcement": {
+      "id": "recruitment-announcement",
+      "preferred": "recruitment announcement",
+      "aliases": [
+        "recruitment announcement"
+      ],
+      "count": 1
+    },
+    "retail-training-certification": {
+      "id": "retail-training-certification",
+      "preferred": "retail training certification",
+      "aliases": [
+        "retail training certification"
+      ],
+      "count": 1
+    },
+    "store-openings": {
+      "id": "store-openings",
+      "preferred": "store openings",
+      "aliases": [
+        "store openings"
+      ],
+      "count": 1
+    },
+    "placement-announcement": {
+      "id": "placement-announcement",
+      "preferred": "placement announcement",
+      "aliases": [
+        "placement announcement"
+      ],
+      "count": 1
+    },
+    "automotive-photography": {
+      "id": "automotive-photography",
+      "preferred": "automotive photography",
+      "aliases": [
+        "automotive photography"
+      ],
+      "count": 1
+    },
+    "consulting-services": {
+      "id": "consulting-services",
+      "preferred": "consulting services",
+      "aliases": [
+        "consulting services"
+      ],
+      "count": 1
+    },
+    "auditing-and-training": {
+      "id": "auditing-and-training",
+      "preferred": "auditing and training",
+      "aliases": [
+        "auditing and training"
+      ],
+      "count": 1
+    },
+    "interview": {
+      "id": "interview",
+      "preferred": "interview",
+      "aliases": [
+        "interview"
+      ],
+      "count": 1
+    },
+    "product-launch-interview": {
+      "id": "product-launch-interview",
+      "preferred": "product launch interview",
+      "aliases": [
+        "product launch interview"
+      ],
+      "count": 1
+    }
+  },
+  "situation": {
+    "covid-19": {
+      "id": "covid-19",
+      "preferred": "covid-19",
+      "aliases": [
+        "covid-19"
+      ],
+      "count": 1
+    },
+    "covid-19-pandemic-response": {
+      "id": "covid-19-pandemic-response",
+      "preferred": "COVID-19 pandemic response",
+      "aliases": [
+        "COVID-19 pandemic response"
+      ],
+      "count": 1
+    },
+    "post-lockdown-operational-reopening": {
+      "id": "post-lockdown-operational-reopening",
+      "preferred": "post-lockdown operational reopening",
+      "aliases": [
+        "post-lockdown operational reopening"
+      ],
+      "count": 1
+    },
+    "vehicle-waiting-list-concerns": {
+      "id": "vehicle-waiting-list-concerns",
+      "preferred": "vehicle waiting list concerns",
+      "aliases": [
+        "vehicle waiting list concerns"
+      ],
+      "count": 1
+    },
+    "pandemic": {
+      "id": "pandemic",
+      "preferred": "pandemic",
+      "aliases": [
+        "pandemic"
+      ],
+      "count": 1
+    },
+    "crisis-response": {
+      "id": "crisis-response",
+      "preferred": "crisis response",
+      "aliases": [
+        "crisis response"
+      ],
+      "count": 1
+    },
+    "performing-car-stunts": {
+      "id": "performing-car-stunts",
+      "preferred": "performing car stunts",
+      "aliases": [
+        "performing car stunts"
+      ],
+      "count": 1
+    },
+    "morocco-qualifying-for-world-cup-2022-semi-finals": {
+      "id": "morocco-qualifying-for-world-cup-2022-semi-finals",
+      "preferred": "Morocco qualifying for World Cup 2022 semi-finals",
+      "aliases": [
+        "Morocco qualifying for World Cup 2022 semi-finals"
+      ],
+      "count": 1
+    },
+    "natural-disaster-condolences": {
+      "id": "natural-disaster-condolences",
+      "preferred": "natural disaster condolences",
+      "aliases": [
+        "natural disaster condolences"
+      ],
+      "count": 1
+    },
+    "challenging-and-turbulent-uk-ev-market": {
+      "id": "challenging-and-turbulent-uk-ev-market",
+      "preferred": "challenging and turbulent UK EV market",
+      "aliases": [
+        "challenging and turbulent UK EV market"
+      ],
+      "count": 1
+    }
+  },
+  "topic": {
+    "land-rover-defender": {
+      "id": "land-rover-defender",
+      "preferred": "Land Rover Defender",
+      "aliases": [
+        "Land Rover Defender"
+      ],
+      "count": 10
+    },
+    "social-media-metadata": {
+      "id": "social-media-metadata",
+      "preferred": "social media metadata",
+      "aliases": [
+        "social media metadata"
+      ],
+      "count": 4
+    },
+    "expo-2020-dubai": {
+      "id": "expo-2020-dubai",
+      "preferred": "Expo 2020 Dubai",
+      "aliases": [
+        "Expo 2020",
+        "Expo 2020 Dubai"
+      ],
+      "count": 3
+    },
+    "customer-experience": {
+      "id": "customer-experience",
+      "preferred": "customer experience",
+      "aliases": [
+        "customer experience"
+      ],
+      "count": 2
+    },
+    "social-media-update": {
+      "id": "social-media-update",
+      "preferred": "social media update",
+      "aliases": [
+        "social media update"
+      ],
+      "count": 2
+    },
+    "retrofit": {
+      "id": "retrofit",
+      "preferred": "retrofit",
+      "aliases": [
+        "retrofit"
+      ],
+      "count": 2
+    },
+    "leadership": {
+      "id": "leadership",
+      "preferred": "leadership",
+      "aliases": [
+        "leadership"
+      ],
+      "count": 2
+    },
+    "electric-vehicles": {
+      "id": "electric-vehicles",
+      "preferred": "electric vehicles",
+      "aliases": [
+        "electric vehicles"
+      ],
+      "count": 2
+    },
+    "jaguar-f-pace": {
+      "id": "jaguar-f-pace",
+      "preferred": "Jaguar F-PACE",
+      "aliases": [
+        "Jaguar F-PACE",
+        "Jaguar F-Pace"
+      ],
+      "count": 2
+    },
+    "jaguar-xf": {
+      "id": "jaguar-xf",
+      "preferred": "Jaguar XF",
+      "aliases": [
+        "Jaguar XF"
+      ],
+      "count": 2
+    },
+    "peugeot-9x8": {
+      "id": "peugeot-9x8",
+      "preferred": "Peugeot 9X8",
+      "aliases": [
+        "Peugeot 9X8"
+      ],
+      "count": 2
+    },
+    "recruitment": {
+      "id": "recruitment",
+      "preferred": "recruitment",
+      "aliases": [
+        "recruitment"
+      ],
+      "count": 2
+    },
+    "brand-advertising": {
+      "id": "brand-advertising",
+      "preferred": "brand advertising",
+      "aliases": [
+        "brand advertising",
+        "brand promotion"
+      ],
+      "count": 2
+    },
+    "french-rugby-team-xv-de-france": {
+      "id": "french-rugby-team-xv-de-france",
+      "preferred": "French Rugby Team (XV de France)",
+      "aliases": [
+        "French Rugby Team (XV de France)",
+        "XV de France"
+      ],
+      "count": 2
+    },
+    "automotive-sales-records": {
+      "id": "automotive-sales-records",
+      "preferred": "automotive sales records",
+      "aliases": [
+        "automotive sales records"
+      ],
+      "count": 1
+    },
+    "urban-mobility": {
+      "id": "urban-mobility",
+      "preferred": "urban mobility",
+      "aliases": [
+        "urban mobility"
+      ],
+      "count": 1
+    },
+    "dealership-facility-excellence": {
+      "id": "dealership-facility-excellence",
+      "preferred": "dealership facility excellence",
+      "aliases": [
+        "dealership facility excellence"
+      ],
+      "count": 1
+    },
+    "land-rover": {
+      "id": "land-rover",
+      "preferred": "Land Rover",
+      "aliases": [
+        "Land Rover"
+      ],
+      "count": 1
+    },
+    "market-launch": {
+      "id": "market-launch",
+      "preferred": "market launch",
+      "aliases": [
+        "market launch"
+      ],
+      "count": 1
+    },
+    "team-performance-and-culture": {
+      "id": "team-performance-and-culture",
+      "preferred": "team performance and culture",
+      "aliases": [
+        "team performance and culture"
+      ],
+      "count": 1
+    },
+    "suv-segment": {
+      "id": "suv-segment",
+      "preferred": "SUV segment",
+      "aliases": [
+        "SUV segment"
+      ],
+      "count": 1
+    },
+    "automotive-activity": {
+      "id": "automotive-activity",
+      "preferred": "automotive activity",
+      "aliases": [
+        "automotive activity"
+      ],
+      "count": 1
+    },
+    "brand-milestone": {
+      "id": "brand-milestone",
+      "preferred": "brand milestone",
+      "aliases": [
+        "brand milestone"
+      ],
+      "count": 1
+    },
+    "mahmoudia-motors": {
+      "id": "mahmoudia-motors",
+      "preferred": "Mahmoudia Motors",
+      "aliases": [
+        "Mahmoudia Motors"
+      ],
+      "count": 1
+    },
+    "land-rover-activity": {
+      "id": "land-rover-activity",
+      "preferred": "Land Rover activity",
+      "aliases": [
+        "Land Rover activity"
+      ],
+      "count": 1
+    },
+    "brand-response": {
+      "id": "brand-response",
+      "preferred": "brand response",
+      "aliases": [
+        "brand response"
+      ],
+      "count": 1
+    },
+    "showroom-v-hicules-d-occasion": {
+      "id": "showroom-v-hicules-d-occasion",
+      "preferred": "showroom véhicules d'occasion",
+      "aliases": [
+        "showroom véhicules d'occasion"
+      ],
+      "count": 1
+    },
+    "land-rover-defender-coronavirus-response": {
+      "id": "land-rover-defender-coronavirus-response",
+      "preferred": "Land Rover Defender coronavirus response",
+      "aliases": [
+        "Land Rover Defender coronavirus response"
+      ],
+      "count": 1
+    },
+    "business-initiatives": {
+      "id": "business-initiatives",
+      "preferred": "business initiatives",
+      "aliases": [
+        "business initiatives"
+      ],
+      "count": 1
+    },
+    "parts-distribution-centre": {
+      "id": "parts-distribution-centre",
+      "preferred": "parts distribution centre",
+      "aliases": [
+        "parts distribution centre"
+      ],
+      "count": 1
+    },
+    "facility-ground-breaking": {
+      "id": "facility-ground-breaking",
+      "preferred": "facility ground-breaking",
+      "aliases": [
+        "facility ground-breaking"
+      ],
+      "count": 1
+    },
+    "solidarity-initiatives": {
+      "id": "solidarity-initiatives",
+      "preferred": "solidarity initiatives",
+      "aliases": [
+        "solidarity initiatives"
+      ],
+      "count": 1
+    },
+    "brand-partnership": {
+      "id": "brand-partnership",
+      "preferred": "brand partnership",
+      "aliases": [
+        "brand partnership"
+      ],
+      "count": 1
+    },
+    "land-rover-evoque-and-discovery-sport": {
+      "id": "land-rover-evoque-and-discovery-sport",
+      "preferred": "Land Rover Evoque and Discovery Sport",
+      "aliases": [
+        "Land Rover Evoque and Discovery Sport"
+      ],
+      "count": 1
+    },
+    "nation-branding": {
+      "id": "nation-branding",
+      "preferred": "nation branding",
+      "aliases": [
+        "nation branding"
+      ],
+      "count": 1
+    },
+    "resuming-automotive-production": {
+      "id": "resuming-automotive-production",
+      "preferred": "resuming automotive production",
+      "aliases": [
+        "resuming automotive production"
+      ],
+      "count": 1
+    },
+    "social-media-post-metadata": {
+      "id": "social-media-post-metadata",
+      "preferred": "social media post metadata",
+      "aliases": [
+        "social media post metadata"
+      ],
+      "count": 1
+    },
+    "ramadan-greetings": {
+      "id": "ramadan-greetings",
+      "preferred": "Ramadan greetings",
+      "aliases": [
+        "Ramadan greetings"
+      ],
+      "count": 1
+    },
+    "accessories": {
+      "id": "accessories",
+      "preferred": "accessories",
+      "aliases": [
+        "accessories"
+      ],
+      "count": 1
+    },
+    "executive-congratulations": {
+      "id": "executive-congratulations",
+      "preferred": "executive congratulations",
+      "aliases": [
+        "executive congratulations"
+      ],
+      "count": 1
+    },
+    "showroom-invitation": {
+      "id": "showroom-invitation",
+      "preferred": "showroom invitation",
+      "aliases": [
+        "showroom invitation"
+      ],
+      "count": 1
+    },
+    "jaguar-e-pace-and-f-pace": {
+      "id": "jaguar-e-pace-and-f-pace",
+      "preferred": "Jaguar E-PACE and F-PACE",
+      "aliases": [
+        "Jaguar E-PACE and F-PACE"
+      ],
+      "count": 1
+    },
+    "new-defender": {
+      "id": "new-defender",
+      "preferred": "New Defender",
+      "aliases": [
+        "New Defender"
+      ],
+      "count": 1
+    },
+    "automotive-manufacturing": {
+      "id": "automotive-manufacturing",
+      "preferred": "automotive manufacturing",
+      "aliases": [
+        "automotive manufacturing"
+      ],
+      "count": 1
+    },
+    "eid-mubarak": {
+      "id": "eid-mubarak",
+      "preferred": "Eid Mubarak",
+      "aliases": [
+        "Eid Mubarak"
+      ],
+      "count": 1
+    },
+    "technology": {
+      "id": "technology",
+      "preferred": "technology",
+      "aliases": [
+        "technology"
+      ],
+      "count": 1
+    },
+    "agent-garbo": {
+      "id": "agent-garbo",
+      "preferred": "Agent Garbo",
+      "aliases": [
+        "Agent Garbo"
+      ],
+      "count": 1
+    },
+    "d-day-espionage": {
+      "id": "d-day-espionage",
+      "preferred": "D-Day espionage",
+      "aliases": [
+        "D-Day espionage"
+      ],
+      "count": 1
+    },
+    "defender-d240-first-edition": {
+      "id": "defender-d240-first-edition",
+      "preferred": "Defender D240 First Edition",
+      "aliases": [
+        "Defender D240 First Edition"
+      ],
+      "count": 1
+    },
+    "defender-110-d240-se": {
+      "id": "defender-110-d240-se",
+      "preferred": "Defender 110 D240 SE",
+      "aliases": [
+        "Defender 110 D240 SE"
+      ],
+      "count": 1
+    },
+    "digital-buying-experience": {
+      "id": "digital-buying-experience",
+      "preferred": "digital buying experience",
+      "aliases": [
+        "digital buying experience"
+      ],
+      "count": 1
+    },
+    "wellbeing-and-community-support": {
+      "id": "wellbeing-and-community-support",
+      "preferred": "wellbeing and community support",
+      "aliases": [
+        "wellbeing and community support"
+      ],
+      "count": 1
+    },
+    "gerry-mcgovern": {
+      "id": "gerry-mcgovern",
+      "preferred": "Gerry McGovern",
+      "aliases": [
+        "Gerry McGovern"
+      ],
+      "count": 1
+    },
+    "vehicle-availability": {
+      "id": "vehicle-availability",
+      "preferred": "vehicle availability",
+      "aliases": [
+        "vehicle availability"
+      ],
+      "count": 1
+    },
+    "vehicle-testing": {
+      "id": "vehicle-testing",
+      "preferred": "vehicle testing",
+      "aliases": [
+        "vehicle testing"
+      ],
+      "count": 1
+    },
+    "inventory-updates": {
+      "id": "inventory-updates",
+      "preferred": "inventory updates",
+      "aliases": [
+        "inventory updates"
+      ],
+      "count": 1
+    },
+    "defender": {
+      "id": "defender",
+      "preferred": "defender",
+      "aliases": [
+        "defender"
+      ],
+      "count": 1
+    },
+    "social-media-sharing": {
+      "id": "social-media-sharing",
+      "preferred": "social media sharing",
+      "aliases": [
+        "social media sharing"
+      ],
+      "count": 1
+    },
+    "automotive-engine-manufacturing": {
+      "id": "automotive-engine-manufacturing",
+      "preferred": "automotive engine manufacturing",
+      "aliases": [
+        "automotive engine manufacturing"
+      ],
+      "count": 1
+    },
+    "electric-and-off-road-vehicles": {
+      "id": "electric-and-off-road-vehicles",
+      "preferred": "electric and off-road vehicles",
+      "aliases": [
+        "electric and off-road vehicles"
+      ],
+      "count": 1
+    },
+    "automotive-showroom-experience": {
+      "id": "automotive-showroom-experience",
+      "preferred": "automotive showroom experience",
+      "aliases": [
+        "automotive showroom experience"
+      ],
+      "count": 1
+    },
+    "electric-vehicle-range-performance": {
+      "id": "electric-vehicle-range-performance",
+      "preferred": "electric vehicle range performance",
+      "aliases": [
+        "electric vehicle range performance"
+      ],
+      "count": 1
+    },
+    "bespoke-department-operations": {
+      "id": "bespoke-department-operations",
+      "preferred": "bespoke department operations",
+      "aliases": [
+        "bespoke department operations"
+      ],
+      "count": 1
+    },
+    "wine-harvest": {
+      "id": "wine-harvest",
+      "preferred": "wine harvest",
+      "aliases": [
+        "wine harvest"
+      ],
+      "count": 1
+    },
+    "french-luxury-watches": {
+      "id": "french-luxury-watches",
+      "preferred": "French luxury watches",
+      "aliases": [
+        "French luxury watches"
+      ],
+      "count": 1
+    },
+    "inspirational-content": {
+      "id": "inspirational-content",
+      "preferred": "inspirational content",
+      "aliases": [
+        "inspirational content"
+      ],
+      "count": 1
+    },
+    "jaguar-f-pace-plug-in-hybrid-electric": {
+      "id": "jaguar-f-pace-plug-in-hybrid-electric",
+      "preferred": "Jaguar F-PACE Plug-in Hybrid Electric",
+      "aliases": [
+        "Jaguar F-PACE Plug-in Hybrid Electric"
+      ],
+      "count": 1
+    },
+    "initiative-recognition": {
+      "id": "initiative-recognition",
+      "preferred": "initiative recognition",
+      "aliases": [
+        "initiative recognition"
+      ],
+      "count": 1
+    },
+    "bottoms-up-draft-beer-system": {
+      "id": "bottoms-up-draft-beer-system",
+      "preferred": "Bottoms Up draft beer system",
+      "aliases": [
+        "Bottoms Up draft beer system"
+      ],
+      "count": 1
+    },
+    "land-rover-success": {
+      "id": "land-rover-success",
+      "preferred": "Land Rover success",
+      "aliases": [
+        "Land Rover success"
+      ],
+      "count": 1
+    },
+    "jaguar-land-rover-financial-recovery": {
+      "id": "jaguar-land-rover-financial-recovery",
+      "preferred": "Jaguar Land Rover financial recovery",
+      "aliases": [
+        "Jaguar Land Rover financial recovery"
+      ],
+      "count": 1
+    },
+    "pre-order-launch": {
+      "id": "pre-order-launch",
+      "preferred": "pre-order launch",
+      "aliases": [
+        "pre-order launch"
+      ],
+      "count": 1
+    },
+    "sherwood-green-jaguar": {
+      "id": "sherwood-green-jaguar",
+      "preferred": "Sherwood Green Jaguar",
+      "aliases": [
+        "Sherwood Green Jaguar"
+      ],
+      "count": 1
+    },
+    "luxury-car-design": {
+      "id": "luxury-car-design",
+      "preferred": "luxury car design",
+      "aliases": [
+        "luxury car design"
+      ],
+      "count": 1
+    },
+    "qatar-foundation-golf-championship": {
+      "id": "qatar-foundation-golf-championship",
+      "preferred": "Qatar Foundation Golf Championship",
+      "aliases": [
+        "Qatar Foundation Golf Championship"
+      ],
+      "count": 1
+    },
+    "year-end-reflection": {
+      "id": "year-end-reflection",
+      "preferred": "year-end reflection",
+      "aliases": [
+        "year-end reflection"
+      ],
+      "count": 1
+    },
+    "jaguar-i-pace": {
+      "id": "jaguar-i-pace",
+      "preferred": "Jaguar I-Pace",
+      "aliases": [
+        "Jaguar I-Pace"
+      ],
+      "count": 1
+    },
+    "new-year-greetings": {
+      "id": "new-year-greetings",
+      "preferred": "New Year greetings",
+      "aliases": [
+        "New Year greetings"
+      ],
+      "count": 1
+    },
+    "logistics": {
+      "id": "logistics",
+      "preferred": "logistics",
+      "aliases": [
+        "logistics"
+      ],
+      "count": 1
+    },
+    "land-rover-defender-performance": {
+      "id": "land-rover-defender-performance",
+      "preferred": "Land Rover Defender performance",
+      "aliases": [
+        "Land Rover Defender performance"
+      ],
+      "count": 1
+    },
+    "sono-motors-sion": {
+      "id": "sono-motors-sion",
+      "preferred": "Sono Motors Sion",
+      "aliases": [
+        "Sono Motors Sion"
+      ],
+      "count": 1
+    },
+    "achievement": {
+      "id": "achievement",
+      "preferred": "achievement",
+      "aliases": [
+        "achievement"
+      ],
+      "count": 1
+    },
+    "automotive-advertising": {
+      "id": "automotive-advertising",
+      "preferred": "automotive advertising",
+      "aliases": [
+        "automotive advertising"
+      ],
+      "count": 1
+    },
+    "showroom-design": {
+      "id": "showroom-design",
+      "preferred": "showroom design",
+      "aliases": [
+        "showroom design"
+      ],
+      "count": 1
+    },
+    "world-tennis-day": {
+      "id": "world-tennis-day",
+      "preferred": "World Tennis Day",
+      "aliases": [
+        "World Tennis Day"
+      ],
+      "count": 1
+    },
+    "team-congratulations": {
+      "id": "team-congratulations",
+      "preferred": "team congratulations",
+      "aliases": [
+        "team congratulations"
+      ],
+      "count": 1
+    },
+    "augmented-reality": {
+      "id": "augmented-reality",
+      "preferred": "augmented reality",
+      "aliases": [
+        "augmented reality"
+      ],
+      "count": 1
+    },
+    "electric-vehicle-conversion-kits": {
+      "id": "electric-vehicle-conversion-kits",
+      "preferred": "electric vehicle conversion kits",
+      "aliases": [
+        "electric vehicle conversion kits"
+      ],
+      "count": 1
+    },
+    "kindness-and-gratitude": {
+      "id": "kindness-and-gratitude",
+      "preferred": "kindness and gratitude",
+      "aliases": [
+        "kindness and gratitude"
+      ],
+      "count": 1
+    },
+    "consulting-expansion": {
+      "id": "consulting-expansion",
+      "preferred": "consulting expansion",
+      "aliases": [
+        "consulting expansion"
+      ],
+      "count": 1
+    },
+    "workplace-culture": {
+      "id": "workplace-culture",
+      "preferred": "workplace culture",
+      "aliases": [
+        "workplace culture"
+      ],
+      "count": 1
+    },
+    "cheetah-sightings-in-india": {
+      "id": "cheetah-sightings-in-india",
+      "preferred": "cheetah sightings in India",
+      "aliases": [
+        "cheetah sightings in India"
+      ],
+      "count": 1
+    },
+    "spacex-photography": {
+      "id": "spacex-photography",
+      "preferred": "SpaceX photography",
+      "aliases": [
+        "SpaceX photography"
+      ],
+      "count": 1
+    },
+    "falcons-accuracy-in-crossing": {
+      "id": "falcons-accuracy-in-crossing",
+      "preferred": "Falcons accuracy in crossing",
+      "aliases": [
+        "Falcons accuracy in crossing"
+      ],
+      "count": 1
+    },
+    "range-rover-sport-ultimate-edition": {
+      "id": "range-rover-sport-ultimate-edition",
+      "preferred": "Range Rover Sport Ultimate Edition",
+      "aliases": [
+        "Range Rover Sport Ultimate Edition"
+      ],
+      "count": 1
+    },
+    "himalaya-from-space": {
+      "id": "himalaya-from-space",
+      "preferred": "Himalaya from space",
+      "aliases": [
+        "Himalaya from space"
+      ],
+      "count": 1
+    },
+    "leadership-and-compassion": {
+      "id": "leadership-and-compassion",
+      "preferred": "leadership and compassion",
+      "aliases": [
+        "leadership and compassion"
+      ],
+      "count": 1
+    },
+    "electric-car-charging": {
+      "id": "electric-car-charging",
+      "preferred": "electric car charging",
+      "aliases": [
+        "electric car charging"
+      ],
+      "count": 1
+    },
+    "24-hours-of-le-mans": {
+      "id": "24-hours-of-le-mans",
+      "preferred": "24 Hours of Le Mans",
+      "aliases": [
+        "24 Hours of Le Mans"
+      ],
+      "count": 1
+    },
+    "competitor-advertising": {
+      "id": "competitor-advertising",
+      "preferred": "competitor advertising",
+      "aliases": [
+        "competitor advertising"
+      ],
+      "count": 1
+    },
+    "tribute-to-first-responders": {
+      "id": "tribute-to-first-responders",
+      "preferred": "tribute to first responders",
+      "aliases": [
+        "tribute to first responders"
+      ],
+      "count": 1
+    },
+    "boeing-787-dreamliner": {
+      "id": "boeing-787-dreamliner",
+      "preferred": "Boeing 787 Dreamliner",
+      "aliases": [
+        "Boeing 787 Dreamliner"
+      ],
+      "count": 1
+    },
+    "stellantis-lancia": {
+      "id": "stellantis-lancia",
+      "preferred": "Stellantis Lancia",
+      "aliases": [
+        "Stellantis Lancia"
+      ],
+      "count": 1
+    },
+    "artificial-diving-attractions": {
+      "id": "artificial-diving-attractions",
+      "preferred": "artificial diving attractions",
+      "aliases": [
+        "artificial diving attractions"
+      ],
+      "count": 1
+    },
+    "testimonial": {
+      "id": "testimonial",
+      "preferred": "testimonial",
+      "aliases": [
+        "testimonial"
+      ],
+      "count": 1
+    },
+    "personal-reflection": {
+      "id": "personal-reflection",
+      "preferred": "personal reflection",
+      "aliases": [
+        "personal reflection"
+      ],
+      "count": 1
+    },
+    "automotive-updates": {
+      "id": "automotive-updates",
+      "preferred": "automotive updates",
+      "aliases": [
+        "automotive updates"
+      ],
+      "count": 1
+    },
+    "tokyo-2020-olympics-performance": {
+      "id": "tokyo-2020-olympics-performance",
+      "preferred": "Tokyo 2020 Olympics performance",
+      "aliases": [
+        "Tokyo 2020 Olympics performance"
+      ],
+      "count": 1
+    },
+    "tool-recommendation": {
+      "id": "tool-recommendation",
+      "preferred": "tool recommendation",
+      "aliases": [
+        "tool recommendation"
+      ],
+      "count": 1
+    },
+    "vehicle-retrofit": {
+      "id": "vehicle-retrofit",
+      "preferred": "vehicle retrofit",
+      "aliases": [
+        "vehicle retrofit"
+      ],
+      "count": 1
+    },
+    "mobile-solar-energy": {
+      "id": "mobile-solar-energy",
+      "preferred": "mobile solar energy",
+      "aliases": [
+        "mobile solar energy"
+      ],
+      "count": 1
+    },
+    "manufacturing-technology": {
+      "id": "manufacturing-technology",
+      "preferred": "manufacturing technology",
+      "aliases": [
+        "manufacturing technology"
+      ],
+      "count": 1
+    },
+    "aerobatics-stunt": {
+      "id": "aerobatics-stunt",
+      "preferred": "aerobatics stunt",
+      "aliases": [
+        "aerobatics stunt"
+      ],
+      "count": 1
+    },
+    "production-car-performance": {
+      "id": "production-car-performance",
+      "preferred": "production car performance",
+      "aliases": [
+        "production car performance"
+      ],
+      "count": 1
+    },
+    "jacques-chirac": {
+      "id": "jacques-chirac",
+      "preferred": "Jacques Chirac",
+      "aliases": [
+        "Jacques Chirac"
+      ],
+      "count": 1
+    },
+    "off-road-driving": {
+      "id": "off-road-driving",
+      "preferred": "off-road driving",
+      "aliases": [
+        "off-road driving"
+      ],
+      "count": 1
+    },
+    "visual-effects": {
+      "id": "visual-effects",
+      "preferred": "visual effects",
+      "aliases": [
+        "visual effects"
+      ],
+      "count": 1
+    },
+    "stunt-driving": {
+      "id": "stunt-driving",
+      "preferred": "stunt driving",
+      "aliases": [
+        "stunt driving"
+      ],
+      "count": 1
+    },
+    "autonomous-mobility-vision": {
+      "id": "autonomous-mobility-vision",
+      "preferred": "autonomous mobility vision",
+      "aliases": [
+        "autonomous mobility vision"
+      ],
+      "count": 1
+    },
+    "changing-consumer-behavior": {
+      "id": "changing-consumer-behavior",
+      "preferred": "changing consumer behavior",
+      "aliases": [
+        "changing consumer behavior"
+      ],
+      "count": 1
+    },
+    "social-media-engagement": {
+      "id": "social-media-engagement",
+      "preferred": "social media engagement",
+      "aliases": [
+        "social media engagement"
+      ],
+      "count": 1
+    },
+    "morocco-economic-growth": {
+      "id": "morocco-economic-growth",
+      "preferred": "Morocco economic growth",
+      "aliases": [
+        "Morocco economic growth"
+      ],
+      "count": 1
+    },
+    "ain-dubai": {
+      "id": "ain-dubai",
+      "preferred": "Ain Dubai",
+      "aliases": [
+        "Ain Dubai"
+      ],
+      "count": 1
+    },
+    "sema-jeep": {
+      "id": "sema-jeep",
+      "preferred": "SEMA Jeep",
+      "aliases": [
+        "SEMA Jeep"
+      ],
+      "count": 1
+    },
+    "leadership-in-a-post-pandemic-world": {
+      "id": "leadership-in-a-post-pandemic-world",
+      "preferred": "leadership in a post-pandemic world",
+      "aliases": [
+        "leadership in a post-pandemic world"
+      ],
+      "count": 1
+    },
+    "automotive-consultancy-launch": {
+      "id": "automotive-consultancy-launch",
+      "preferred": "automotive consultancy launch",
+      "aliases": [
+        "automotive consultancy launch"
+      ],
+      "count": 1
+    },
+    "rugby": {
+      "id": "rugby",
+      "preferred": "rugby",
+      "aliases": [
+        "rugby"
+      ],
+      "count": 1
+    },
+    "internship": {
+      "id": "internship",
+      "preferred": "internship",
+      "aliases": [
+        "internship"
+      ],
+      "count": 1
+    },
+    "artistic-appreciation": {
+      "id": "artistic-appreciation",
+      "preferred": "artistic appreciation",
+      "aliases": [
+        "artistic appreciation"
+      ],
+      "count": 1
+    },
+    "marketing-and-communication-internship": {
+      "id": "marketing-and-communication-internship",
+      "preferred": "marketing and communication internship",
+      "aliases": [
+        "marketing and communication internship"
+      ],
+      "count": 1
+    },
+    "turning-waste-into-art": {
+      "id": "turning-waste-into-art",
+      "preferred": "turning waste into art",
+      "aliases": [
+        "turning waste into art"
+      ],
+      "count": 1
+    },
+    "smart-solution": {
+      "id": "smart-solution",
+      "preferred": "smart solution",
+      "aliases": [
+        "smart solution"
+      ],
+      "count": 1
+    },
+    "sailing": {
+      "id": "sailing",
+      "preferred": "sailing",
+      "aliases": [
+        "sailing"
+      ],
+      "count": 1
+    },
+    "nature-conservation": {
+      "id": "nature-conservation",
+      "preferred": "nature conservation",
+      "aliases": [
+        "nature conservation"
+      ],
+      "count": 1
+    },
+    "jeep-wrangler-event-participation": {
+      "id": "jeep-wrangler-event-participation",
+      "preferred": "Jeep Wrangler event participation",
+      "aliases": [
+        "Jeep Wrangler event participation"
+      ],
+      "count": 1
+    },
+    "inspiration": {
+      "id": "inspiration",
+      "preferred": "inspiration",
+      "aliases": [
+        "inspiration"
+      ],
+      "count": 1
+    },
+    "technology-and-marketing-innovation": {
+      "id": "technology-and-marketing-innovation",
+      "preferred": "technology and marketing innovation",
+      "aliases": [
+        "technology and marketing innovation"
+      ],
+      "count": 1
+    },
+    "stellantis-dare-forward-jeep-bev": {
+      "id": "stellantis-dare-forward-jeep-bev",
+      "preferred": "Stellantis Dare Forward Jeep BEV",
+      "aliases": [
+        "Stellantis Dare Forward Jeep BEV"
+      ],
+      "count": 1
+    },
+    "digital-recruitment-fair": {
+      "id": "digital-recruitment-fair",
+      "preferred": "digital recruitment fair",
+      "aliases": [
+        "digital recruitment fair"
+      ],
+      "count": 1
+    },
+    "professional-certification": {
+      "id": "professional-certification",
+      "preferred": "professional certification",
+      "aliases": [
+        "professional certification"
+      ],
+      "count": 1
+    },
+    "innovation-feedback": {
+      "id": "innovation-feedback",
+      "preferred": "innovation feedback",
+      "aliases": [
+        "innovation feedback"
+      ],
+      "count": 1
+    },
+    "morocco-world-cup-qualification": {
+      "id": "morocco-world-cup-qualification",
+      "preferred": "Morocco World Cup qualification",
+      "aliases": [
+        "Morocco World Cup qualification"
+      ],
+      "count": 1
+    },
+    "dubai-city-impressions": {
+      "id": "dubai-city-impressions",
+      "preferred": "Dubai city impressions",
+      "aliases": [
+        "Dubai city impressions"
+      ],
+      "count": 1
+    },
+    "morocco-earthquake-response": {
+      "id": "morocco-earthquake-response",
+      "preferred": "Morocco earthquake response",
+      "aliases": [
+        "Morocco earthquake response"
+      ],
+      "count": 1
+    },
+    "sustainability-technology": {
+      "id": "sustainability-technology",
+      "preferred": "sustainability technology",
+      "aliases": [
+        "sustainability technology"
+      ],
+      "count": 1
+    },
+    "retail-expansion": {
+      "id": "retail-expansion",
+      "preferred": "retail expansion",
+      "aliases": [
+        "retail expansion"
+      ],
+      "count": 1
+    },
+    "emirateshr-endorsement": {
+      "id": "emirateshr-endorsement",
+      "preferred": "EmiratesHR endorsement",
+      "aliases": [
+        "EmiratesHR endorsement"
+      ],
+      "count": 1
+    },
+    "career-update": {
+      "id": "career-update",
+      "preferred": "career update",
+      "aliases": [
+        "career update"
+      ],
+      "count": 1
+    },
+    "executive-recruitment": {
+      "id": "executive-recruitment",
+      "preferred": "executive recruitment",
+      "aliases": [
+        "executive recruitment"
+      ],
+      "count": 1
+    },
+    "market-expansion": {
+      "id": "market-expansion",
+      "preferred": "market expansion",
+      "aliases": [
+        "market expansion"
+      ],
+      "count": 1
+    },
+    "continuous-improvement": {
+      "id": "continuous-improvement",
+      "preferred": "continuous improvement",
+      "aliases": [
+        "continuous improvement"
+      ],
+      "count": 1
+    },
+    "company-profile-update": {
+      "id": "company-profile-update",
+      "preferred": "company profile update",
+      "aliases": [
+        "company profile update"
+      ],
+      "count": 1
+    },
+    "ev-residual-value": {
+      "id": "ev-residual-value",
+      "preferred": "EV residual value",
+      "aliases": [
+        "EV residual value"
+      ],
+      "count": 1
+    },
+    "lotus-evija": {
+      "id": "lotus-evija",
+      "preferred": "Lotus Evija",
+      "aliases": [
+        "Lotus Evija"
+      ],
+      "count": 1
+    },
+    "company-mission-and-core-values": {
+      "id": "company-mission-and-core-values",
+      "preferred": "company mission and core values",
+      "aliases": [
+        "company mission and core values"
+      ],
+      "count": 1
+    },
+    "office-location-and-contact-details": {
+      "id": "office-location-and-contact-details",
+      "preferred": "office location and contact details",
+      "aliases": [
+        "office location and contact details"
+      ],
+      "count": 1
+    },
+    "jeep-wrangler-4xe": {
+      "id": "jeep-wrangler-4xe",
+      "preferred": "Jeep Wrangler 4xe",
+      "aliases": [
+        "Jeep Wrangler 4xe"
+      ],
+      "count": 1
+    },
+    "jlr-importer-access": {
+      "id": "jlr-importer-access",
+      "preferred": "JLR IMPORTER access",
+      "aliases": [
+        "JLR IMPORTER access"
+      ],
+      "count": 1
+    },
+    "automotive-consultancy": {
+      "id": "automotive-consultancy",
+      "preferred": "automotive consultancy",
+      "aliases": [
+        "automotive consultancy"
+      ],
+      "count": 1
+    },
+    "operations-improvements": {
+      "id": "operations-improvements",
+      "preferred": "operations improvements",
+      "aliases": [
+        "operations improvements"
+      ],
+      "count": 1
+    },
+    "executive-automotive-management": {
+      "id": "executive-automotive-management",
+      "preferred": "executive automotive management",
+      "aliases": [
+        "executive automotive management"
+      ],
+      "count": 1
+    },
+    "regional-performance-management": {
+      "id": "regional-performance-management",
+      "preferred": "regional performance management",
+      "aliases": [
+        "regional performance management"
+      ],
+      "count": 1
+    },
+    "dealership-operations": {
+      "id": "dealership-operations",
+      "preferred": "dealership operations",
+      "aliases": [
+        "dealership operations"
+      ],
+      "count": 1
+    },
+    "nps-and-csi-improvement": {
+      "id": "nps-and-csi-improvement",
+      "preferred": "NPS and CSI improvement",
+      "aliases": [
+        "NPS and CSI improvement"
+      ],
+      "count": 1
+    },
+    "range-rover": {
+      "id": "range-rover",
+      "preferred": "Range Rover",
+      "aliases": [
+        "Range Rover"
+      ],
+      "count": 1
+    },
+    "lancement-produit": {
+      "id": "lancement-produit",
+      "preferred": "lancement produit",
+      "aliases": [
+        "lancement produit"
+      ],
+      "count": 1
+    },
+    "range-rover-evoque": {
+      "id": "range-rover-evoque",
+      "preferred": "Range Rover Evoque",
+      "aliases": [
+        "Range Rover Evoque"
+      ],
+      "count": 1
+    }
+  }
+}

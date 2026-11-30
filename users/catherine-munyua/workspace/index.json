@@ -1,0 +1,2380 @@
+{
+  "sources": {
+    "linkedin-posts-2020-02-03-i-will-speak-on-how-md-ed594bbd59": {
+      "path": "linkedin/posts/2020-02-03-i-will-speak-on-how.md",
+      "sha256": "e307fb8d21ea2febdaf2d86396c95e66ad3e91e8c1aa6a5d6f247b79e2a74459",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-02-06-yesterday-i-spoke-to-the-md-5d8b038f5d": {
+      "path": "linkedin/posts/2020-02-06-yesterday-i-spoke-to-the.md",
+      "sha256": "ce97f06022b646d070ac3203b11c4c6d97f520ffc62526aaaf46f440c00cda6f",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-01-09-httpslnkdindyscjhz-md-6d8023a2b3": {
+      "path": "linkedin/posts/2020-01-09-httpslnkdindyscjhz.md",
+      "sha256": "ee10fbd304c1e25d39acdad0e022d3f3aa38c7728ea712db660123a45c61a9bc",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-02-06-6631187143765045248-md-563dcc53a8": {
+      "path": "linkedin/posts/2020-02-06-6631187143765045248.md",
+      "sha256": "c26866a45d5fe5a7ece9fe841463bff950349bdbe7ac7cbaf1cef13c27cdceff",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-01-22-our-past-experiences-bear-upon-md-fefce7c952": {
+      "path": "linkedin/posts/2020-01-22-our-past-experiences-bear-upon.md",
+      "sha256": "eef596348d01ba21dd071cea4907d2f740c770257506783c0ee961d46dafb9a5",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-01-15-new-video-2020-for-me-md-747c7e188b": {
+      "path": "linkedin/posts/2020-01-15-new-video-2020-for-me.md",
+      "sha256": "579dd88e2bc89d122d4d4c690ea779f169768a5494d04fa9343ec0ef201fba10",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-02-14-6634136199214710784-md-6a7b575213": {
+      "path": "linkedin/posts/2020-02-14-6634136199214710784.md",
+      "sha256": "4460c7ee9f42a4bc079adabf3363da4a8ac4d1877021116fa175d17a3ffa0cad",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-02-19-new-video-leadspeakreach-speakingisalife-md-16eaeb7070": {
+      "path": "linkedin/posts/2020-02-19-new-video-leadspeakreach-speakingisalife.md",
+      "sha256": "11dddfe552b202d30a93ed5e6cb066faf1bf4a94a34ba3baa0fd578dddc5bfd1",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-02-14-new-video-our-feelings-and-md-780b38e4a1": {
+      "path": "linkedin/posts/2020-02-14-new-video-our-feelings-and.md",
+      "sha256": "424f796c8ebb64e51f6895f8120c70fce39f6df40fe075ceab4cefadf6ced56c",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-11-6643593096992997376-md-a86fdbb246": {
+      "path": "linkedin/posts/2020-03-11-6643593096992997376.md",
+      "sha256": "286f36adcf3b60024a440bc8f3da3605aef0e003acf31e86755209810de7b715",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-01-08-perception-plays-a-key-role-md-e865a74d74": {
+      "path": "linkedin/posts/2020-01-08-perception-plays-a-key-role.md",
+      "sha256": "11a7688b2c701882a7be8d011de923df69a04432ef68dea58b7fa1446ad08558",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-20-this-is-useful-md-b1ff852e3b": {
+      "path": "linkedin/posts/2020-03-20-this-is-useful.md",
+      "sha256": "bad52c4c1a6753d40def4672b170923f6966ecc3b5cf220ff8686d659e67a489",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-02-20-if-your-negotiations-skills-are-md-68ca874940": {
+      "path": "linkedin/posts/2020-02-20-if-your-negotiations-skills-are.md",
+      "sha256": "d9898c86382b08a089d8e469a083105963aa5083d24d03c343e22abd74b0b6a3",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-04-17-new-video-as-we-slow-md-c4b3e814b2": {
+      "path": "linkedin/posts/2020-04-17-new-video-as-we-slow.md",
+      "sha256": "72f6be5f9c7dc9df7c597493246ad05560c1953fcb24ad19de09201a6a9185b8",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-11-happy-wednesday-speakers-new-video-md-08690edcd8": {
+      "path": "linkedin/posts/2020-03-11-happy-wednesday-speakers-new-video.md",
+      "sha256": "88eff35e03e8b9f35cf539d9a4b9aebbdbf91be934e4933df380b3cc054c1969",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-09-01-a-connection-with-those-we-md-2d1d12c1e4": {
+      "path": "linkedin/posts/2020-09-01-a-connection-with-those-we.md",
+      "sha256": "419c3aac633b995097391fa9d4f3c90d7765dd569866fc324c462ec30b96cdde",
+      "basis": "whole"
+    },
+    "linkedin-posts-2023-10-03-just-finished-the-course-learning-md-c6f56328b9": {
+      "path": "linkedin/posts/2023-10-03-just-finished-the-course-learning.md",
+      "sha256": "7281e471efcb140d95b3cea706e6be6ebd519f910303cb2620033c5742a76f30",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-12-08-i-am-looking-forward-to-md-2137d0c111": {
+      "path": "linkedin/posts/2020-12-08-i-am-looking-forward-to.md",
+      "sha256": "e896b4ab2d8b9d004e9a04f99ebfae06a313a56bf447bede6fd33b8be18378cb",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-03-23-pamela-yoga-yieke-and-i-did-md-17856d6d9a": {
+      "path": "linkedin/posts/2022-03-23-pamela-yoga-yieke-and-i-did.md",
+      "sha256": "a410159effe71a164c27213bf7fee3e8c66a96493c2be475f8aeb33a7a373e56",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-12-09-please-register-and-lets-have-md-213617bd70": {
+      "path": "linkedin/posts/2020-12-09-please-register-and-lets-have.md",
+      "sha256": "8b5fcd9e6e842b639b0ab254f4de46a5e5cb39792ac2914fe48ddf78b5968b4a",
+      "basis": "whole"
+    },
+    "linkedin-posts-2023-10-05-just-finished-the-course-ethics-md-74f81892c3": {
+      "path": "linkedin/posts/2023-10-05-just-finished-the-course-ethics.md",
+      "sha256": "46d17b2094bbbc6b0fd2b3a8ee6c1fa572c2af0c3259b0571216ad335531dba4",
+      "basis": "whole"
+    },
+    "linkedin-posts-2023-10-09-i-was-watching-this-today-md-38fc85882f": {
+      "path": "linkedin/posts/2023-10-09-i-was-watching-this-today.md",
+      "sha256": "44eb8dd1020fd684f2c1a058eb2ebe6b9ff763a803da21a3aaabbef0804dbdf2",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-05-19-i-had-the-privilege-of-md-7bbfb9d1ac": {
+      "path": "linkedin/posts/2022-05-19-i-had-the-privilege-of.md",
+      "sha256": "a68ed1bf97b92a39b5992c2c30e044d44b94f4c6f91657f84099d47524067db2",
+      "basis": "whole"
+    },
+    "linkedin-posts-2023-11-02-if-you-live-and-work-940544-md-cd52642e69": {
+      "path": "linkedin/posts/2023-11-02-if-you-live-and-work-940544.md",
+      "sha256": "b9c8ddb166e5366f617058c5e1c1155ebb9d1e4344c0fcd614b9cc2610e3fdd0",
+      "basis": "whole"
+    },
+    "linkedin-posts-2023-11-02-if-you-live-and-work-md-40a6db2f65": {
+      "path": "linkedin/posts/2023-11-02-if-you-live-and-work.md",
+      "sha256": "2e54641e5359b2d1ddd3ed00c6bb1ae4377a39ffcb9138a3397bb398792c1efe",
+      "basis": "whole"
+    },
+    "linkedin-posts-2025-07-28-the-refreshingly-joyful-culture-at-md-fdbc3a0a01": {
+      "path": "linkedin/posts/2025-07-28-the-refreshingly-joyful-culture-at.md",
+      "sha256": "2ce9df8cc45035bcd6c7960a850d2df02ea2763192c34a94455314095bf9128e",
+      "basis": "whole"
+    },
+    "linkedin-posts-2023-11-08-if-you-live-and-work-md-4dede0148e": {
+      "path": "linkedin/posts/2023-11-08-if-you-live-and-work.md",
+      "sha256": "b8166cbb216312c855f3d2e79d530cac179b9c93b901ea5a529f24a74beb4ea0",
+      "basis": "whole"
+    },
+    "linkedin-posts-2025-09-22-this-is-worth-an-attendance-md-ffb835d37e": {
+      "path": "linkedin/posts/2025-09-22-this-is-worth-an-attendance.md",
+      "sha256": "edf13c95765dc523daa9b3c38614f28653e3a58b9a14216ea11f3167a8721e93",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-01-09-when-we-sit-in-a-md-0293e508f2": {
+      "path": "linkedin/posts/2026-01-09-when-we-sit-in-a.md",
+      "sha256": "01b179664b1090b529c76ddffe9c628f13de3afc670caba0aa7c47d6457ed67f",
+      "basis": "whole"
+    },
+    "linkedin-posts-2025-10-27-listeningreally-listening-is-the-super-md-2b31739d13": {
+      "path": "linkedin/posts/2025-10-27-listeningreally-listening-is-the-super.md",
+      "sha256": "6c181406ee942bc9b0210a69e65e9501caf7f736da312e4c30bbc3e8acd7476f",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-04-27-day2teachingmoments-we-assign-how-we-md-c5eea72218": {
+      "path": "linkedin/posts/2026-04-27-day2teachingmoments-we-assign-how-we.md",
+      "sha256": "82fd1df8cc0e337599abc8f0b76d4bd53282bb32624e02f77c4fd649af5c3fea",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-04-28-day3teachingmoments-the-length-of-time-md-d15b635e42": {
+      "path": "linkedin/posts/2026-04-28-day3teachingmoments-the-length-of-time.md",
+      "sha256": "af49a4240af17640bea9c5f5ecaa456cb989331cf927700c219d59df385f62e6",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-04-24-the-number-of-words-you-md-dca95af307": {
+      "path": "linkedin/posts/2026-04-24-the-number-of-words-you.md",
+      "sha256": "913b54256c4e7e9764dbc1e1cd2b67bbc2e1df55b46738a4d07c5334a30db857",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-04-30-day5learningmoments-who-knew-that-so-md-9d83f3d371": {
+      "path": "linkedin/posts/2026-04-30-day5learningmoments-who-knew-that-so.md",
+      "sha256": "9407cd20a5e5707c5b92fe473f0689e885a6998b29a12e781eb54707cf0038f0",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-04-29-day4learningmoments-have-listened-to-a-md-6cf1e4758f": {
+      "path": "linkedin/posts/2026-04-29-day4learningmoments-have-listened-to-a.md",
+      "sha256": "5168e26274e7cde0fd529ad7262c48d5fc8aed4ccc5c8142c092e6ec8a7241ea",
+      "basis": "whole"
+    },
+    "linkedin-posts-2025-11-25-a-few-days-agoa-lady-md-11e1416e2c": {
+      "path": "linkedin/posts/2025-11-25-a-few-days-agoa-lady.md",
+      "sha256": "95a02259919c021539d16b377ad92c90904829ce1c38282cbe0e728f38bfef15",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-05-04-day6learningmoments-reading-stability-is-md-eda014eecc": {
+      "path": "linkedin/posts/2026-05-04-day6learningmoments-reading-stability-is.md",
+      "sha256": "015e714a7539de2acf1d5d683a0970008bee7d98b47d50231db623bc1bc572e2",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-02-03-sound-is-the-truth-slinger-md-689a898f69": {
+      "path": "linkedin/posts/2026-02-03-sound-is-the-truth-slinger.md",
+      "sha256": "eb1b659ff53cd9a86d211584ee08925b22278b422d3672003262492efe90bcd3",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-05-05-day7learningmoments-how-do-you-sound-md-95edc490c0": {
+      "path": "linkedin/posts/2026-05-05-day7learningmoments-how-do-you-sound.md",
+      "sha256": "6abe80431831061526215db2fd11f606bfafcd199cd5e6ba1d1514cba3eaeebf",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-05-07-day8learningmoments-we-are-talking-sound-md-6df8bf4643": {
+      "path": "linkedin/posts/2026-05-07-day8learningmoments-we-are-talking-sound.md",
+      "sha256": "652a57d6adae3b8c49bbc777e39a7a23c303b002a1d3373ad0ded5d4ebf94195",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-05-13-there-is-a-parameter-in-md-82713b7f48": {
+      "path": "linkedin/posts/2026-05-13-there-is-a-parameter-in.md",
+      "sha256": "1b23923a57c1630f4205ae63382a3f40e5cea3afb25b08fd9bcb2a81f2da8ff1",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-05-11-day9learningmoments-happy-new-week-this-md-2ca2851862": {
+      "path": "linkedin/posts/2026-05-11-day9learningmoments-happy-new-week-this.md",
+      "sha256": "2c448bfddfa62d5100909bcfd6192a252b0728b1822b91fd2130461b25cb75ed",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-09-24-i-will-be-speaking-on-md-d800f0bc44": {
+      "path": "linkedin/posts/2026-09-24-i-will-be-speaking-on.md",
+      "sha256": "7d60d20f9cf43447c4ecbdabd78530f95693867294ce15a9674ccbdf025d5488",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-10-06-room-with-a-view-personal-md-a725fd1960": {
+      "path": "linkedin/posts/2026-10-06-room-with-a-view-personal.md",
+      "sha256": "664b3395e1b19fcdcae15a2a4c53f63de6e6f42e48c1b228a1c0e10fc1a18af2",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-10-16-the-same-applies-to-personal-md-db210067f7": {
+      "path": "linkedin/posts/2026-10-16-the-same-applies-to-personal.md",
+      "sha256": "64f10a8ce22d0c2f981daadb9c0f5a6602e0a263f8eaf73d20eeebb517791aae",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-10-09-ai-at-work-is-a-md-1de60820d5": {
+      "path": "linkedin/posts/2026-10-09-ai-at-work-is-a.md",
+      "sha256": "279184130156ffa6cd7c395603a0a676d35dac3634b07e9373a2b13825005f22",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-10-22-after-a-few-years-on-md-7c3929f7b4": {
+      "path": "linkedin/posts/2026-10-22-after-a-few-years-on.md",
+      "sha256": "3550fcfd4a1c41cde47e475fde305fe906ae010f0341f36d545f83af24dd3e05",
+      "basis": "whole"
+    },
+    "website-leadspeakreach-wordpress-com-2013-12-16-this-christmas-md-53d91c7ba2": {
+      "path": "website/leadspeakreach-wordpress-com-2013-12-16-this-christmas.md",
+      "sha256": "99555167e64e7eff0bcadec68610563bfc4cee9ff82d4353361f58be85728cad",
+      "basis": "list"
+    },
+    "website-leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-sho-6ddd2a4298": {
+      "path": "website/leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-should-matter-to.md",
+      "sha256": "4f65c9e8308341689aa8c3440e345aa42596148fbc439b1dd62afbc3aa972c16",
+      "basis": "list"
+    },
+    "linkedin-posts-2026-05-12-day10learningmoments-pitch-reset-just-li-md-d8bd8237dc": {
+      "path": "linkedin/posts/2026-05-12-day10learningmoments-pitch-reset-just-li.md",
+      "sha256": "1bc1548edd27f51a92dd310153e4cb155addcc0f0d595164a8769d42af6441d3",
+      "basis": "whole"
+    },
+    "linkedin-posts-2026-06-29-i-learnt-about-early-inventors-md-7b9c2f7797": {
+      "path": "linkedin/posts/2026-06-29-i-learnt-about-early-inventors.md",
+      "sha256": "84ecade504a92b89cc422587437841019a379408dbb82992de06f5982f214f55",
+      "basis": "whole"
+    },
+    "website-leadspeakreach-wordpress-com-2014-02-06-the-colour-of-voice-is-truth-md-60a20ca68b": {
+      "path": "website/leadspeakreach-wordpress-com-2014-02-06-the-colour-of-voice-is-truth.md",
+      "sha256": "a7058a751949382e6b9c907c4a61e3f411d93cf672f0277f0200a1b026cc5b71",
+      "basis": "whole"
+    },
+    "website-leadspeakreach-com-md-099785dcd1": {
+      "path": "website/leadspeakreach-com.md",
+      "sha256": "eb64cb1aa7cec08f1761cf1520ffcab3794fe672c2a2ed073345bafb3edf0f79",
+      "basis": "whole"
+    },
+    "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629": {
+      "path": "website/leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speaking.md",
+      "sha256": "b93399c7257590f07e645e4645115eccbaef551caad6d8923afcf3e9c0b46b06",
+      "basis": "sections"
+    },
+    "website-leadspeakreach-wordpress-com-2016-01-09-fridaybriefing-betty-kyalo-should-hav-a151927863": {
+      "path": "website/leadspeakreach-wordpress-com-2016-01-09-fridaybriefing-betty-kyalo-should-have-been-ready.md",
+      "sha256": "b0ed47cead55d9f9f2785f5c6ed8a49e802d1f8049b771feb446422185d79e36",
+      "basis": "whole"
+    },
+    "youtube-guests-video-2022-05-17-it-has-been-blood-sweat-and-tears-wangui-kiili-on-kar-dc510eed7c": {
+      "path": "youtube-guests/video/2022-05-17-it-has-been-blood-sweat-and-tears-wangui-kiili-on-karua-s-po-OWPXK7OjeWY.md",
+      "sha256": "611176b2666b163aca0433e723c4f9bbf9f739586d73a30a16633b1d6207b6b6",
+      "basis": "whole"
+    },
+    "website-leadspeakreach-wordpress-com-2016-02-17-business-communication-md-283a8aa461": {
+      "path": "website/leadspeakreach-wordpress-com-2016-02-17-business-communication.md",
+      "sha256": "c1afe846f0f4c69900fa1eff8210ad34d02f7063e5ed7c524f4d6f80bd63fbfd",
+      "basis": "list"
+    },
+    "website-leadspeakreach-wordpress-com-about-md-aa2facf05b": {
+      "path": "website/leadspeakreach-wordpress-com-about.md",
+      "sha256": "56e08c490dc789f033ea337bf4f410dc0a0db2c6676fdf98c6f07fe9b05760fd",
+      "basis": "list"
+    },
+    "website-leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership-md-2d154ec574": {
+      "path": "website/leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership.md",
+      "sha256": "d29f97052b5034e119238f75b75d0e9923a60841aaadabee7066799f54d54ea2",
+      "basis": "list"
+    },
+    "website-leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-ca-a1126b00f6": {
+      "path": "website/leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-can-use-communi.md",
+      "sha256": "8c6d0bf86001107a222ad0b15d219f91d0f5bab168e092e30ec15488001b8c1d",
+      "basis": "list"
+    },
+    "youtube-guests-video-2022-07-13-let-s-decide-together-from-kenya-wangui-munyua-ryt9v8-7f3f0d6de8": {
+      "path": "youtube-guests/video/2022-07-13-let-s-decide-together-from-kenya-wangui-munyua-rYT9V8qRX_A.md",
+      "sha256": "25d921ea2ba3cc85003d7476af756b2e525f35cab6b0019e38af035e8246efb9",
+      "basis": "whole"
+    },
+    "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7": {
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "sha256": "24ec225641bbcd81e6fda2bbe71f91531c811e965b3f298c410546db0e07e0a6",
+      "basis": "list"
+    }
+  },
+  "items": [
+    {
+      "title": "How Internal Conversation Influences Body Language",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "body language"
+        },
+        {
+          "facet": "topic",
+          "label": "internal conversation"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 10
+      },
+      "quote": "I will speak on how our internal conversation plays out in our body language this Wednesday, Feb 5 at iHub. #intention #speakingisalifeskill #leadspeakreach",
+      "item_id": "linkedin-posts-2020-02-03-i-will-speak-on-how-md-ed594bbd59:0010-0010",
+      "source_id": "linkedin-posts-2020-02-03-i-will-speak-on-how-md-ed594bbd59",
+      "path": "linkedin/posts/2020-02-03-i-will-speak-on-how.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Interrogating internal dialogue and active listening in leadership and communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "internal dialogue"
+        },
+        {
+          "facet": "topic",
+          "label": "body language"
+        },
+        {
+          "facet": "activity",
+          "label": "speaking engagement"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 14
+      },
+      "quote": "Yesterday, I spoke to the Women in Business forum convened by iHub. The invitation by the beautiful Nekesa Were, culminated in a wonderful two hours of sharing about the need to interrogate our internal dialogue because out of it flows the aroma we bring out in the public space. Ensuring we do business on the inside, allows us to treat those around at a personal and professional level with kindness and humanity leaving them whole and edified. The body language you exude stems from what is going ",
+      "item_id": "linkedin-posts-2020-02-06-yesterday-i-spoke-to-the-md-5d8b038f5d:0010-0014",
+      "source_id": "linkedin-posts-2020-02-06-yesterday-i-spoke-to-the-md-5d8b038f5d",
+      "path": "linkedin/posts/2020-02-06-yesterday-i-spoke-to-the.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Shared Resource Link",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "shared link"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 10
+      },
+      "quote": "https://lnkd.in/dysCJHZ",
+      "item_id": "linkedin-posts-2020-01-09-httpslnkdindyscjhz-md-6d8023a2b3:0010-0010",
+      "source_id": "linkedin-posts-2020-01-09-httpslnkdindyscjhz-md-6d8023a2b3",
+      "path": "linkedin/posts/2020-01-09-httpslnkdindyscjhz.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Technical Area Sales Manager Job Posting",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "technical area sales manager"
+        },
+        {
+          "facet": "activity",
+          "label": "job posting"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6631187143765045248' date: '2020-02-06T14:10:16.573Z' url: https://www.linkedin.com/posts/catherine-w-munyua-29956512_technical-area-sales-manager-activity-6631187143765045248-XIVj likes: 0 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-02-06-6631187143765045248-md-563dcc53a8:0001-0007",
+      "source_id": "linkedin-posts-2020-02-06-6631187143765045248-md-563dcc53a8",
+      "path": "linkedin/posts/2020-02-06-6631187143765045248.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Impact of past experiences on perception and communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "communication skills"
+        },
+        {
+          "facet": "topic",
+          "label": "perception"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 10
+      },
+      "quote": "Our past experiences bear upon how we perceive and communicate and I speak to it in this video",
+      "item_id": "linkedin-posts-2020-01-22-our-past-experiences-bear-upon-md-fefce7c952:0010-0010",
+      "source_id": "linkedin-posts-2020-01-22-our-past-experiences-bear-upon-md-fefce7c952",
+      "path": "linkedin/posts/2020-01-22-our-past-experiences-bear-upon.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Making intentional speaking and conversational skills accessible",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "conversational skills"
+        },
+        {
+          "facet": "topic",
+          "label": "intentional speaking"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 12
+      },
+      "quote": "NEW VIDEO! 2020 for me is the beginning of a decade where I intend to make speaking skills, intentional speaking skills accessible. Why? Because we don't need to just learn how to speak well in public, we need conversational skills that grant us access to meaningful relationships, clarity of our own thoughts and active listening. These are wonderful skills to have. #perception #leadspeakreach #speakingisalifeskill #intention",
+      "item_id": "linkedin-posts-2020-01-15-new-video-2020-for-me-md-747c7e188b:0010-0012",
+      "source_id": "linkedin-posts-2020-01-15-new-video-2020-for-me-md-747c7e188b",
+      "path": "linkedin/posts/2020-01-15-new-video-2020-for-me.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Post Metadata and Context",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "leadership"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6634136199214710784' date: '2020-02-14T17:28:46.183Z' url: https://www.linkedin.com/posts/catherine-w-munyua-29956512_thejohnmaxwellteam-leadership-jmtdna-activity-6634136199214710784-CPjW likes: 0 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-02-14-6634136199214710784-md-6a7b575213:0001-0007",
+      "source_id": "linkedin-posts-2020-02-14-6634136199214710784-md-6a7b575213",
+      "path": "linkedin/posts/2020-02-14-6634136199214710784.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "The internal monologue and how it influences your external communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "internal monologue and external communication"
+        },
+        {
+          "facet": "activity",
+          "label": "video announcement"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 17
+      },
+      "quote": "NEW VIDEO #leadspeakreach #speakingisalifeskill # HAPPY WEDNESDAY Friends! We begin a new series on the internal monologue and how it influences your external communication. #intention #internalmonologue #speakingisalifeskill #leadershipcommunication",
+      "item_id": "linkedin-posts-2020-02-19-new-video-leadspeakreach-speakingisalife-md-16eaeb7070:0010-0017",
+      "source_id": "linkedin-posts-2020-02-19-new-video-leadspeakreach-speakingisalife-md-16eaeb7070",
+      "path": "linkedin/posts/2020-02-19-new-video-leadspeakreach-speakingisalife.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Our Feelings and how these relate to our perception in communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "perception in communication"
+        },
+        {
+          "facet": "topic",
+          "label": "feelings and perception"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 12
+      },
+      "quote": "NEW VIDEO! Our Feelings and how these relate to our perception in communication. This is the last video in this series. NEW SERIES coming next week! Apologies for the delay; post-production issues now sorted!",
+      "item_id": "linkedin-posts-2020-02-14-new-video-our-feelings-and-md-780b38e4a1:0010-0012",
+      "source_id": "linkedin-posts-2020-02-14-new-video-our-feelings-and-md-780b38e4a1",
+      "path": "linkedin/posts/2020-02-14-new-video-our-feelings-and.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Job networking and HR activity",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "job networking"
+        },
+        {
+          "facet": "topic",
+          "label": "human resources"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6643593096992997376' date: '2020-03-11T19:47:06.314Z' url: https://www.linkedin.com/posts/catherine-w-munyua-29956512_job-networking-hr-activity-6643593096992997376-dkRr likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-03-11-6643593096992997376-md-a86fdbb246:0001-0007",
+      "source_id": "linkedin-posts-2020-03-11-6643593096992997376-md-a86fdbb246",
+      "path": "linkedin/posts/2020-03-11-6643593096992997376.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Role of Perception in Intentional Communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "intentional communication"
+        },
+        {
+          "facet": "topic",
+          "label": "perception"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 10
+      },
+      "quote": "Perception plays a key role in our communication. Becoming intentional speakers requires and understanding of this truth if we are to create meaningful personal and professional relationships.",
+      "item_id": "linkedin-posts-2020-01-08-perception-plays-a-key-role-md-e865a74d74:0010-0010",
+      "source_id": "linkedin-posts-2020-01-08-perception-plays-a-key-role-md-e865a74d74",
+      "path": "linkedin/posts/2020-01-08-perception-plays-a-key-role.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "This is useful!",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "general feedback"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "This is useful!",
+      "item_id": "linkedin-posts-2020-03-20-this-is-useful-md-b1ff852e3b:0009-0009",
+      "source_id": "linkedin-posts-2020-03-20-this-is-useful-md-b1ff852e3b",
+      "path": "linkedin/posts/2020-03-20-this-is-useful.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Opportunity for strong negotiation skills",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "negotiation skills"
+        },
+        {
+          "facet": "activity",
+          "label": "recruitment"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "If your negotiations skills are a beast,this is for you!",
+      "item_id": "linkedin-posts-2020-02-20-if-your-negotiations-skills-are-md-68ca874940:0009-0009",
+      "source_id": "linkedin-posts-2020-02-20-if-your-negotiations-skills-are-md-68ca874940",
+      "path": "linkedin/posts/2020-02-20-if-your-negotiations-skills-are.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Interrogating soul wounds for clearer and more meaningful conversations",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "interpersonal communication"
+        },
+        {
+          "facet": "situation",
+          "label": "pandemic downtime"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 14
+      },
+      "quote": "NEW VIDEO As we slow down the normal pace of our lives to fight this pandemic, take time to interrogate the soul wounds that are hampering great conversations with those who mean much to you. 👆 Deal with it ✌️ See the effects 👌 Be ruthless about clarity",
+      "item_id": "linkedin-posts-2020-04-17-new-video-as-we-slow-md-c4b3e814b2:0010-0014",
+      "source_id": "linkedin-posts-2020-04-17-new-video-as-we-slow-md-c4b3e814b2",
+      "path": "linkedin/posts/2020-04-17-new-video-as-we-slow.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Thinking about Our Thoughts and how they influence our communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "visual thoughts in conversation framing"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 13
+      },
+      "quote": "Happy Wednesday Speakers! NEW VIDEO Thinking about Our Thoughts and how they influence our communication. Some of us actually have visual thoughts and these are useful in framing conversation! #leadershipcommunication #leadspeakreach #publicspeaking #speakingisalifeskill #leadspeakreach #communicationandperception #internalmonologue #conversation",
+      "item_id": "linkedin-posts-2020-03-11-happy-wednesday-speakers-new-video-md-08690edcd8:0010-0013",
+      "source_id": "linkedin-posts-2020-03-11-happy-wednesday-speakers-new-video-md-08690edcd8",
+      "path": "linkedin/posts/2020-03-11-happy-wednesday-speakers-new-video.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "A connection with those we serve is critical for any brand",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "customer connection"
+        },
+        {
+          "facet": "topic",
+          "label": "customer strategy"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "A connection with those we serve is critical for any brand. Dr Kiruthu is one of the best when it comes to being strategic about how to deal with customers. This session is a valuable investment.",
+      "item_id": "linkedin-posts-2020-09-01-a-connection-with-those-we-md-2d1d12c1e4:0009-0009",
+      "source_id": "linkedin-posts-2020-09-01-a-connection-with-those-we-md-2d1d12c1e4",
+      "path": "linkedin/posts/2020-09-01-a-connection-with-those-we.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Learning Design Thinking Course Completion",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "design thinking"
+        },
+        {
+          "facet": "activity",
+          "label": "course completion"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 10
+      },
+      "quote": "Just finished the course “Learning Design Thinking”! #designthinking",
+      "item_id": "linkedin-posts-2023-10-03-just-finished-the-course-learning-md-c6f56328b9:0010-0010",
+      "source_id": "linkedin-posts-2023-10-03-just-finished-the-course-learning-md-c6f56328b9",
+      "path": "linkedin/posts/2023-10-03-just-finished-the-course-learning.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Leadership Communication Webinar Invitation",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "leadership communication"
+        },
+        {
+          "facet": "activity",
+          "label": "webinar registration"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "I am looking forward to this conversation.Please join by registering on the link below.#leadershipcommunication",
+      "item_id": "linkedin-posts-2020-12-08-i-am-looking-forward-to-md-2137d0c111:0009-0009",
+      "source_id": "linkedin-posts-2020-12-08-i-am-looking-forward-to-md-2137d0c111",
+      "path": "linkedin/posts/2020-12-08-i-am-looking-forward-to.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Improving workplace experiences through team dynamics and intentional communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "workplace communication"
+        },
+        {
+          "facet": "topic",
+          "label": "team dynamics"
+        },
+        {
+          "facet": "activity",
+          "label": "team facilitation"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 11
+      },
+      "quote": "Pamela Yoga-Yieke and I did some work with the Dow East Africa team recently. It was a refreshing experience. One highlight for a facilitator is when teams present excellent dynamics as it provides a platform for fun learning. Clarity of thought, intentional communication, and I dare say, humility are key to bettering our workplace experiences for ourselves and others.",
+      "item_id": "linkedin-posts-2022-03-23-pamela-yoga-yieke-and-i-did-md-17856d6d9a:0009-0011",
+      "source_id": "linkedin-posts-2022-03-23-pamela-yoga-yieke-and-i-did-md-17856d6d9a",
+      "path": "linkedin/posts/2022-03-23-pamela-yoga-yieke-and-i-did.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Webinar invitation on leadership and empathy",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "empathy in leadership"
+        },
+        {
+          "facet": "activity",
+          "label": "webinar registration"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Please register and let's have this conversation tomorrow!",
+      "item_id": "linkedin-posts-2020-12-09-please-register-and-lets-have-md-213617bd70:0009-0009",
+      "source_id": "linkedin-posts-2020-12-09-please-register-and-lets-have-md-213617bd70",
+      "path": "linkedin/posts/2020-12-09-please-register-and-lets-have.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Ethics in the Age of Generative AI and Human-Centred AI Future",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "AI ethics"
+        },
+        {
+          "facet": "activity",
+          "label": "course completion"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 12
+      },
+      "quote": "Just finished the course “Ethics in the Age of Generative AI”! #generativeai #computerethics A HUMAN CENTRED FUTURE POWERED BY, NOT RULED BY AI.",
+      "item_id": "linkedin-posts-2023-10-05-just-finished-the-course-ethics-md-74f81892c3:0010-0012",
+      "source_id": "linkedin-posts-2023-10-05-just-finished-the-course-ethics-md-74f81892c3",
+      "path": "linkedin/posts/2023-10-05-just-finished-the-course-ethics.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Fostering speaking strength and emotional intelligence in communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "communication coaching"
+        },
+        {
+          "facet": "topic",
+          "label": "emotional intelligence"
+        },
+        {
+          "facet": "activity",
+          "label": "interview review"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 10
+      },
+      "quote": "I was watching this today; you guys did such a stellar job! Part of my work as a communicator is to help people speak better by providing a space space for them to share their experiences so we can extract their speaking strength. Today, this was by far one of the most amazing interviews I have seen. The expression of emotional intelligence is only divine. What an amazing time to be alive!",
+      "item_id": "linkedin-posts-2023-10-09-i-was-watching-this-today-md-38fc85882f:0009-0010",
+      "source_id": "linkedin-posts-2023-10-09-i-was-watching-this-today-md-38fc85882f",
+      "path": "linkedin/posts/2023-10-09-i-was-watching-this-today.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Impact of Martha Karua's Selection on Women in Leadership",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "women leadership"
+        },
+        {
+          "facet": "topic",
+          "label": "political running mate selection"
+        },
+        {
+          "facet": "activity",
+          "label": "panel discussion"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 13
+      },
+      "quote": "I had the privilege of speaking about the importance Martha Karua's selection as running mate plays in the women leadership conversation.I also shared that platform with Jon Dalmas Otieno, a man I admire greatly who is gunning for the Migori Gubernatorial seat I also sat with upcoming politician Mercy Wanjiru, who is running for the Kiambu Township seat. You can watch it on this link.My slot starts at 1.01 https://lnkd.in/dA7GV893",
+      "item_id": "linkedin-posts-2022-05-19-i-had-the-privilege-of-md-7bbfb9d1ac:0010-0013",
+      "source_id": "linkedin-posts-2022-05-19-i-had-the-privilege-of-md-7bbfb9d1ac",
+      "path": "linkedin/posts/2022-05-19-i-had-the-privilege-of.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Effective Communication Workshop",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "internal dialogue and social capital"
+        },
+        {
+          "facet": "activity",
+          "label": "communication workshop"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 15
+      },
+      "quote": "If you live and work in Zambia, please join me for an Effective Communication Workshop on November 11 2023 at 9.00-10.30AM CAT. We shall have an exciting conversation on why the future belongs to communicators and how to leverage the power of our internal dialogue to access the social capital building skills we need to have lives lived out with clarity and confidence. Please Pre- Register on the link below: https://lnkd.in/dJpUDg9Q",
+      "item_id": "linkedin-posts-2023-11-02-if-you-live-and-work-940544-md-cd52642e69:0010-0015",
+      "source_id": "linkedin-posts-2023-11-02-if-you-live-and-work-940544-md-cd52642e69",
+      "path": "linkedin/posts/2023-11-02-if-you-live-and-work-940544.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Effective Communication Workshop",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "internal dialogue and communication"
+        },
+        {
+          "facet": "activity",
+          "label": "workshop"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 15
+      },
+      "quote": "If you live and work in Zambia, please join me for an Effective Communication Workshop on November 11 2023 at 9.00-10.30AM CAT. We shall have an exciting conversation on why the future belongs to communicators and how to leverage the power of our internal dialogue to access the social capital building skills we need to have lives lived out with clarity and confidence. Please Pre- Register on the link below: https://lnkd.in/dJpUDg9Q",
+      "item_id": "linkedin-posts-2023-11-02-if-you-live-and-work-md-40a6db2f65:0010-0015",
+      "source_id": "linkedin-posts-2023-11-02-if-you-live-and-work-md-40a6db2f65",
+      "path": "linkedin/posts/2023-11-02-if-you-live-and-work.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Joyful culture at ENGAGE",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "company culture"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 10
+      },
+      "quote": "The refreshingly joyful culture at ENGAGE made this such a well spent afternoon.Onwards! Sammy Mwangi Desiree Gomes Carole Muthaura",
+      "item_id": "linkedin-posts-2025-07-28-the-refreshingly-joyful-culture-at-md-fdbc3a0a01:0009-0010",
+      "source_id": "linkedin-posts-2025-07-28-the-refreshingly-joyful-culture-at-md-fdbc3a0a01",
+      "path": "linkedin/posts/2025-07-28-the-refreshingly-joyful-culture-at.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Effective Communication Workshop in Zambia",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Effective Communication"
+        },
+        {
+          "facet": "activity",
+          "label": "workshop"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 11
+      },
+      "quote": "If you live and work in Zambia, I am hosting an exciting workshop this weekend, Nov 11, on Effective Communication. Please pre register on this link and lets have a conversation on how our frequencies matter and how communication is the top skill to have going into the next decade and beyond. https://lnkd.in/dJpUDg9Q",
+      "item_id": "linkedin-posts-2023-11-08-if-you-live-and-work-md-4dede0148e:0009-0011",
+      "source_id": "linkedin-posts-2023-11-08-if-you-live-and-work-md-4dede0148e",
+      "path": "linkedin/posts/2023-11-08-if-you-live-and-work.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "This is worth an attendance!",
+      "tags": [
+        {
+          "facet": "activity",
+          "label": "event recommendation"
+        },
+        {
+          "facet": "topic",
+          "label": "event attendance"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "This is worth an attendance!",
+      "item_id": "linkedin-posts-2025-09-22-this-is-worth-an-attendance-md-ffb835d37e:0009-0009",
+      "source_id": "linkedin-posts-2025-09-22-this-is-worth-an-attendance-md-ffb835d37e",
+      "path": "linkedin/posts/2025-09-22-this-is-worth-an-attendance.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Making Room for Others by Reflecting on Internal Monologue",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "active listening"
+        },
+        {
+          "facet": "situation",
+          "label": "disagreeing with others"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "When we sit in a safe space with our internal monologue,we can make room for others to speak,even when we don't agree with them.",
+      "item_id": "linkedin-posts-2026-01-09-when-we-sit-in-a-md-0293e508f2:0009-0009",
+      "source_id": "linkedin-posts-2026-01-09-when-we-sit-in-a-md-0293e508f2",
+      "path": "linkedin/posts/2026-01-09-when-we-sit-in-a.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Listening with intention as a super skill",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "active listening"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 12
+      },
+      "quote": "Listening,really listening is the super skill that is high up there with kindness. We can heal,achieve mutual understanding in our relationships and build confidence just by listening;listening with intention.",
+      "item_id": "linkedin-posts-2025-10-27-listeningreally-listening-is-the-super-md-2b31739d13:0009-0012",
+      "source_id": "linkedin-posts-2025-10-27-listeningreally-listening-is-the-super-md-2b31739d13",
+      "path": "linkedin/posts/2025-10-27-listeningreally-listening-is-the-super.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Optimizing articulation and speech rate for clear public speaking",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "speech rate and articulation"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking coaching"
+        }
+      ],
+      "span": {
+        "start_line": 12,
+        "end_line": 22
+      },
+      "quote": "We assign how we speak to how we grew up and who modelled speaking for us: Parents, early childhood educators, peers we idolized at a young age and even characters in the entertainment of the day. This leaning does often influence articulation, a key determinant of clarity. Will people understand what you are saying? The speed of speaking is articulation whose optimal rate is between 4-5 syllables per second (a e i o u are syllables, parts of a word). If you are slow, (below 4) people lost inter",
+      "item_id": "linkedin-posts-2026-04-27-day2teachingmoments-we-assign-how-we-md-c5eea72218:0012-0022",
+      "source_id": "linkedin-posts-2026-04-27-day2teachingmoments-we-assign-how-we-md-c5eea72218",
+      "path": "linkedin/posts/2026-04-27-day2teachingmoments-we-assign-how-we.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "The importance and improvement of syllable duration in speech delivery",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "syllable duration"
+        },
+        {
+          "facet": "topic",
+          "label": "speech prosody"
+        },
+        {
+          "facet": "activity",
+          "label": "vocal exercises"
+        }
+      ],
+      "span": {
+        "start_line": 12,
+        "end_line": 16
+      },
+      "quote": "The length of time you can hold syllables, say vowels, determine how a rhythm is built to relay important information. We call this #SyllableDuration and it is key in defining meaning for your message. Why? Well, it is core to prosody (intonation) which defines character a key to achieving an emotional connection with your listeners.It also works with identifying dialect; for instance the key distinction between Swahili spoken in Nairobi and the one spoken Mombasa, what you distinguish when you ",
+      "item_id": "linkedin-posts-2026-04-28-day3teachingmoments-the-length-of-time-md-d15b635e42:0012-0016",
+      "source_id": "linkedin-posts-2026-04-28-day3teachingmoments-the-length-of-time-md-d15b635e42",
+      "path": "linkedin/posts/2026-04-28-day3teachingmoments-the-length-of-time.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Optimal Speaking Rate (Words Per Minute) for Verbal Clarity",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "speaking pace"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 17
+      },
+      "quote": "The number of words you speak per minute (WPM) directly affect how much clarity you expend in a conversation, presentation, interview or any verbal engagement. I use it to gauge how effectively you rely information and how much of that information is retained. If for instance your WPM is 100-120 words, you lose the audience quickly because your dispatch is slow and thus people lose track... pick it up. When you belt out between 160-180 WPM, the message hardly lands because people the audience ca",
+      "item_id": "linkedin-posts-2026-04-24-the-number-of-words-you-md-dca95af307:0010-0017",
+      "source_id": "linkedin-posts-2026-04-24-the-number-of-words-you-md-dca95af307",
+      "path": "linkedin/posts/2026-04-24-the-number-of-words-you.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Optimizing Delivery with Phrase Length and Breath Control",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "phrase length and breath control"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking training"
+        }
+      ],
+      "span": {
+        "start_line": 12,
+        "end_line": 18
+      },
+      "quote": "Who knew that so much goes into intentional speaking and prepping voices to rely the messages we value to a listening room? To capture a listeners, your delivery must give them space to take it what you are saying;phrase length. The ability to land a delivery with meaning is dependent on how many words your listeners capture per breath. Go for an optimal performance of between 8-12 words per breath. When you come for public speaking classes and we ask you to breath, this is what we are training ",
+      "item_id": "linkedin-posts-2026-04-30-day5learningmoments-who-knew-that-so-md-9d83f3d371:0012-0018",
+      "source_id": "linkedin-posts-2026-04-30-day5learningmoments-who-knew-that-so-md-9d83f3d371",
+      "path": "linkedin/posts/2026-04-30-day5learningmoments-who-knew-that-so.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Using tempo variation to avoid monotonic speech and engage listeners",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "tempo variation"
+        },
+        {
+          "facet": "situation",
+          "label": "robotic or monotonic speaking voice"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking practice"
+        }
+      ],
+      "span": {
+        "start_line": 12,
+        "end_line": 17
+      },
+      "quote": "Have listened to a speaker that had a solid message, was audible and clear on their points but had a robotic voice or the monotonic kind that is common with people that have spoken for long that they lose their awareness? That there was a lack of tempo variation and key cause of boredom amongst listeners. Tempo Variation is the character of voice that is key for engagement with a listening audience. Good tempo variation gives voice the expressive nature that paves the way for a connection that i",
+      "item_id": "linkedin-posts-2026-04-29-day4learningmoments-have-listened-to-a-md-6cf1e4758f:0012-0017",
+      "source_id": "linkedin-posts-2026-04-29-day4learningmoments-have-listened-to-a-md-6cf1e4758f",
+      "path": "linkedin/posts/2026-04-29-day4learningmoments-have-listened-to-a.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Entering Voice Over (VO) Work and Webinar Announcement",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "voice over career"
+        },
+        {
+          "facet": "activity",
+          "label": "webinar announcement"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 16
+      },
+      "quote": "A few days ago,a lady asked a question in one of the communication groups I am in.She wanted to know how to enter into Voice Over(VO) Work. I shared a few insights; creating a voice portfolio being high up on my suggestions.However, the discussion drew more interest so I reached out to Jazz Mistri who graciously agreed to speak about it on a webinar on Wednesday Nov 26 at 18:30 EAT . Jazz is a VO artist and has served as a juror three times at the Society of Voice Arts & Science Awards VO work e",
+      "item_id": "linkedin-posts-2025-11-25-a-few-days-agoa-lady-md-11e1416e2c:0010-0016",
+      "source_id": "linkedin-posts-2025-11-25-a-few-days-agoa-lady-md-11e1416e2c",
+      "path": "linkedin/posts/2025-11-25-a-few-days-agoa-lady.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "The importance of reading stability and Rate Consistency Index in executive speaking",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "reading stability"
+        },
+        {
+          "facet": "topic",
+          "label": "speech pacing"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking practice"
+        }
+      ],
+      "span": {
+        "start_line": 12,
+        "end_line": 16
+      },
+      "quote": "Reading stability is the one exercise that most of my clients under value. Yet, it is key in positioning one in the eye of the audience. It is one of the more potent non-verbal assessments by an audience on a speaker. The ability to stabilize your speed as you read paragraph in a formal speech for instance, the Rate Consistency Index. When it is steady, your voice settles into what listeners interpret as trust. Keeping it consistent which means no spike in pitch and pace, is build up to good spe",
+      "item_id": "linkedin-posts-2026-05-04-day6learningmoments-reading-stability-is-md-eda014eecc:0012-0016",
+      "source_id": "linkedin-posts-2026-05-04-day6learningmoments-reading-stability-is-md-eda014eecc",
+      "path": "linkedin/posts/2026-05-04-day6learningmoments-reading-stability-is.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Sound is the truth slinger for brands",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "sound and vocal branding"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 13
+      },
+      "quote": "Sound is the truth slinger for brands. As a speaker, an awareness of the sound you emit before speaking any word is crucial to intention and the action of leaving audiences whole and edified. Wonderful insights here Julian Treasure !",
+      "item_id": "linkedin-posts-2026-02-03-sound-is-the-truth-slinger-md-689a898f69:0009-0013",
+      "source_id": "linkedin-posts-2026-02-03-sound-is-the-truth-slinger-md-689a898f69",
+      "path": "linkedin/posts/2026-02-03-sound-is-the-truth-slinger.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Finding your vocal frequency and register in presentations",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "vocal tone and frequency"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking"
+        }
+      ],
+      "span": {
+        "start_line": 12,
+        "end_line": 15
+      },
+      "quote": "How do you sound? When making presentations, the focus on the message, three points and dressing all tie up in a neat bow called frequency; your own unique sound. The reason the presentation is not the same even if another gave the exact same content, dressed the same or even looked the same. Good register is a combination of warmth and authority and that is the goal in presentation. For men, aim for 100-150 Hz and 165-200 Hz for Women, In both cases, information lands solidly when delivered by ",
+      "item_id": "linkedin-posts-2026-05-05-day7learningmoments-how-do-you-sound-md-95edc490c0:0012-0015",
+      "source_id": "linkedin-posts-2026-05-05-day7learningmoments-how-do-you-sound-md-95edc490c0",
+      "path": "linkedin/posts/2026-05-05-day7learningmoments-how-do-you-sound.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Embracing natural pitch and sound authenticity",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "vocal authenticity"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking"
+        }
+      ],
+      "span": {
+        "start_line": 12,
+        "end_line": 16
+      },
+      "quote": "We are talking sound this week and when your is expressive and natural, you can capture meaning that your listeners are keen to capture. When we however, 'manufacture' pitch so we sound like we are with it or to enhance our view to our audience, we lost authenticity and this is quickly picked up. Keep it natural and practice by daily learning to embrace your own sound.",
+      "item_id": "linkedin-posts-2026-05-07-day8learningmoments-we-are-talking-sound-md-6df8bf4643:0012-0016",
+      "source_id": "linkedin-posts-2026-05-07-day8learningmoments-we-are-talking-sound-md-6df8bf4643",
+      "path": "linkedin/posts/2026-05-07-day8learningmoments-we-are-talking-sound.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Breathing Declination and Speech Preparation",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "pitch declination"
+        },
+        {
+          "facet": "topic",
+          "label": "breathing exercises"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking preparation"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 12
+      },
+      "quote": "There is a parameter in speech that happens not because a speaker chooses it — but because they breathe. As a breath group progresses, subglottal air pressure drops, and pitch falls naturally with it — by 12 to 18 Hz across a single breath group. This is declination. Breathing exercises are a necessary step in preparing to speak both in private and public. One of the continuous exercises in our Executive Five Step class for Speaking with Intention.",
+      "item_id": "linkedin-posts-2026-05-13-there-is-a-parameter-in-md-82713b7f48:0010-0012",
+      "source_id": "linkedin-posts-2026-05-13-there-is-a-parameter-in-md-82713b7f48",
+      "path": "linkedin/posts/2026-05-13-there-is-a-parameter-in.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Using intonation contour and vocal pitch to communicate meaning in public speaking",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "intonation contour"
+        },
+        {
+          "facet": "topic",
+          "label": "vocal delivery"
+        },
+        {
+          "facet": "activity",
+          "label": "speech training"
+        }
+      ],
+      "span": {
+        "start_line": 12,
+        "end_line": 16
+      },
+      "quote": "Happy New week! This past week, there was quite some noise about David Attenborough turning 100! He looks good for his age and has contributed immensely in the conservation space. Let's use his unmistakable voice for today's learning moment.His intonation contour is the obsession of many a voice imitators, with good reason; he did over the many years of voicing, learn the punctuation of great speech. As a result, we have countless memories of his voice teaching us about different species of faun",
+      "item_id": "linkedin-posts-2026-05-11-day9learningmoments-happy-new-week-this-md-2ca2851862:0012-0016",
+      "source_id": "linkedin-posts-2026-05-11-day9learningmoments-happy-new-week-this-md-2ca2851862",
+      "path": "linkedin/posts/2026-05-11-day9learningmoments-happy-new-week-this.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Preparing Personal Communication for Media Engagement on Climate Change",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "media engagement preparation"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 13
+      },
+      "quote": "I will be speaking on how on to prepare your personal communication for Media Engagement at Pan African Network for Climate Action (PANFCA) tonight. How do we engage our humanity;the human voice,our own body language and content to share about climate change? Join using this link tonight:https://lnkd.in/dei9fNB6",
+      "item_id": "linkedin-posts-2026-09-24-i-will-be-speaking-on-md-d800f0bc44:0009-0013",
+      "source_id": "linkedin-posts-2026-09-24-i-will-be-speaking-on-md-d800f0bc44",
+      "path": "linkedin/posts/2026-09-24-i-will-be-speaking-on.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Accounting for Personal Communication Styles to Speak with Intention",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "communication styles"
+        },
+        {
+          "facet": "topic",
+          "label": "speaking with intention"
+        },
+        {
+          "facet": "situation",
+          "label": "introverts and extroverts collaborating in the workplace"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 13
+      },
+      "quote": "ROOM WITH A VIEW Personal communication styles tends to be the barrier between us and being understood....many many times. The more extraverted person thinks overspeaking will get the message through while the introverted person mulls over the message 51 times before releasing it. Usually, these people are in the same room and are expected to be productive. Part of learning to speak with intention is accounting for the way your own style comes through for it is part of the message. Dressing well",
+      "item_id": "linkedin-posts-2026-10-06-room-with-a-view-personal-md-a725fd1960:0010-0013",
+      "source_id": "linkedin-posts-2026-10-06-room-with-a-view-personal-md-a725fd1960",
+      "path": "linkedin/posts/2026-10-06-room-with-a-view-personal.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Aligning Personal Communication and Messaging",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "message alignment"
+        },
+        {
+          "facet": "situation",
+          "label": "inconsistent communication"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "The same applies to personal communication.Drop it until you can align the message.",
+      "item_id": "linkedin-posts-2026-10-16-the-same-applies-to-personal-md-db210067f7:0009-0009",
+      "source_id": "linkedin-posts-2026-10-16-the-same-applies-to-personal-md-db210067f7",
+      "path": "linkedin/posts/2026-10-16-the-same-applies-to-personal.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "The enduring necessity of personal human communication alongside AI at work",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "human communication"
+        },
+        {
+          "facet": "topic",
+          "label": "AI in the workplace"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 11
+      },
+      "quote": "AI at work is a game changer, no doubt. Yet no matter how entrenched it gets in our lives, it shan't quite fulfil the need for a humane response in word and voice from one human to another. Building our ability in personal communication is never wasted effort; it is the ultimate essential skill.",
+      "item_id": "linkedin-posts-2026-10-09-ai-at-work-is-a-md-1de60820d5:0009-0011",
+      "source_id": "linkedin-posts-2026-10-09-ai-at-work-is-a-md-1de60820d5",
+      "path": "linkedin/posts/2026-10-09-ai-at-work-is-a.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Mind Body Language in Intentional Personal Communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "body language"
+        },
+        {
+          "facet": "topic",
+          "label": "intentional communication"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 12
+      },
+      "quote": "After a few years on the bleachers,I kickstart my writing career with this piece on intentional personal communication. As you listen to messages,mind the body language too,it is where truth lies.",
+      "item_id": "linkedin-posts-2026-10-22-after-a-few-years-on-md-7c3929f7b4:0010-0012",
+      "source_id": "linkedin-posts-2026-10-22-after-a-few-years-on-md-7c3929f7b4",
+      "path": "linkedin/posts/2026-10-22-after-a-few-years-on.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "The Eyes",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "eye contact"
+        },
+        {
+          "facet": "situation",
+          "label": "holiday family gatherings"
+        }
+      ],
+      "span": {
+        "start_line": 11,
+        "end_line": 12
+      },
+      "quote": "1. The Eyes The speak volumes and people can pick out what is going on just by looking at your eyes. Look people straight in the eyes in private conversations so they can see what you are saying. In public conversations look straight up at the audience and shift positions to identify with different people. There are some cultures where looking straight at people is considered disrespectful but more often than not look people in the eye, it disarms them and tells your truth. So you can tell Aunt ",
+      "item_id": "website-leadspeakreach-wordpress-com-2013-12-16-this-christmas-md-53d91c7ba2:0011-0012",
+      "source_id": "website-leadspeakreach-wordpress-com-2013-12-16-this-christmas-md-53d91c7ba2",
+      "path": "website/leadspeakreach-wordpress-com-2013-12-16-this-christmas.md",
+      "prev": null,
+      "next": "website-leadspeakreach-wordpress-com-2013-12-16-this-christmas-md-53d91c7ba2:0013-0014"
+    },
+    {
+      "title": "Posture",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "posture and body language"
+        },
+        {
+          "facet": "situation",
+          "label": "holiday conversations"
+        }
+      ],
+      "span": {
+        "start_line": 13,
+        "end_line": 14
+      },
+      "quote": "2. Posture Whilst giving a thank you speech at the party, the rule is to stand straight, no slouching or sway backs. In public proper speech means that you are able to have you head straight up, the back propped straight and the shoulders relaxed. However, there may not be too many opportunities for formal speeches this holiday so how about posture that is authentic and works for the situation. With a younger audience, a half kneel at their level communicates love and concern and you are most li",
+      "item_id": "website-leadspeakreach-wordpress-com-2013-12-16-this-christmas-md-53d91c7ba2:0013-0014",
+      "source_id": "website-leadspeakreach-wordpress-com-2013-12-16-this-christmas-md-53d91c7ba2",
+      "path": "website/leadspeakreach-wordpress-com-2013-12-16-this-christmas.md",
+      "prev": "website-leadspeakreach-wordpress-com-2013-12-16-this-christmas-md-53d91c7ba2:0011-0012",
+      "next": "website-leadspeakreach-wordpress-com-2013-12-16-this-christmas-md-53d91c7ba2:0015-0017"
+    },
+    {
+      "title": "Voice",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "vocal tone and projection"
+        },
+        {
+          "facet": "situation",
+          "label": "holiday conversations"
+        }
+      ],
+      "span": {
+        "start_line": 15,
+        "end_line": 17
+      },
+      "quote": "3. Voice It projects your message and your tone explains what your mood is. Relax; speak clearly whether you are relaxed of firm. While at it frame a few good jokes and stories to share around the table and practice your audience analysis for January! Happy Holidays and Super regards to Aunt Jemimah!",
+      "item_id": "website-leadspeakreach-wordpress-com-2013-12-16-this-christmas-md-53d91c7ba2:0015-0017",
+      "source_id": "website-leadspeakreach-wordpress-com-2013-12-16-this-christmas-md-53d91c7ba2",
+      "path": "website/leadspeakreach-wordpress-com-2013-12-16-this-christmas.md",
+      "prev": "website-leadspeakreach-wordpress-com-2013-12-16-this-christmas-md-53d91c7ba2:0013-0014",
+      "next": null
+    },
+    {
+      "title": "1. PEOPLE RESPOND TO RESPECT",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "respecting the audience"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 10
+      },
+      "quote": "1. PEOPLE RESPOND TO RESPECT As we speak, it is critical that we understand who our audience is, and what they care about. When we talk to them, we must understand that they have a world view, an opinion and in this day and age of Google have done their research. When we prepare with this understanding, our approach towards people with preparation & humility and that constitutes respect for our audience.",
+      "item_id": "website-leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-sho-6ddd2a4298:0009-0010",
+      "source_id": "website-leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-sho-6ddd2a4298",
+      "path": "website/leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-should-matter-to.md",
+      "prev": null,
+      "next": "website-leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-sho-6ddd2a4298:0011-0012"
+    },
+    {
+      "title": "2. PEOPLE RESPOND TO AUTHENTICITY",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "authenticity in speaking"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking"
+        }
+      ],
+      "span": {
+        "start_line": 11,
+        "end_line": 12
+      },
+      "quote": "2. PEOPLE RESPOND TO AUTHENTICITY When our speaking comes from a genuine stand point, our hearers can pick that up in an instant.It is easy to mimic those who seem to speak better than we do but there is something called ‘lanes’ in the speaking highway, stick to yours; your accent works for you,your height and personality with a little coaching and an understanding of your speaking personality will make you the best speaker that you can be. Authenticity is a lot like truffles, hidden deep but ea",
+      "item_id": "website-leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-sho-6ddd2a4298:0011-0012",
+      "source_id": "website-leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-sho-6ddd2a4298",
+      "path": "website/leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-should-matter-to.md",
+      "prev": "website-leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-sho-6ddd2a4298:0009-0010",
+      "next": "website-leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-sho-6ddd2a4298:0013-0015"
+    },
+    {
+      "title": "3. THE SCARCITY OF TRUTH SLINGERS",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "truthfulness and honesty"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking"
+        }
+      ],
+      "span": {
+        "start_line": 13,
+        "end_line": 15
+      },
+      "quote": "3. THE SCARCITY OF TRUTH SLINGERS Truth is fast becoming a rare commodity; the government is economical with it, our children as well, even our clients will sometimes tell us how the proposal is in the final stage while it was trashed a while back or the classic one…. the cheque is with finance awaiting a final signature. In our speech however, this is a skill to pursue ruthlessly for the reason that our words are powerful and impact laden.Our quest therefore must be to stick with the facts and ",
+      "item_id": "website-leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-sho-6ddd2a4298:0013-0015",
+      "source_id": "website-leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-sho-6ddd2a4298",
+      "path": "website/leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-should-matter-to.md",
+      "prev": "website-leadspeakreach-wordpress-com-2013-12-02-the-six-reasons-why-your-speaking-sho-6ddd2a4298:0011-0012",
+      "next": null
+    },
+    {
+      "title": "Using Pitch Reset for Direction in Vocal Communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "pitch reset"
+        },
+        {
+          "facet": "topic",
+          "label": "vocal delivery"
+        },
+        {
+          "facet": "activity",
+          "label": "public speaking"
+        }
+      ],
+      "span": {
+        "start_line": 12,
+        "end_line": 14
+      },
+      "quote": "Pitch Reset just like indicators on a car seeks, gives those who are listening to you a sense of where things are going, allowing re-orientation and settling in a message. The ability by the human voice to communicate and shape meaning is an intriguing gift. When we understand the power our voices have to shape direction for others, we would pursue intention in our communication meaningfully.",
+      "item_id": "linkedin-posts-2026-05-12-day10learningmoments-pitch-reset-just-li-md-d8bd8237dc:0012-0014",
+      "source_id": "linkedin-posts-2026-05-12-day10learningmoments-pitch-reset-just-li-md-d8bd8237dc",
+      "path": "linkedin/posts/2026-05-12-day10learningmoments-pitch-reset-just-li.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Learning through packaging and everyday items",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "educational product packaging"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 11
+      },
+      "quote": "I learnt about early inventors from the back pages of the Kasuku Exercise Books we used in school.Flag gum and Rally gum wrappers taught us about the flags of the world and about the Safari Rally respectively. This was a brilliant strategy!",
+      "item_id": "linkedin-posts-2026-06-29-i-learnt-about-early-inventors-md-7b9c2f7797:0009-0011",
+      "source_id": "linkedin-posts-2026-06-29-i-learnt-about-early-inventors-md-7b9c2f7797",
+      "path": "linkedin/posts/2026-06-29-i-learnt-about-early-inventors.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "The Colour of Voice is Truth",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "vocal presence"
+        },
+        {
+          "facet": "topic",
+          "label": "authentic public speaking"
+        }
+      ],
+      "span": {
+        "start_line": 8,
+        "end_line": 12
+      },
+      "quote": "I have had many clients coming to me asking how they can make their voice, better, manage a mass of quivering nerves, coordinate presentation content, do speeches, but rarely do I get asked about how to align the internal and the external so that a message is consistent and clear. It is interesting because this single skill is the biggest contributor to authentic speech. This skill is what Barbara McAfee refers to as Vocal Presence; that point when what you say is fully aligned to how you are sa",
+      "item_id": "website-leadspeakreach-wordpress-com-2014-02-06-the-colour-of-voice-is-truth-md-60a20ca68b:0008-0012",
+      "source_id": "website-leadspeakreach-wordpress-com-2014-02-06-the-colour-of-voice-is-truth-md-60a20ca68b",
+      "path": "website/leadspeakreach-wordpress-com-2014-02-06-the-colour-of-voice-is-truth.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Results-driven consultants with a proven ROI",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "communication strategy and brand consulting"
+        }
+      ],
+      "span": {
+        "start_line": 8,
+        "end_line": 31
+      },
+      "quote": "We are a communication agency committed to helping branding communicate with clarity and confidence and delivering the best in communications strategy thus enabling our clients to achieve their business and communication goals. - We get to learn about the many successes and challenges our clients share thus we shape our communication to reflect and fit our clients style to ensure their success. - 02 - Capability - Lead Speak Reach is well capable of handling all aspects of communication within a",
+      "item_id": "website-leadspeakreach-com-md-099785dcd1:0008-0031",
+      "source_id": "website-leadspeakreach-com-md-099785dcd1",
+      "path": "website/leadspeakreach-com.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Is your Speech heard?",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "speech clarity and cut-through"
+        }
+      ],
+      "span": {
+        "start_line": 11,
+        "end_line": 11
+      },
+      "quote": "1. Is your Speech heard? Of course this sounds too simple but do you know that a 3M study has found the average person gets bombarded by 3,000 messages a day. There is a lot of noise already going on in the place where you are putting out your message so you want to ensure that yours does not get drowned down. There are simple ways to just do this. People remember those who respect and treat them well. Be Specific as well, what do you done, by when and what are you expecting. Having worked in a ",
+      "item_id": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629:0011-0011",
+      "source_id": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629",
+      "path": "website/leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speaking.md",
+      "prev": null,
+      "next": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629:0012-0012"
+    },
+    {
+      "title": "Is your Presence felt?",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "executive presence and energy"
+        }
+      ],
+      "span": {
+        "start_line": 12,
+        "end_line": 12
+      },
+      "quote": "2. Is your Presence felt? Just as much as you will bring a gun to a gun fight, then by all means bring your energy into the conversation. People connect with passionate people and are more likely to help you if they converse with your passion and the aura that you bring into the conversation. For some presence is pure energy, other a refreshing sense of humor yet for others it is a quiet wisdom that produces insight not previously perceived. Whatever gift brings your presence to the conversation",
+      "item_id": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629:0012-0012",
+      "source_id": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629",
+      "path": "website/leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speaking.md",
+      "prev": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629:0011-0011",
+      "next": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629:0013-0014"
+    },
+    {
+      "title": "Is your Interaction engaging?",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "audience engagement and clarity"
+        }
+      ],
+      "span": {
+        "start_line": 13,
+        "end_line": 14
+      },
+      "quote": "3. Is your Interaction engaging? At what point do people feel free to ask questions or even contribute their thoughts to what you are saying? Interaction is all about expressing openness when speaking to people. Will you bite their heads when they stop you or do you open your conversation where possible to interruption? I have found that when people feel they can stop you for clarification, they are much more likely to be open to you and in coaching; the opening up is where the help comes. . Is ",
+      "item_id": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629:0013-0014",
+      "source_id": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629",
+      "path": "website/leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speaking.md",
+      "prev": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629:0012-0012",
+      "next": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629:0015-0016"
+    },
+    {
+      "title": "How does you Expertise rate?",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "subject matter expertise"
+        }
+      ],
+      "span": {
+        "start_line": 15,
+        "end_line": 16
+      },
+      "quote": "5. How does you Expertise rate? As always read up on what you are looking for because Shakespeare did not write the River Between and we all know that in fact we can google it as you speak to us. Information is much more available to us now more than ever so brush up on your practice. People will not only pick up on it but the respect you accord them as well. There you have the SPICE to flavor your speaking this quarter.",
+      "item_id": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629:0015-0016",
+      "source_id": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629",
+      "path": "website/leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speaking.md",
+      "prev": "website-leadspeakreach-wordpress-com-2014-01-08-five-flavors-that-spice-up-your-speak-ed02d4f629:0013-0014",
+      "next": null
+    },
+    {
+      "title": "#FridayBriefing, Betty Kyalo should have been ready.",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "media interview preparation"
+        },
+        {
+          "facet": "situation",
+          "label": "handling difficult interviewees"
+        },
+        {
+          "facet": "activity",
+          "label": "media analysis"
+        }
+      ],
+      "span": {
+        "start_line": 8,
+        "end_line": 14
+      },
+      "quote": "If you speak for a living, you need to continuously build your skill as the assignment gets tougher. What happened on #FridayBriefing while unfortunate does not take away Betty Kyalo’s responsibility to be prepared. When you are speaking to a famous person, their eccentric nature is bound to show up and leadership is anticipating this. In 2002, Diane Sawyer took on one of the most difficult interviews with Whitney Houston and she even went to her house. She asked about everything, anorexia, drug",
+      "item_id": "website-leadspeakreach-wordpress-com-2016-01-09-fridaybriefing-betty-kyalo-should-hav-a151927863:0008-0014",
+      "source_id": "website-leadspeakreach-wordpress-com-2016-01-09-fridaybriefing-betty-kyalo-should-hav-a151927863",
+      "path": "website/leadspeakreach-wordpress-com-2016-01-09-fridaybriefing-betty-kyalo-should-have-been-ready.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Unseen Dynamics and Challenges Faced by Women in Leadership",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "women in leadership"
+        },
+        {
+          "facet": "situation",
+          "label": "balancing professional leadership with domestic and societal expectations"
+        },
+        {
+          "facet": "activity",
+          "label": "political panel discussion"
+        }
+      ],
+      "span": {
+        "start_line": 16,
+        "end_line": 22
+      },
+      "quote": "when hes talking about how political spaces or parties need to be sort of spaces for building up leadership Honestly if we get that right we will actually be able to find spaces where women can grow within leadership Now having said that theres something and this is such a truth even for me that Sheryl Sandberg She over Meta said once when she was speaking and she was talking about the most important decision that a woman can make Yes is the decision of who she decides to live with So this is th",
+      "item_id": "youtube-guests-video-2022-05-17-it-has-been-blood-sweat-and-tears-wangui-kiili-on-kar-dc510eed7c:0016-0022",
+      "source_id": "youtube-guests-video-2022-05-17-it-has-been-blood-sweat-and-tears-wangui-kiili-on-kar-dc510eed7c",
+      "path": "youtube-guests/video/2022-05-17-it-has-been-blood-sweat-and-tears-wangui-kiili-on-karua-s-po-OWPXK7OjeWY.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Clarify your message",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "intentional business communication"
+        },
+        {
+          "facet": "activity",
+          "label": "message refinement"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "- Clarify your message. Think through what you want to say,l refine it, and rework to suit the needs of your audience. It should not only look and sound good to you, it MUST be examined in the hearing of your audience. So for instance if you are in marketing, the idea of a swanky campaign while exciting must be presented to Finance in their hearing which is…the bottom line.",
+      "item_id": "website-leadspeakreach-wordpress-com-2016-02-17-business-communication-md-283a8aa461:0009-0009",
+      "source_id": "website-leadspeakreach-wordpress-com-2016-02-17-business-communication-md-283a8aa461",
+      "path": "website/leadspeakreach-wordpress-com-2016-02-17-business-communication.md",
+      "prev": null,
+      "next": "website-leadspeakreach-wordpress-com-2016-02-17-business-communication-md-283a8aa461:0010-0010"
+    },
+    {
+      "title": "Define your hearers",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "audience personalization"
+        },
+        {
+          "facet": "activity",
+          "label": "business communication"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 10
+      },
+      "quote": "- Define your hearers. There is something special about a personalized message that get people listening. I promise you it works even in the business circles. When our messages even hint at understanding the other party expected to receive your message, a connection is established",
+      "item_id": "website-leadspeakreach-wordpress-com-2016-02-17-business-communication-md-283a8aa461:0010-0010",
+      "source_id": "website-leadspeakreach-wordpress-com-2016-02-17-business-communication-md-283a8aa461",
+      "path": "website/leadspeakreach-wordpress-com-2016-02-17-business-communication.md",
+      "prev": "website-leadspeakreach-wordpress-com-2016-02-17-business-communication-md-283a8aa461:0009-0009",
+      "next": "website-leadspeakreach-wordpress-com-2016-02-17-business-communication-md-283a8aa461:0011-0011"
+    },
+    {
+      "title": "Select appropriate language",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "message tailoring"
+        },
+        {
+          "facet": "activity",
+          "label": "business communication"
+        }
+      ],
+      "span": {
+        "start_line": 11,
+        "end_line": 11
+      },
+      "quote": "- Select appropriate language. When you understand your audience, you can pick out their language and appropriately package the message for them.",
+      "item_id": "website-leadspeakreach-wordpress-com-2016-02-17-business-communication-md-283a8aa461:0011-0011",
+      "source_id": "website-leadspeakreach-wordpress-com-2016-02-17-business-communication-md-283a8aa461",
+      "path": "website/leadspeakreach-wordpress-com-2016-02-17-business-communication.md",
+      "prev": "website-leadspeakreach-wordpress-com-2016-02-17-business-communication-md-283a8aa461:0010-0010",
+      "next": null
+    },
+    {
+      "title": "The Executive Coaching Level",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "executive speech coaching"
+        },
+        {
+          "facet": "activity",
+          "label": "executive coaching"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 10
+      },
+      "quote": "- The Executive Coaching Level which targets top tier leadership for individual and intimate coaching sessions that cover anything from speaker apprehension, stammering, subject matter and thought alignment.",
+      "item_id": "website-leadspeakreach-wordpress-com-about-md-aa2facf05b:0010-0010",
+      "source_id": "website-leadspeakreach-wordpress-com-about-md-aa2facf05b",
+      "path": "website/leadspeakreach-wordpress-com-about.md",
+      "prev": null,
+      "next": "website-leadspeakreach-wordpress-com-about-md-aa2facf05b:0011-0011"
+    },
+    {
+      "title": "Speak a Group- Round Robin workshops",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "peer speech coaching"
+        },
+        {
+          "facet": "activity",
+          "label": "group workshops"
+        }
+      ],
+      "span": {
+        "start_line": 11,
+        "end_line": 11
+      },
+      "quote": "- Speak a Group- Round Robin workshops which are day long peer coaching sessions that help participants engage on the different levels of their speech and make marked improvement in generating their own messages",
+      "item_id": "website-leadspeakreach-wordpress-com-about-md-aa2facf05b:0011-0011",
+      "source_id": "website-leadspeakreach-wordpress-com-about-md-aa2facf05b",
+      "path": "website/leadspeakreach-wordpress-com-about.md",
+      "prev": "website-leadspeakreach-wordpress-com-about-md-aa2facf05b:0010-0010",
+      "next": null
+    },
+    {
+      "title": "Start by practicing with those around you",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "intentional communication"
+        },
+        {
+          "facet": "activity",
+          "label": "practicing with family"
+        }
+      ],
+      "span": {
+        "start_line": 12,
+        "end_line": 12
+      },
+      "quote": "1. Start by practicing with those around you. If you have children or close family members, start using your words with much more intention, mean what you say. So that if you say you will call then do because you have a way of affecting people if you don’t follow through on your words.",
+      "item_id": "website-leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership-md-2d154ec574:0012-0012",
+      "source_id": "website-leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership-md-2d154ec574",
+      "path": "website/leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership.md",
+      "prev": null,
+      "next": "website-leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership-md-2d154ec574:0013-0013"
+    },
+    {
+      "title": "Speak less",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "conciseness and silence"
+        },
+        {
+          "facet": "situation",
+          "label": "filling awkward silences"
+        }
+      ],
+      "span": {
+        "start_line": 13,
+        "end_line": 13
+      },
+      "quote": "2. Speak less. If every word coming from you is intentional, then you will naturally start to say little. Refrain from using words to fill awkward silences. Silence is golden and it may possibly be the most powerful thing you can say in some situations.",
+      "item_id": "website-leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership-md-2d154ec574:0013-0013",
+      "source_id": "website-leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership-md-2d154ec574",
+      "path": "website/leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership.md",
+      "prev": "website-leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership-md-2d154ec574:0012-0012",
+      "next": "website-leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership-md-2d154ec574:0014-0014"
+    },
+    {
+      "title": "Think more",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "thinking before speaking"
+        },
+        {
+          "facet": "topic",
+          "label": "leadership communication"
+        }
+      ],
+      "span": {
+        "start_line": 14,
+        "end_line": 14
+      },
+      "quote": "3. Think more: Start thinking about what you are going to say long before you do. Some of the things we say cause unnecessary panic, throw people off balance and do nothing to leave people whole and edified. You are a leader regardless of the station you carry in life and the things you say to people can affect how their day, hour or week looks like. Think before you speak. You don’t have to say everything, just the important things and leave it at that.",
+      "item_id": "website-leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership-md-2d154ec574:0014-0014",
+      "source_id": "website-leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership-md-2d154ec574",
+      "path": "website/leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership.md",
+      "prev": "website-leadspeakreach-wordpress-com-2016-03-09-intentional-speaking-is-leadership-md-2d154ec574:0013-0013",
+      "next": null
+    },
+    {
+      "title": "Use your Personal Communication Skills to Mobilize",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "mobilization"
+        },
+        {
+          "facet": "situation",
+          "label": "building a campaign team"
+        }
+      ],
+      "span": {
+        "start_line": 11,
+        "end_line": 12
+      },
+      "quote": "1.Use your Personal Communication Skills to Mobilize Because you are a gifted speaker and you can touch hearts, use this skill to build a team around you. There are many abled people who when approached well, are willing to give of their time and skill as long as they understand what your agenda is. As hard as it is to believe it, there are people interested in running campaigns whose end result is not money; they really do want to see the country’s political landscape scattered with integrity l",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-ca-a1126b00f6:0011-0012",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-ca-a1126b00f6",
+      "path": "website/leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-can-use-communi.md",
+      "prev": null,
+      "next": "website-leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-ca-a1126b00f6:0013-0014"
+    },
+    {
+      "title": "Engage with the Electorate at a personal level",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "voter engagement"
+        },
+        {
+          "facet": "activity",
+          "label": "door to door campaigning"
+        }
+      ],
+      "span": {
+        "start_line": 13,
+        "end_line": 14
+      },
+      "quote": "2.Engage with the Electorate at a personal level Recently, I heard one female candidate express her desire to do a door to door campaign in her constituency; I think this is a brilliant idea! Women reach personally and the more you can put your face and interaction as close to your voters, the better for you. Instead of the impersonal rallies that are so prevalent in our campaigns today, a good face to face with influencers can work wonders. Seek to meet women in their chama meetings, their Bibl",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-ca-a1126b00f6:0013-0014",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-ca-a1126b00f6",
+      "path": "website/leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-can-use-communi.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-ca-a1126b00f6:0011-0012",
+      "next": "website-leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-ca-a1126b00f6:0015-0016"
+    },
+    {
+      "title": "Run Clean; you are judged more harshly",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "campaign messaging"
+        },
+        {
+          "facet": "situation",
+          "label": "personal and gender-based attacks"
+        }
+      ],
+      "span": {
+        "start_line": 15,
+        "end_line": 16
+      },
+      "quote": "3.Run Clean; you are judged more harshly I don’t know why women are the custodians of what is good in society but I know they suffer greatly for stepping over this line; it is more difficult for women in politics yet they are the ones whose gender is mostly attacked. Recently I listened in to female candidates who shared how their morality has been attacked, their relationships and personal lives put out in public while on the campaign trail. It clearly is still difficult for many to process wom",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-ca-a1126b00f6:0015-0016",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-ca-a1126b00f6",
+      "path": "website/leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-can-use-communi.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-06-12-three-simple-ways-women-candidates-ca-a1126b00f6:0013-0014",
+      "next": null
+    },
+    {
+      "title": "The importance of voter registration and participating in the Kenyan elections",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "voter participation"
+        },
+        {
+          "facet": "topic",
+          "label": "women in leadership"
+        },
+        {
+          "facet": "situation",
+          "label": "Kenyan general election"
+        }
+      ],
+      "span": {
+        "start_line": 15,
+        "end_line": 15
+      },
+      "quote": "My name is Wangui Munyua and I come from Nairobi Kenya I run a business called Lead Speak Reach Its a communications consultancy and really our motivation is to help people speak with clarity and confidence about their brands about their businesses about the people that matter to them And that is essentially what our mission is I enjoy working in this nation One because its peaceful Two because it has excellent opportunities And three because it has amazing people Im also a registered voter in t",
+      "item_id": "youtube-guests-video-2022-07-13-let-s-decide-together-from-kenya-wangui-munyua-ryt9v8-7f3f0d6de8:0015-0015",
+      "source_id": "youtube-guests-video-2022-07-13-let-s-decide-together-from-kenya-wangui-munyua-ryt9v8-7f3f0d6de8",
+      "path": "youtube-guests/video/2022-07-13-let-s-decide-together-from-kenya-wangui-munyua-rYT9V8qRX_A.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "1. Fred Matiangi- Authoritative Communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "authoritative communication"
+        }
+      ],
+      "span": {
+        "start_line": 13,
+        "end_line": 15
+      },
+      "quote": "1. Fred Matiangi- Authoritative Communication From a Communication Style perspective, the Education Cabinet secretary is a Direct Communicator. It means he deploys a bold, assertive no holds barred approach to communication. His appointment to the Education portfolio and the eventual emphasis on a hands on, high-energy approach reinvigorated the Education Sector and it is no wonder he was mentioned in various forums as among the top public servants in 2016. Communicating with diverse stakeholder",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0013-0015",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": null,
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0016-0022"
+    },
+    {
+      "title": "2. Raphael Obonyo- Inspirational Authentic Storyteller",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "storytelling"
+        }
+      ],
+      "span": {
+        "start_line": 16,
+        "end_line": 22
+      },
+      "quote": "2. Raphael Obonyo- Inspirational Authentic Storyteller There are people whose life story leaves you inspired and aspiring to become a better person, Raphael Obonyo is one such individual. He is an Authentic Storyteller, who is able to masterfully weave Youth Policy ideas with his own life story that began in the informal settlements of Korogocho in Nairobi. He has authored “Conversations About the Youth in Kenya” also serves as Africa’s representative to the World Bank’s Global Coordination Boar",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0016-0022",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0013-0015",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0023-0025"
+    },
+    {
+      "title": "4. Dr. Patrick Njoroge- Humble Authentic Confidence",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "authentic confidence"
+        }
+      ],
+      "span": {
+        "start_line": 23,
+        "end_line": 25
+      },
+      "quote": "4. Dr. Patrick Njoroge- Humble Authentic Confidence The Central Bank of Kenya Governor Dr. Patrick Njoroge is a Systematic Communicator. Systematic Communicators can appear introverted but are generally good with tasks that require a mastery of facts and statistics. He speaks in measured tones, expresses deep knowledge and exudes confidence and humility. In a context where public officials are obsessed with title and the trappings that come with them, Dr. Njoroge’s outlook and approach, which co",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0023-0025",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0016-0022",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0026-0028"
+    },
+    {
+      "title": "5. Phyllis Wakiaga- Knowledgeable and Credible Communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "credibility building"
+        }
+      ],
+      "span": {
+        "start_line": 26,
+        "end_line": 28
+      },
+      "quote": "5. Phyllis Wakiaga- Knowledgeable and Credible Communication The Chief Executive Officer of the Kenya Association of Manufacturers comes across as a Spirited Communicator. Her friendly demeanor, mastery of issues relating to the manufacturing sector and an articulate presentation style makes her one of the Best Communicators on the scene in 2016. Major topics of her presentations in 2016 revolved around “multiple taxation by Kenya Revenue Authority on Manufacturers”, “The Trade Bill”, “Regional ",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0026-0028",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0023-0025",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0029-0032"
+    },
+    {
+      "title": "6. Sunny Bindra- Ethical Leadership Champion",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "ethical leadership communication"
+        }
+      ],
+      "span": {
+        "start_line": 29,
+        "end_line": 32
+      },
+      "quote": "6. Sunny Bindra- Ethical Leadership Champion Perhaps the reason why Sunny resonates with many as an excellent communicator is because he lends a firm voice to a diversity of issues that touch on people’s lives; from basic manners, leadership, social ethics, conversational norms and many others; pretty much subjects that a majority of people resonate with. He has a strong voice on social media and additionally, the self-confessed introvert is a very able voice in person. His crisp delivery of inf",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0029-0032",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0026-0028",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0033-0035"
+    },
+    {
+      "title": "7. Dr. Jacquline Kitulu – Confident, Knowledgeable",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "vocal and verbal delivery"
+        }
+      ],
+      "span": {
+        "start_line": 33,
+        "end_line": 35
+      },
+      "quote": "7. Dr. Jacquline Kitulu – Confident, Knowledgeable The Chairperson of the Kenya Medical Association is gifted with a “good broadcast voice,” eloquence, a great command of language and a genial personality, Dr. kitulu’s intelligence, Credibility and Professionalism are aspects you cannot miss when she stands behind a lectern. She radiates confidence, passion and demonstrates wide knowledge on Healthcare and Social Policy issues and her mastery of the Vocal, Visual and Verbal aspects of communicat",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0033-0035",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0029-0032",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0036-0039"
+    },
+    {
+      "title": "8. Wesley Korir- Authentic Communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "authentic communication"
+        }
+      ],
+      "span": {
+        "start_line": 36,
+        "end_line": 39
+      },
+      "quote": "8. Wesley Korir- Authentic Communication Cherangany is home to arguably some of the great orators in Kenya. Remember one-time M.P Kipruto Arap Kirwa? Well, the current M.P. has not only presented himself as a great orator, but as outstanding long-distance runner, as well. Wesley Korir’s name is best remembered for winning the 2012 Boston Marathon, a race Kenya has dominated for eons. In 2016, Wesley was part of Kenya’s marathon team at the Rio Olympic games. A mix-up of his water would cause him",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0036-0039",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0033-0035",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0040-0043"
+    },
+    {
+      "title": "9. Houghton Irungu- Differences Don’t mean Disrespect",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "respectful disagreement"
+        }
+      ],
+      "span": {
+        "start_line": 40,
+        "end_line": 43
+      },
+      "quote": "9. Houghton Irungu- Differences Don’t mean Disrespect The passionate articulation with which Houghton presents the causes he advocates earned him a place as a top communicator. Advocacy and extensive experience in the development world lent him credibility plus his mastery of content was a factor that rated high in the nominations. He was involved in various high profile civil protests including the widely publicized protest against the grabbing of Langata Road Primary School playground in Nairo",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0040-0043",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0036-0039",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0044-0049"
+    },
+    {
+      "title": "10. CS Siciliy Kariuki- Reflective Listener",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "reflective listening"
+        }
+      ],
+      "span": {
+        "start_line": 44,
+        "end_line": 49
+      },
+      "quote": "10. CS Siciliy Kariuki- Reflective Listener The famed Theologian John Powell postulated that in true listening, we reach behind the words and see through them, to find the person who is being revealed. Sicily Kariuki replaced Ann Waiguru as the Cabinet Secretary for Public Service, Youth and Gender Affairs docket, a docket that had been mired in controversy summed up in the NYS Scandal where billions of shillings are reported to have been embezzled. The Devolution Ministry has bore the image of ",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0044-0049",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0040-0043",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0050-0052"
+    },
+    {
+      "title": "1. IEBC Selection Panel- Closed Interview Process",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "transparency in communication"
+        }
+      ],
+      "span": {
+        "start_line": 50,
+        "end_line": 52
+      },
+      "quote": "1. IEBC Selection Panel- Closed Interview Process In a year where various selection panels were involved in open processes streamed on live television interviewing various candidates for high level public appointments, the IEBC selection Panel’s decision to conduct most of the new commissioners recruitment interviews away from the glare of cameras, effectively limiting public participation in a process as important to a nation moving into an electoral year was a huge oversight. Effective communi",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0050-0052",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0044-0049",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0053-0061"
+    },
+    {
+      "title": "2. Adan Duale -Divisive Rhetoric",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "divisive rhetoric"
+        }
+      ],
+      "span": {
+        "start_line": 53,
+        "end_line": 61
+      },
+      "quote": "2. Adan Duale -Divisive Rhetoric Majority leader Aden Duale leads a fractured parliament, whose divisions further widened in 2016. Within the period between1st January 2016 to 31st December 2016; 3065 stories that tagged or involved the actions of Aden Duale (majority Leader in the National Assembly), were published by various mainstream media and were captured in the online space. The content of these stories had a potential reach of 518,283,508 people globally. The stories around Hon. Aden Dua",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0053-0061",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0050-0052",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0062-0065"
+    },
+    {
+      "title": "4. Stephen Arap Soi- Guilty Non- Verbal Communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "nonverbal communication"
+        }
+      ],
+      "span": {
+        "start_line": 62,
+        "end_line": 65
+      },
+      "quote": "4. Stephen Arap Soi- Guilty Non- Verbal Communication Stephen Arap Soi, Kenya’s Chef De Mission at the Rio Olympics failed to provide leadership and direction for the Kenyan contingent. After the Olympics he appeared in court pending investigations into how NOCK and Sports ministry officials spent Sh25 million in Rio. His attempt to ‘clear the air’ was just, but contempt in the court of public integrity for Kenyans who expected their Olympic heroes to be treated with dignity and respect. Arap So",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0062-0065",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0053-0061",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0066-0069"
+    },
+    {
+      "title": "5. Public Accounts Committee 2016- Disorganized Interviewing Processes",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "interviewing strategy"
+        }
+      ],
+      "span": {
+        "start_line": 66,
+        "end_line": 69
+      },
+      "quote": "5. Public Accounts Committee 2016- Disorganized Interviewing Processes The Public Accounts Committee has been plagued by credibility challenges during the 11th Parliament. The Public Accounts Committee’s role is to monitor accounts on the appropriations voted by parliament for public expenditure, or any other accounts, gather and evaluate the information and recommend courses of action to the entire house. It is in keeping with this mandate that the PAC summoned various persons to testify regard",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0066-0069",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0062-0065",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0070-0073"
+    },
+    {
+      "title": "6. Hon. Ababu Namwamba – Incoherent Narrative (Loss of Credibility)",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "coherent narrative"
+        }
+      ],
+      "span": {
+        "start_line": 70,
+        "end_line": 73
+      },
+      "quote": "6. Hon. Ababu Namwamba – Incoherent Narrative (Loss of Credibility) In early 2008, Ababu Tawfiq Namwamba introduced himself to the Kenyan scene with his oratory prowess, admirable stubbornness and youthful arrogance, when he refused to acknowledge Mwai Kibaki as the president after the 2007 disputed elections. He would go on to dazzle in debates inside and outside parliament with his gift of garb and mastery of language. The cameras loved him and he became a frequent figure on our Television scr",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0070-0073",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0066-0069",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0074-0077"
+    },
+    {
+      "title": "7. Eric Kiraithe- Government of Kenya Spokesperson",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "spokesperson strategy"
+        }
+      ],
+      "span": {
+        "start_line": 74,
+        "end_line": 77
+      },
+      "quote": "7. Eric Kiraithe- Government of Kenya Spokesperson Eric Kiraithe’s tenure as government spokesman has been lackluster. A Government Spokesperson’s role involves guiding the design and development of a comprehensive Government Communication Strategy and overseeing the tactical implementation of the communication strategy. A Spokesperson must be articulate, be versatile in handling diverse communication situations and earn respect as a credible authority on government messaging. Against this backd",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0074-0077",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0070-0073",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0078-0081"
+    },
+    {
+      "title": "8. Philip Kinisu- Diversionary- In- Chief",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "crisis communication"
+        }
+      ],
+      "span": {
+        "start_line": 78,
+        "end_line": 81
+      },
+      "quote": "8. Philip Kinisu- Diversionary- In- Chief In August 2016, Philip Kinisu, the EACC chairman tendered his resignation to President Uhuru Kenyatta. Kinisu was under investigations because a firm he is associated with supplied goods to NYS, which was embroiled in a scam of its own-call it conflict of interest. Integrity, explained, includes the ability to communicate even those bit and pieces that may be uncomfortable in the short term, but are actually redeeming in the long run. Kinisu failed to le",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0078-0081",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0074-0077",
+      "next": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0082-0089"
+    },
+    {
+      "title": "9. CS Wario- Defensive Communication",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "defensive communication"
+        }
+      ],
+      "span": {
+        "start_line": 82,
+        "end_line": 89
+      },
+      "quote": "9. CS Wario- Defensive Communication If there was one distinct aspect about Sports Cabinet Secretary Hassan Wario’s communication; it was his defensive outlook. When news emerged that the Olympic team representing Kenya in Rio had faced challenges that brought national shame, the CS was more interested in defending rather than empathizing with the team that represented the nation’s brand at the Olympics. His appearances in parliament and in news conferences after the Rio fiasco fueled his audien",
+      "item_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0082-0089",
+      "source_id": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7",
+      "path": "website/leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-published-in-.md",
+      "prev": "website-leadspeakreach-wordpress-com-2017-01-18-the-best-worst-communicators-of-2016-352c27fef7:0078-0081",
+      "next": null
+    }
+  ]
+}

@@ -16,6 +16,16 @@
       ],
       "count": 18
     },
+    "course-description": {
+      "id": "course-description",
+      "preferred": "course description",
+      "aliases": [
+        "course description",
+        "course introduction",
+        "course overview"
+      ],
+      "count": 11
+    },
     "keynote-speaking": {
       "id": "keynote-speaking",
       "preferred": "keynote speaking",
@@ -24,13 +34,21 @@
       ],
       "count": 8
     },
-    "course-description": {
-      "id": "course-description",
-      "preferred": "course description",
+    "keynote-presentation": {
+      "id": "keynote-presentation",
+      "preferred": "keynote presentation",
       "aliases": [
-        "course description"
+        "keynote presentation"
       ],
-      "count": 8
+      "count": 6
+    },
+    "keynote-speech": {
+      "id": "keynote-speech",
+      "preferred": "keynote speech",
+      "aliases": [
+        "keynote speech"
+      ],
+      "count": 6
     },
     "sales-meetings": {
       "id": "sales-meetings",
@@ -39,14 +57,6 @@
         "sales meetings"
       ],
       "count": 4
-    },
-    "keynote-presentation": {
-      "id": "keynote-presentation",
-      "preferred": "keynote presentation",
-      "aliases": [
-        "keynote presentation"
-      ],
-      "count": 3
     },
     "sales-management": {
       "id": "sales-management",
@@ -61,15 +71,6 @@
       "preferred": "content marketing course",
       "aliases": [
         "content marketing course"
-      ],
-      "count": 3
-    },
-    "course-overview": {
-      "id": "course-overview",
-      "preferred": "course overview",
-      "aliases": [
-        "course introduction",
-        "course overview"
       ],
       "count": 3
     },
@@ -113,12 +114,29 @@
       ],
       "count": 2
     },
+    "webinar": {
+      "id": "webinar",
+      "preferred": "webinar",
+      "aliases": [
+        "webinar"
+      ],
+      "count": 2
+    },
     "podcast-outro": {
       "id": "podcast-outro",
       "preferred": "podcast outro",
       "aliases": [
         "podcast outro",
         "podcast wrap-up"
+      ],
+      "count": 2
+    },
+    "sales-discovery": {
+      "id": "sales-discovery",
+      "preferred": "sales discovery",
+      "aliases": [
+        "client discovery conversation",
+        "sales discovery"
       ],
       "count": 2
     },
@@ -290,14 +308,6 @@
       ],
       "count": 1
     },
-    "keynote-speech": {
-      "id": "keynote-speech",
-      "preferred": "keynote speech",
-      "aliases": [
-        "keynote speech"
-      ],
-      "count": 1
-    },
     "sales-strategy-session": {
       "id": "sales-strategy-session",
       "preferred": "sales strategy session",
@@ -354,14 +364,6 @@
       ],
       "count": 1
     },
-    "site-setup": {
-      "id": "site-setup",
-      "preferred": "site setup",
-      "aliases": [
-        "site setup"
-      ],
-      "count": 1
-    },
     "sales-hiring": {
       "id": "sales-hiring",
       "preferred": "sales hiring",
@@ -415,14 +417,6 @@
       "preferred": "sales outreach",
       "aliases": [
         "sales outreach"
-      ],
-      "count": 1
-    },
-    "online-course": {
-      "id": "online-course",
-      "preferred": "online course",
-      "aliases": [
-        "online course"
       ],
       "count": 1
     },
@@ -602,14 +596,6 @@
       ],
       "count": 1
     },
-    "sales-discovery": {
-      "id": "sales-discovery",
-      "preferred": "sales discovery",
-      "aliases": [
-        "sales discovery"
-      ],
-      "count": 1
-    },
     "masterminds": {
       "id": "masterminds",
       "preferred": "masterminds",
@@ -625,6 +611,150 @@
         "post-call debrief"
       ],
       "count": 1
+    },
+    "sales-meeting-preparation": {
+      "id": "sales-meeting-preparation",
+      "preferred": "sales meeting preparation",
+      "aliases": [
+        "sales meeting preparation"
+      ],
+      "count": 1
+    },
+    "keynote": {
+      "id": "keynote",
+      "preferred": "keynote",
+      "aliases": [
+        "keynote"
+      ],
+      "count": 1
+    },
+    "testimonial": {
+      "id": "testimonial",
+      "preferred": "testimonial",
+      "aliases": [
+        "testimonial"
+      ],
+      "count": 1
+    },
+    "sales-process": {
+      "id": "sales-process",
+      "preferred": "sales process",
+      "aliases": [
+        "sales process"
+      ],
+      "count": 1
+    },
+    "speech-preparation": {
+      "id": "speech-preparation",
+      "preferred": "speech preparation",
+      "aliases": [
+        "speech preparation"
+      ],
+      "count": 1
+    },
+    "joining-speaking-clubs": {
+      "id": "joining-speaking-clubs",
+      "preferred": "joining speaking clubs",
+      "aliases": [
+        "joining speaking clubs"
+      ],
+      "count": 1
+    },
+    "peer-rehearsal": {
+      "id": "peer-rehearsal",
+      "preferred": "peer rehearsal",
+      "aliases": [
+        "peer rehearsal"
+      ],
+      "count": 1
+    },
+    "interview-sign-off": {
+      "id": "interview-sign-off",
+      "preferred": "interview sign-off",
+      "aliases": [
+        "interview sign-off"
+      ],
+      "count": 1
+    },
+    "sales-masterclass": {
+      "id": "sales-masterclass",
+      "preferred": "sales masterclass",
+      "aliases": [
+        "sales masterclass"
+      ],
+      "count": 1
+    },
+    "audience-q-a": {
+      "id": "audience-q-a",
+      "preferred": "audience Q&A",
+      "aliases": [
+        "audience Q&A"
+      ],
+      "count": 1
+    },
+    "cold-messaging-executives": {
+      "id": "cold-messaging-executives",
+      "preferred": "cold messaging executives",
+      "aliases": [
+        "cold messaging executives"
+      ],
+      "count": 1
+    },
+    "remote-selling": {
+      "id": "remote-selling",
+      "preferred": "remote selling",
+      "aliases": [
+        "remote selling"
+      ],
+      "count": 1
+    },
+    "webinar-preview": {
+      "id": "webinar-preview",
+      "preferred": "webinar preview",
+      "aliases": [
+        "webinar preview"
+      ],
+      "count": 1
+    },
+    "interview-opening": {
+      "id": "interview-opening",
+      "preferred": "interview opening",
+      "aliases": [
+        "interview opening"
+      ],
+      "count": 1
+    },
+    "guest-introduction": {
+      "id": "guest-introduction",
+      "preferred": "guest introduction",
+      "aliases": [
+        "guest introduction"
+      ],
+      "count": 1
+    },
+    "discussion": {
+      "id": "discussion",
+      "preferred": "discussion",
+      "aliases": [
+        "discussion"
+      ],
+      "count": 1
+    },
+    "show-sign-off": {
+      "id": "show-sign-off",
+      "preferred": "show sign-off",
+      "aliases": [
+        "show sign-off"
+      ],
+      "count": 1
+    },
+    "outro": {
+      "id": "outro",
+      "preferred": "outro",
+      "aliases": [
+        "outro"
+      ],
+      "count": 1
     }
   },
   "situation": {
@@ -632,15 +762,24 @@
       "id": "leading-through-chaos",
       "preferred": "leading through chaos",
       "aliases": [
+        "leadership under pressure",
         "leading through chaos"
       ],
-      "count": 3
+      "count": 4
     },
     "power-outages-disrupting-sales-work": {
       "id": "power-outages-disrupting-sales-work",
       "preferred": "power outages disrupting sales work",
       "aliases": [
         "power outages disrupting sales work"
+      ],
+      "count": 3
+    },
+    "client-brain-reaction-to-poor-influence": {
+      "id": "client-brain-reaction-to-poor-influence",
+      "preferred": "client brain reaction to poor influence",
+      "aliases": [
+        "client brain reaction to poor influence"
       ],
       "count": 3
     },
@@ -762,14 +901,6 @@
       "preferred": "working through a long weekend on an international rollout",
       "aliases": [
         "working through a long weekend on an international rollout"
-      ],
-      "count": 1
-    },
-    "leadership-under-pressure": {
-      "id": "leadership-under-pressure",
-      "preferred": "leadership under pressure",
-      "aliases": [
-        "leadership under pressure"
       ],
       "count": 1
     },
@@ -1308,6 +1439,206 @@
         "choosing a sales leader"
       ],
       "count": 1
+    },
+    "adapting-to-technological-change-in-b2b-sales": {
+      "id": "adapting-to-technological-change-in-b2b-sales",
+      "preferred": "adapting to technological change in B2B sales",
+      "aliases": [
+        "adapting to technological change in B2B sales"
+      ],
+      "count": 1
+    },
+    "customer-prejudges-salesperson": {
+      "id": "customer-prejudges-salesperson",
+      "preferred": "customer prejudges salesperson",
+      "aliases": [
+        "customer prejudges salesperson"
+      ],
+      "count": 1
+    },
+    "workplace-distractions-and-multitasking": {
+      "id": "workplace-distractions-and-multitasking",
+      "preferred": "workplace distractions and multitasking",
+      "aliases": [
+        "workplace distractions and multitasking"
+      ],
+      "count": 1
+    },
+    "fear-of-rejection": {
+      "id": "fear-of-rejection",
+      "preferred": "fear of rejection",
+      "aliases": [
+        "fear of rejection"
+      ],
+      "count": 1
+    },
+    "prospecting-and-client-follow-up": {
+      "id": "prospecting-and-client-follow-up",
+      "preferred": "prospecting and client follow-up",
+      "aliases": [
+        "prospecting and client follow-up"
+      ],
+      "count": 1
+    },
+    "burnout": {
+      "id": "burnout",
+      "preferred": "burnout",
+      "aliases": [
+        "burnout"
+      ],
+      "count": 1
+    },
+    "speaker-nervousness": {
+      "id": "speaker-nervousness",
+      "preferred": "speaker nervousness",
+      "aliases": [
+        "speaker nervousness"
+      ],
+      "count": 1
+    },
+    "last-minute-cramming": {
+      "id": "last-minute-cramming",
+      "preferred": "last-minute cramming",
+      "aliases": [
+        "last-minute cramming"
+      ],
+      "count": 1
+    },
+    "self-preoccupation-during-presentation": {
+      "id": "self-preoccupation-during-presentation",
+      "preferred": "self-preoccupation during presentation",
+      "aliases": [
+        "self-preoccupation during presentation"
+      ],
+      "count": 1
+    },
+    "presenting-complex-technical-topics": {
+      "id": "presenting-complex-technical-topics",
+      "preferred": "presenting complex technical topics",
+      "aliases": [
+        "presenting complex technical topics"
+      ],
+      "count": 1
+    },
+    "selecting-rehearsal-audience": {
+      "id": "selecting-rehearsal-audience",
+      "preferred": "selecting rehearsal audience",
+      "aliases": [
+        "selecting rehearsal audience"
+      ],
+      "count": 1
+    },
+    "buyers-finding-sales-meetings-unvaluable": {
+      "id": "buyers-finding-sales-meetings-unvaluable",
+      "preferred": "buyers finding sales meetings unvaluable",
+      "aliases": [
+        "buyers finding sales meetings unvaluable"
+      ],
+      "count": 1
+    },
+    "maximizing-value-in-client-meetings": {
+      "id": "maximizing-value-in-client-meetings",
+      "preferred": "maximizing value in client meetings",
+      "aliases": [
+        "maximizing value in client meetings"
+      ],
+      "count": 1
+    },
+    "selling-intangible-assets-remotely": {
+      "id": "selling-intangible-assets-remotely",
+      "preferred": "selling intangible assets remotely",
+      "aliases": [
+        "selling intangible assets remotely"
+      ],
+      "count": 1
+    },
+    "multicultural-virtual-meetings": {
+      "id": "multicultural-virtual-meetings",
+      "preferred": "multicultural virtual meetings",
+      "aliases": [
+        "multicultural virtual meetings"
+      ],
+      "count": 1
+    },
+    "hesitation-to-pitch-due-to-disingenuous-feelings": {
+      "id": "hesitation-to-pitch-due-to-disingenuous-feelings",
+      "preferred": "hesitation to pitch due to disingenuous feelings",
+      "aliases": [
+        "hesitation to pitch due to disingenuous feelings"
+      ],
+      "count": 1
+    },
+    "reaching-out-to-clients-during-crisis": {
+      "id": "reaching-out-to-clients-during-crisis",
+      "preferred": "reaching out to clients during crisis",
+      "aliases": [
+        "reaching out to clients during crisis"
+      ],
+      "count": 1
+    },
+    "fear-of-technological-obsolescence": {
+      "id": "fear-of-technological-obsolescence",
+      "preferred": "fear of technological obsolescence",
+      "aliases": [
+        "fear of technological obsolescence"
+      ],
+      "count": 1
+    },
+    "fear-of-being-on-camera": {
+      "id": "fear-of-being-on-camera",
+      "preferred": "fear of being on camera",
+      "aliases": [
+        "fear of being on camera"
+      ],
+      "count": 1
+    },
+    "poor-video-meeting-habits": {
+      "id": "poor-video-meeting-habits",
+      "preferred": "poor video meeting habits",
+      "aliases": [
+        "poor video meeting habits"
+      ],
+      "count": 1
+    },
+    "rigid-script-compliance": {
+      "id": "rigid-script-compliance",
+      "preferred": "rigid script compliance",
+      "aliases": [
+        "rigid script compliance"
+      ],
+      "count": 1
+    },
+    "call-center-scripting": {
+      "id": "call-center-scripting",
+      "preferred": "call center scripting",
+      "aliases": [
+        "call center scripting"
+      ],
+      "count": 1
+    },
+    "depressed-economy": {
+      "id": "depressed-economy",
+      "preferred": "depressed economy",
+      "aliases": [
+        "depressed economy"
+      ],
+      "count": 1
+    },
+    "tough-economic-conditions": {
+      "id": "tough-economic-conditions",
+      "preferred": "tough economic conditions",
+      "aliases": [
+        "tough economic conditions"
+      ],
+      "count": 1
+    },
+    "budget-cuts": {
+      "id": "budget-cuts",
+      "preferred": "budget cuts",
+      "aliases": [
+        "budget cuts"
+      ],
+      "count": 1
     }
   },
   "topic": {
@@ -1319,6 +1650,14 @@
       ],
       "count": 7
     },
+    "personal-branding": {
+      "id": "personal-branding",
+      "preferred": "personal branding",
+      "aliases": [
+        "personal branding"
+      ],
+      "count": 6
+    },
     "social-selling": {
       "id": "social-selling",
       "preferred": "social selling",
@@ -1327,11 +1666,11 @@
       ],
       "count": 6
     },
-    "personal-branding": {
-      "id": "personal-branding",
-      "preferred": "personal branding",
+    "sales-management": {
+      "id": "sales-management",
+      "preferred": "sales management",
       "aliases": [
-        "personal branding"
+        "sales management"
       ],
       "count": 5
     },
@@ -1353,14 +1692,6 @@
       ],
       "count": 4
     },
-    "sales-management": {
-      "id": "sales-management",
-      "preferred": "sales management",
-      "aliases": [
-        "sales management"
-      ],
-      "count": 4
-    },
     "pipeline-management": {
       "id": "pipeline-management",
       "preferred": "pipeline management",
@@ -1369,11 +1700,46 @@
       ],
       "count": 4
     },
+    "sales-productivity": {
+      "id": "sales-productivity",
+      "preferred": "sales productivity",
+      "aliases": [
+        "sales productivity"
+      ],
+      "count": 4
+    },
     "sales-forecasting": {
       "id": "sales-forecasting",
       "preferred": "sales forecasting",
       "aliases": [
         "sales forecasting"
+      ],
+      "count": 4
+    },
+    "sales-mindset": {
+      "id": "sales-mindset",
+      "preferred": "sales mindset",
+      "aliases": [
+        "sales mindset"
+      ],
+      "count": 4
+    },
+    "sales-history": {
+      "id": "sales-history",
+      "preferred": "sales history",
+      "aliases": [
+        "history of sales",
+        "sales history"
+      ],
+      "count": 4
+    },
+    "relationship-building": {
+      "id": "relationship-building",
+      "preferred": "relationship building",
+      "aliases": [
+        "building rapport",
+        "rapport building",
+        "relationship building"
       ],
       "count": 4
     },
@@ -1409,11 +1775,27 @@
       ],
       "count": 3
     },
-    "sales-history": {
-      "id": "sales-history",
-      "preferred": "sales history",
+    "sales-metrics": {
+      "id": "sales-metrics",
+      "preferred": "sales metrics",
       "aliases": [
-        "sales history"
+        "sales metrics"
+      ],
+      "count": 3
+    },
+    "remote-selling": {
+      "id": "remote-selling",
+      "preferred": "remote selling",
+      "aliases": [
+        "remote selling"
+      ],
+      "count": 3
+    },
+    "neuroscience-of-persuasion": {
+      "id": "neuroscience-of-persuasion",
+      "preferred": "neuroscience of persuasion",
+      "aliases": [
+        "neuroscience of persuasion"
       ],
       "count": 3
     },
@@ -1453,13 +1835,13 @@
       ],
       "count": 3
     },
-    "rapport-building": {
-      "id": "rapport-building",
-      "preferred": "rapport building",
+    "personality-traits-in-sales": {
+      "id": "personality-traits-in-sales",
+      "preferred": "personality traits in sales",
       "aliases": [
-        "building rapport",
-        "rapport building",
-        "relationship building"
+        "personality traits in sales",
+        "sales personality types",
+        "sales traits"
       ],
       "count": 3
     },
@@ -1527,19 +1909,19 @@
       ],
       "count": 2
     },
-    "content-marketing-strategy": {
-      "id": "content-marketing-strategy",
-      "preferred": "content marketing strategy",
-      "aliases": [
-        "content marketing strategy"
-      ],
-      "count": 2
-    },
     "sales-ecosystem-assessment": {
       "id": "sales-ecosystem-assessment",
       "preferred": "sales ecosystem assessment",
       "aliases": [
         "sales ecosystem assessment"
+      ],
+      "count": 2
+    },
+    "video-prospecting": {
+      "id": "video-prospecting",
+      "preferred": "video prospecting",
+      "aliases": [
+        "video prospecting"
       ],
       "count": 2
     },
@@ -1583,6 +1965,14 @@
       ],
       "count": 2
     },
+    "time-management": {
+      "id": "time-management",
+      "preferred": "time management",
+      "aliases": [
+        "time management"
+      ],
+      "count": 2
+    },
     "sales-resilience": {
       "id": "sales-resilience",
       "preferred": "sales resilience",
@@ -1607,11 +1997,35 @@
       ],
       "count": 2
     },
-    "sales-metrics": {
-      "id": "sales-metrics",
-      "preferred": "sales metrics",
+    "sales-communication": {
+      "id": "sales-communication",
+      "preferred": "sales communication",
       "aliases": [
-        "sales metrics"
+        "sales communication"
+      ],
+      "count": 2
+    },
+    "sales-process-optimization": {
+      "id": "sales-process-optimization",
+      "preferred": "sales process optimization",
+      "aliases": [
+        "sales process optimization"
+      ],
+      "count": 2
+    },
+    "remote-sales-training": {
+      "id": "remote-sales-training",
+      "preferred": "remote sales training",
+      "aliases": [
+        "remote sales training"
+      ],
+      "count": 2
+    },
+    "keynote-speaking": {
+      "id": "keynote-speaking",
+      "preferred": "keynote speaking",
+      "aliases": [
+        "keynote speaking"
       ],
       "count": 2
     },
@@ -1620,6 +2034,30 @@
       "preferred": "sales discipline",
       "aliases": [
         "sales discipline"
+      ],
+      "count": 2
+    },
+    "sales-enablement": {
+      "id": "sales-enablement",
+      "preferred": "sales enablement",
+      "aliases": [
+        "sales enablement"
+      ],
+      "count": 2
+    },
+    "client-engagement": {
+      "id": "client-engagement",
+      "preferred": "client engagement",
+      "aliases": [
+        "client engagement"
+      ],
+      "count": 2
+    },
+    "cross-cultural-communication": {
+      "id": "cross-cultural-communication",
+      "preferred": "cross-cultural communication",
+      "aliases": [
+        "cross-cultural communication"
       ],
       "count": 2
     },
@@ -1647,15 +2085,6 @@
       "aliases": [
         "closing techniques",
         "closing the sale"
-      ],
-      "count": 2
-    },
-    "personality-traits-in-sales": {
-      "id": "personality-traits-in-sales",
-      "preferred": "personality traits in sales",
-      "aliases": [
-        "personality traits in sales",
-        "sales personality types"
       ],
       "count": 2
     },
@@ -2299,14 +2728,6 @@
       ],
       "count": 1
     },
-    "wordpress-default-content": {
-      "id": "wordpress-default-content",
-      "preferred": "WordPress default content",
-      "aliases": [
-        "WordPress default content"
-      ],
-      "count": 1
-    },
     "b2b-sales-training": {
       "id": "b2b-sales-training",
       "preferred": "B2B sales training",
@@ -2352,6 +2773,14 @@
       "preferred": "target audience identification",
       "aliases": [
         "target audience identification"
+      ],
+      "count": 1
+    },
+    "content-marketing-strategy": {
+      "id": "content-marketing-strategy",
+      "preferred": "content marketing strategy",
+      "aliases": [
+        "content marketing strategy"
       ],
       "count": 1
     },
@@ -2440,14 +2869,6 @@
       "preferred": "co-hosting virtual meetings",
       "aliases": [
         "co-hosting virtual meetings"
-      ],
-      "count": 1
-    },
-    "video-prospecting": {
-      "id": "video-prospecting",
-      "preferred": "video prospecting",
-      "aliases": [
-        "video prospecting"
       ],
       "count": 1
     },
@@ -2576,14 +2997,6 @@
       "preferred": "sales negotiation",
       "aliases": [
         "sales negotiation"
-      ],
-      "count": 1
-    },
-    "decision-making": {
-      "id": "decision-making",
-      "preferred": "decision making",
-      "aliases": [
-        "decision making"
       ],
       "count": 1
     },
@@ -2768,22 +3181,6 @@
       "preferred": "critical thinking in sales",
       "aliases": [
         "critical thinking in sales"
-      ],
-      "count": 1
-    },
-    "time-management": {
-      "id": "time-management",
-      "preferred": "time management",
-      "aliases": [
-        "time management"
-      ],
-      "count": 1
-    },
-    "sales-productivity": {
-      "id": "sales-productivity",
-      "preferred": "sales productivity",
-      "aliases": [
-        "sales productivity"
       ],
       "count": 1
     },
@@ -3195,35 +3592,11 @@
       ],
       "count": 1
     },
-    "sales-communication": {
-      "id": "sales-communication",
-      "preferred": "sales communication",
-      "aliases": [
-        "sales communication"
-      ],
-      "count": 1
-    },
-    "remote-selling": {
-      "id": "remote-selling",
-      "preferred": "remote selling",
-      "aliases": [
-        "remote selling"
-      ],
-      "count": 1
-    },
     "sales-technology": {
       "id": "sales-technology",
       "preferred": "sales technology",
       "aliases": [
         "sales technology"
-      ],
-      "count": 1
-    },
-    "sales-process-optimization": {
-      "id": "sales-process-optimization",
-      "preferred": "sales process optimization",
-      "aliases": [
-        "sales process optimization"
       ],
       "count": 1
     },
@@ -3328,22 +3701,6 @@
       "preferred": "leadership challenges",
       "aliases": [
         "leadership challenges"
-      ],
-      "count": 1
-    },
-    "remote-sales-training": {
-      "id": "remote-sales-training",
-      "preferred": "remote sales training",
-      "aliases": [
-        "remote sales training"
-      ],
-      "count": 1
-    },
-    "keynote-speaking": {
-      "id": "keynote-speaking",
-      "preferred": "keynote speaking",
-      "aliases": [
-        "keynote speaking"
       ],
       "count": 1
     },
@@ -3675,14 +4032,6 @@
       ],
       "count": 1
     },
-    "sales-enablement": {
-      "id": "sales-enablement",
-      "preferred": "sales enablement",
-      "aliases": [
-        "sales enablement"
-      ],
-      "count": 1
-    },
     "kpi-alignment": {
       "id": "kpi-alignment",
       "preferred": "kpi alignment",
@@ -3707,14 +4056,6 @@
       ],
       "count": 1
     },
-    "client-engagement": {
-      "id": "client-engagement",
-      "preferred": "client engagement",
-      "aliases": [
-        "client engagement"
-      ],
-      "count": 1
-    },
     "female-decision-makers": {
       "id": "female-decision-makers",
       "preferred": "female decision makers",
@@ -3728,14 +4069,6 @@
       "preferred": "gender dynamics",
       "aliases": [
         "gender dynamics"
-      ],
-      "count": 1
-    },
-    "cross-cultural-communication": {
-      "id": "cross-cultural-communication",
-      "preferred": "cross-cultural communication",
-      "aliases": [
-        "cross-cultural communication"
       ],
       "count": 1
     },
@@ -3896,6 +4229,550 @@
       "preferred": "youth career guidance",
       "aliases": [
         "youth career guidance"
+      ],
+      "count": 1
+    },
+    "mindset": {
+      "id": "mindset",
+      "preferred": "mindset",
+      "aliases": [
+        "mindset"
+      ],
+      "count": 1
+    },
+    "ai-and-sales-technology-adoption": {
+      "id": "ai-and-sales-technology-adoption",
+      "preferred": "AI and sales technology adoption",
+      "aliases": [
+        "AI and sales technology adoption"
+      ],
+      "count": 1
+    },
+    "customer-prejudice": {
+      "id": "customer-prejudice",
+      "preferred": "customer prejudice",
+      "aliases": [
+        "customer prejudice"
+      ],
+      "count": 1
+    },
+    "prioritization-and-focus": {
+      "id": "prioritization-and-focus",
+      "preferred": "prioritization and focus",
+      "aliases": [
+        "prioritization and focus"
+      ],
+      "count": 1
+    },
+    "synchronous-vs-asynchronous-communication": {
+      "id": "synchronous-vs-asynchronous-communication",
+      "preferred": "synchronous vs asynchronous communication",
+      "aliases": [
+        "synchronous vs asynchronous communication"
+      ],
+      "count": 1
+    },
+    "sales-relevance-and-buyer-behavior": {
+      "id": "sales-relevance-and-buyer-behavior",
+      "preferred": "sales relevance and buyer behavior",
+      "aliases": [
+        "sales relevance and buyer behavior"
+      ],
+      "count": 1
+    },
+    "conversational-intelligence": {
+      "id": "conversational-intelligence",
+      "preferred": "conversational intelligence",
+      "aliases": [
+        "conversational intelligence"
+      ],
+      "count": 1
+    },
+    "differentiation-strategies": {
+      "id": "differentiation-strategies",
+      "preferred": "differentiation strategies",
+      "aliases": [
+        "differentiation strategies"
+      ],
+      "count": 1
+    },
+    "price-differentiation": {
+      "id": "price-differentiation",
+      "preferred": "price differentiation",
+      "aliases": [
+        "price differentiation"
+      ],
+      "count": 1
+    },
+    "buyer-intimacy-and-sales-experience": {
+      "id": "buyer-intimacy-and-sales-experience",
+      "preferred": "buyer intimacy and sales experience",
+      "aliases": [
+        "buyer intimacy and sales experience"
+      ],
+      "count": 1
+    },
+    "persuasion-and-belief": {
+      "id": "persuasion-and-belief",
+      "preferred": "persuasion and belief",
+      "aliases": [
+        "persuasion and belief"
+      ],
+      "count": 1
+    },
+    "sales-behaviors": {
+      "id": "sales-behaviors",
+      "preferred": "sales behaviors",
+      "aliases": [
+        "sales behaviors"
+      ],
+      "count": 1
+    },
+    "self-awareness": {
+      "id": "self-awareness",
+      "preferred": "self-awareness",
+      "aliases": [
+        "self-awareness"
+      ],
+      "count": 1
+    },
+    "presentation-preparation": {
+      "id": "presentation-preparation",
+      "preferred": "presentation preparation",
+      "aliases": [
+        "presentation preparation"
+      ],
+      "count": 1
+    },
+    "public-speaking-skills": {
+      "id": "public-speaking-skills",
+      "preferred": "public speaking skills",
+      "aliases": [
+        "public speaking skills"
+      ],
+      "count": 1
+    },
+    "body-language": {
+      "id": "body-language",
+      "preferred": "body language",
+      "aliases": [
+        "body language"
+      ],
+      "count": 1
+    },
+    "managing-stage-fright": {
+      "id": "managing-stage-fright",
+      "preferred": "managing stage fright",
+      "aliases": [
+        "managing stage fright"
+      ],
+      "count": 1
+    },
+    "performance-anxiety": {
+      "id": "performance-anxiety",
+      "preferred": "performance anxiety",
+      "aliases": [
+        "performance anxiety"
+      ],
+      "count": 1
+    },
+    "audience-connection": {
+      "id": "audience-connection",
+      "preferred": "audience connection",
+      "aliases": [
+        "audience connection"
+      ],
+      "count": 1
+    },
+    "visual-aids": {
+      "id": "visual-aids",
+      "preferred": "visual aids",
+      "aliases": [
+        "visual aids"
+      ],
+      "count": 1
+    },
+    "presentation-mistakes": {
+      "id": "presentation-mistakes",
+      "preferred": "presentation mistakes",
+      "aliases": [
+        "presentation mistakes"
+      ],
+      "count": 1
+    },
+    "speaking-practice": {
+      "id": "speaking-practice",
+      "preferred": "speaking practice",
+      "aliases": [
+        "speaking practice"
+      ],
+      "count": 1
+    },
+    "stage-attire": {
+      "id": "stage-attire",
+      "preferred": "stage attire",
+      "aliases": [
+        "stage attire"
+      ],
+      "count": 1
+    },
+    "dry-runs": {
+      "id": "dry-runs",
+      "preferred": "dry runs",
+      "aliases": [
+        "dry runs"
+      ],
+      "count": 1
+    },
+    "influence-and-persuasion": {
+      "id": "influence-and-persuasion",
+      "preferred": "influence and persuasion",
+      "aliases": [
+        "influence and persuasion"
+      ],
+      "count": 1
+    },
+    "buying-cycle": {
+      "id": "buying-cycle",
+      "preferred": "buying cycle",
+      "aliases": [
+        "buying cycle"
+      ],
+      "count": 1
+    },
+    "lead-conversion": {
+      "id": "lead-conversion",
+      "preferred": "lead conversion",
+      "aliases": [
+        "lead conversion"
+      ],
+      "count": 1
+    },
+    "b2b-buyer-journey": {
+      "id": "b2b-buyer-journey",
+      "preferred": "B2B buyer journey",
+      "aliases": [
+        "B2B buyer journey"
+      ],
+      "count": 1
+    },
+    "buyer-behavior": {
+      "id": "buyer-behavior",
+      "preferred": "buyer behavior",
+      "aliases": [
+        "buyer behavior"
+      ],
+      "count": 1
+    },
+    "problem-centric-selling": {
+      "id": "problem-centric-selling",
+      "preferred": "problem-centric selling",
+      "aliases": [
+        "problem-centric selling"
+      ],
+      "count": 1
+    },
+    "sales-meeting-effectiveness": {
+      "id": "sales-meeting-effectiveness",
+      "preferred": "sales meeting effectiveness",
+      "aliases": [
+        "sales meeting effectiveness"
+      ],
+      "count": 1
+    },
+    "virtual-meetings": {
+      "id": "virtual-meetings",
+      "preferred": "virtual meetings",
+      "aliases": [
+        "virtual meetings"
+      ],
+      "count": 1
+    },
+    "virtual-event-marketing": {
+      "id": "virtual-event-marketing",
+      "preferred": "virtual event marketing",
+      "aliases": [
+        "virtual event marketing"
+      ],
+      "count": 1
+    },
+    "digital-sales-savvy": {
+      "id": "digital-sales-savvy",
+      "preferred": "digital sales savvy",
+      "aliases": [
+        "digital sales savvy"
+      ],
+      "count": 1
+    },
+    "economic-recovery-through-sales": {
+      "id": "economic-recovery-through-sales",
+      "preferred": "economic recovery through sales",
+      "aliases": [
+        "economic recovery through sales"
+      ],
+      "count": 1
+    },
+    "authenticity-in-sales": {
+      "id": "authenticity-in-sales",
+      "preferred": "authenticity in sales",
+      "aliases": [
+        "authenticity in sales"
+      ],
+      "count": 1
+    },
+    "professionalism-in-client-interactions": {
+      "id": "professionalism-in-client-interactions",
+      "preferred": "professionalism in client interactions",
+      "aliases": [
+        "professionalism in client interactions"
+      ],
+      "count": 1
+    },
+    "social-selling-outreach": {
+      "id": "social-selling-outreach",
+      "preferred": "social selling outreach",
+      "aliases": [
+        "social selling outreach"
+      ],
+      "count": 1
+    },
+    "niche-positioning": {
+      "id": "niche-positioning",
+      "preferred": "niche positioning",
+      "aliases": [
+        "niche positioning"
+      ],
+      "count": 1
+    },
+    "sales-automation": {
+      "id": "sales-automation",
+      "preferred": "sales automation",
+      "aliases": [
+        "sales automation"
+      ],
+      "count": 1
+    },
+    "selling-by-helping": {
+      "id": "selling-by-helping",
+      "preferred": "selling by helping",
+      "aliases": [
+        "selling by helping"
+      ],
+      "count": 1
+    },
+    "sales-visibility": {
+      "id": "sales-visibility",
+      "preferred": "sales visibility",
+      "aliases": [
+        "sales visibility"
+      ],
+      "count": 1
+    },
+    "digital-selling-transformation": {
+      "id": "digital-selling-transformation",
+      "preferred": "digital selling transformation",
+      "aliases": [
+        "digital selling transformation"
+      ],
+      "count": 1
+    },
+    "pricing-strategy": {
+      "id": "pricing-strategy",
+      "preferred": "pricing strategy",
+      "aliases": [
+        "pricing strategy"
+      ],
+      "count": 1
+    },
+    "ai-in-sales": {
+      "id": "ai-in-sales",
+      "preferred": "AI in sales",
+      "aliases": [
+        "AI in sales"
+      ],
+      "count": 1
+    },
+    "b2b-sales": {
+      "id": "b2b-sales",
+      "preferred": "B2B sales",
+      "aliases": [
+        "B2B sales"
+      ],
+      "count": 1
+    },
+    "sales-messaging-alignment": {
+      "id": "sales-messaging-alignment",
+      "preferred": "sales messaging alignment",
+      "aliases": [
+        "sales messaging alignment"
+      ],
+      "count": 1
+    },
+    "written-communication": {
+      "id": "written-communication",
+      "preferred": "written communication",
+      "aliases": [
+        "written communication"
+      ],
+      "count": 1
+    },
+    "video-communication": {
+      "id": "video-communication",
+      "preferred": "video communication",
+      "aliases": [
+        "video communication"
+      ],
+      "count": 1
+    },
+    "customer-focus": {
+      "id": "customer-focus",
+      "preferred": "customer focus",
+      "aliases": [
+        "customer focus"
+      ],
+      "count": 1
+    },
+    "virtual-meeting-setup": {
+      "id": "virtual-meeting-setup",
+      "preferred": "virtual meeting setup",
+      "aliases": [
+        "virtual meeting setup"
+      ],
+      "count": 1
+    },
+    "virtual-presence": {
+      "id": "virtual-presence",
+      "preferred": "virtual presence",
+      "aliases": [
+        "virtual presence"
+      ],
+      "count": 1
+    },
+    "broadcast-transition": {
+      "id": "broadcast-transition",
+      "preferred": "broadcast transition",
+      "aliases": [
+        "broadcast transition"
+      ],
+      "count": 1
+    },
+    "presentation-coaching": {
+      "id": "presentation-coaching",
+      "preferred": "presentation coaching",
+      "aliases": [
+        "presentation coaching"
+      ],
+      "count": 1
+    },
+    "sales-career": {
+      "id": "sales-career",
+      "preferred": "sales career",
+      "aliases": [
+        "sales career"
+      ],
+      "count": 1
+    },
+    "sales-aptitude": {
+      "id": "sales-aptitude",
+      "preferred": "sales aptitude",
+      "aliases": [
+        "sales aptitude"
+      ],
+      "count": 1
+    },
+    "sales-talent-vs-training": {
+      "id": "sales-talent-vs-training",
+      "preferred": "sales talent vs training",
+      "aliases": [
+        "sales talent vs training"
+      ],
+      "count": 1
+    },
+    "deliberate-practice-in-sales": {
+      "id": "deliberate-practice-in-sales",
+      "preferred": "deliberate practice in sales",
+      "aliases": [
+        "deliberate practice in sales"
+      ],
+      "count": 1
+    },
+    "sales-talent-development": {
+      "id": "sales-talent-development",
+      "preferred": "sales talent development",
+      "aliases": [
+        "sales talent development"
+      ],
+      "count": 1
+    },
+    "scripted-selling": {
+      "id": "scripted-selling",
+      "preferred": "scripted selling",
+      "aliases": [
+        "scripted selling"
+      ],
+      "count": 1
+    },
+    "prefrontal-cortex-in-sales": {
+      "id": "prefrontal-cortex-in-sales",
+      "preferred": "prefrontal cortex in sales",
+      "aliases": [
+        "prefrontal cortex in sales"
+      ],
+      "count": 1
+    },
+    "conversational-agility": {
+      "id": "conversational-agility",
+      "preferred": "conversational agility",
+      "aliases": [
+        "conversational agility"
+      ],
+      "count": 1
+    },
+    "sales-autonomy": {
+      "id": "sales-autonomy",
+      "preferred": "sales autonomy",
+      "aliases": [
+        "sales autonomy"
+      ],
+      "count": 1
+    },
+    "buyer-behavior-shifts": {
+      "id": "buyer-behavior-shifts",
+      "preferred": "buyer behavior shifts",
+      "aliases": [
+        "buyer behavior shifts"
+      ],
+      "count": 1
+    },
+    "product-conviction": {
+      "id": "product-conviction",
+      "preferred": "product conviction",
+      "aliases": [
+        "product conviction"
+      ],
+      "count": 1
+    },
+    "extended-sales-cycles": {
+      "id": "extended-sales-cycles",
+      "preferred": "extended sales cycles",
+      "aliases": [
+        "extended sales cycles"
+      ],
+      "count": 1
+    },
+    "salesperson-differentiation": {
+      "id": "salesperson-differentiation",
+      "preferred": "salesperson differentiation",
+      "aliases": [
+        "salesperson differentiation"
+      ],
+      "count": 1
+    },
+    "economic-impact-of-sales": {
+      "id": "economic-impact-of-sales",
+      "preferred": "economic impact of sales",
+      "aliases": [
+        "economic impact of sales"
       ],
       "count": 1
     }

@@ -1,0 +1,1141 @@
+{
+  "activity": {
+    "public-speaking": {
+      "id": "public-speaking",
+      "preferred": "public speaking",
+      "aliases": [
+        "public speaking"
+      ],
+      "count": 11
+    },
+    "course-completion": {
+      "id": "course-completion",
+      "preferred": "course completion",
+      "aliases": [
+        "course completion"
+      ],
+      "count": 2
+    },
+    "webinar-registration": {
+      "id": "webinar-registration",
+      "preferred": "webinar registration",
+      "aliases": [
+        "webinar registration"
+      ],
+      "count": 2
+    },
+    "workshop": {
+      "id": "workshop",
+      "preferred": "workshop",
+      "aliases": [
+        "workshop"
+      ],
+      "count": 2
+    },
+    "public-speaking-practice": {
+      "id": "public-speaking-practice",
+      "preferred": "public speaking practice",
+      "aliases": [
+        "public speaking practice"
+      ],
+      "count": 2
+    },
+    "business-communication": {
+      "id": "business-communication",
+      "preferred": "business communication",
+      "aliases": [
+        "business communication"
+      ],
+      "count": 2
+    },
+    "speaking-engagement": {
+      "id": "speaking-engagement",
+      "preferred": "speaking engagement",
+      "aliases": [
+        "speaking engagement"
+      ],
+      "count": 1
+    },
+    "job-posting": {
+      "id": "job-posting",
+      "preferred": "job posting",
+      "aliases": [
+        "job posting"
+      ],
+      "count": 1
+    },
+    "video-announcement": {
+      "id": "video-announcement",
+      "preferred": "video announcement",
+      "aliases": [
+        "video announcement"
+      ],
+      "count": 1
+    },
+    "recruitment": {
+      "id": "recruitment",
+      "preferred": "recruitment",
+      "aliases": [
+        "recruitment"
+      ],
+      "count": 1
+    },
+    "team-facilitation": {
+      "id": "team-facilitation",
+      "preferred": "team facilitation",
+      "aliases": [
+        "team facilitation"
+      ],
+      "count": 1
+    },
+    "interview-review": {
+      "id": "interview-review",
+      "preferred": "interview review",
+      "aliases": [
+        "interview review"
+      ],
+      "count": 1
+    },
+    "panel-discussion": {
+      "id": "panel-discussion",
+      "preferred": "panel discussion",
+      "aliases": [
+        "panel discussion"
+      ],
+      "count": 1
+    },
+    "communication-workshop": {
+      "id": "communication-workshop",
+      "preferred": "communication workshop",
+      "aliases": [
+        "communication workshop"
+      ],
+      "count": 1
+    },
+    "event-recommendation": {
+      "id": "event-recommendation",
+      "preferred": "event recommendation",
+      "aliases": [
+        "event recommendation"
+      ],
+      "count": 1
+    },
+    "public-speaking-coaching": {
+      "id": "public-speaking-coaching",
+      "preferred": "public speaking coaching",
+      "aliases": [
+        "public speaking coaching"
+      ],
+      "count": 1
+    },
+    "vocal-exercises": {
+      "id": "vocal-exercises",
+      "preferred": "vocal exercises",
+      "aliases": [
+        "vocal exercises"
+      ],
+      "count": 1
+    },
+    "public-speaking-training": {
+      "id": "public-speaking-training",
+      "preferred": "public speaking training",
+      "aliases": [
+        "public speaking training"
+      ],
+      "count": 1
+    },
+    "webinar-announcement": {
+      "id": "webinar-announcement",
+      "preferred": "webinar announcement",
+      "aliases": [
+        "webinar announcement"
+      ],
+      "count": 1
+    },
+    "public-speaking-preparation": {
+      "id": "public-speaking-preparation",
+      "preferred": "public speaking preparation",
+      "aliases": [
+        "public speaking preparation"
+      ],
+      "count": 1
+    },
+    "speech-training": {
+      "id": "speech-training",
+      "preferred": "speech training",
+      "aliases": [
+        "speech training"
+      ],
+      "count": 1
+    },
+    "media-analysis": {
+      "id": "media-analysis",
+      "preferred": "media analysis",
+      "aliases": [
+        "media analysis"
+      ],
+      "count": 1
+    },
+    "political-panel-discussion": {
+      "id": "political-panel-discussion",
+      "preferred": "political panel discussion",
+      "aliases": [
+        "political panel discussion"
+      ],
+      "count": 1
+    },
+    "message-refinement": {
+      "id": "message-refinement",
+      "preferred": "message refinement",
+      "aliases": [
+        "message refinement"
+      ],
+      "count": 1
+    },
+    "executive-coaching": {
+      "id": "executive-coaching",
+      "preferred": "executive coaching",
+      "aliases": [
+        "executive coaching"
+      ],
+      "count": 1
+    },
+    "group-workshops": {
+      "id": "group-workshops",
+      "preferred": "group workshops",
+      "aliases": [
+        "group workshops"
+      ],
+      "count": 1
+    },
+    "practicing-with-family": {
+      "id": "practicing-with-family",
+      "preferred": "practicing with family",
+      "aliases": [
+        "practicing with family"
+      ],
+      "count": 1
+    },
+    "door-to-door-campaigning": {
+      "id": "door-to-door-campaigning",
+      "preferred": "door to door campaigning",
+      "aliases": [
+        "door to door campaigning"
+      ],
+      "count": 1
+    }
+  },
+  "situation": {
+    "holiday-conversations": {
+      "id": "holiday-conversations",
+      "preferred": "holiday conversations",
+      "aliases": [
+        "holiday conversations"
+      ],
+      "count": 2
+    },
+    "pandemic-downtime": {
+      "id": "pandemic-downtime",
+      "preferred": "pandemic downtime",
+      "aliases": [
+        "pandemic downtime"
+      ],
+      "count": 1
+    },
+    "disagreeing-with-others": {
+      "id": "disagreeing-with-others",
+      "preferred": "disagreeing with others",
+      "aliases": [
+        "disagreeing with others"
+      ],
+      "count": 1
+    },
+    "robotic-or-monotonic-speaking-voice": {
+      "id": "robotic-or-monotonic-speaking-voice",
+      "preferred": "robotic or monotonic speaking voice",
+      "aliases": [
+        "robotic or monotonic speaking voice"
+      ],
+      "count": 1
+    },
+    "introverts-and-extroverts-collaborating-in-the-workplace": {
+      "id": "introverts-and-extroverts-collaborating-in-the-workplace",
+      "preferred": "introverts and extroverts collaborating in the workplace",
+      "aliases": [
+        "introverts and extroverts collaborating in the workplace"
+      ],
+      "count": 1
+    },
+    "inconsistent-communication": {
+      "id": "inconsistent-communication",
+      "preferred": "inconsistent communication",
+      "aliases": [
+        "inconsistent communication"
+      ],
+      "count": 1
+    },
+    "holiday-family-gatherings": {
+      "id": "holiday-family-gatherings",
+      "preferred": "holiday family gatherings",
+      "aliases": [
+        "holiday family gatherings"
+      ],
+      "count": 1
+    },
+    "handling-difficult-interviewees": {
+      "id": "handling-difficult-interviewees",
+      "preferred": "handling difficult interviewees",
+      "aliases": [
+        "handling difficult interviewees"
+      ],
+      "count": 1
+    },
+    "balancing-professional-leadership-with-domestic-and-societal": {
+      "id": "balancing-professional-leadership-with-domestic-and-societal",
+      "preferred": "balancing professional leadership with domestic and societal expectations",
+      "aliases": [
+        "balancing professional leadership with domestic and societal expectations"
+      ],
+      "count": 1
+    },
+    "filling-awkward-silences": {
+      "id": "filling-awkward-silences",
+      "preferred": "filling awkward silences",
+      "aliases": [
+        "filling awkward silences"
+      ],
+      "count": 1
+    },
+    "building-a-campaign-team": {
+      "id": "building-a-campaign-team",
+      "preferred": "building a campaign team",
+      "aliases": [
+        "building a campaign team"
+      ],
+      "count": 1
+    },
+    "personal-and-gender-based-attacks": {
+      "id": "personal-and-gender-based-attacks",
+      "preferred": "personal and gender-based attacks",
+      "aliases": [
+        "personal and gender-based attacks"
+      ],
+      "count": 1
+    },
+    "kenyan-general-election": {
+      "id": "kenyan-general-election",
+      "preferred": "Kenyan general election",
+      "aliases": [
+        "Kenyan general election"
+      ],
+      "count": 1
+    }
+  },
+  "topic": {
+    "body-language": {
+      "id": "body-language",
+      "preferred": "body language",
+      "aliases": [
+        "body language"
+      ],
+      "count": 3
+    },
+    "intentional-communication": {
+      "id": "intentional-communication",
+      "preferred": "intentional communication",
+      "aliases": [
+        "intentional communication"
+      ],
+      "count": 3
+    },
+    "women-in-leadership": {
+      "id": "women-in-leadership",
+      "preferred": "women in leadership",
+      "aliases": [
+        "women in leadership",
+        "women leadership"
+      ],
+      "count": 3
+    },
+    "internal-conversation": {
+      "id": "internal-conversation",
+      "preferred": "internal conversation",
+      "aliases": [
+        "internal conversation",
+        "internal dialogue",
+        "internal dialogue and communication"
+      ],
+      "count": 3
+    },
+    "perception": {
+      "id": "perception",
+      "preferred": "perception",
+      "aliases": [
+        "perception"
+      ],
+      "count": 2
+    },
+    "leadership-communication": {
+      "id": "leadership-communication",
+      "preferred": "leadership communication",
+      "aliases": [
+        "leadership communication"
+      ],
+      "count": 2
+    },
+    "active-listening": {
+      "id": "active-listening",
+      "preferred": "active listening",
+      "aliases": [
+        "active listening"
+      ],
+      "count": 2
+    },
+    "vocal-delivery": {
+      "id": "vocal-delivery",
+      "preferred": "vocal delivery",
+      "aliases": [
+        "vocal delivery"
+      ],
+      "count": 2
+    },
+    "vocal-authenticity": {
+      "id": "vocal-authenticity",
+      "preferred": "vocal authenticity",
+      "aliases": [
+        "authenticity in speaking",
+        "vocal authenticity"
+      ],
+      "count": 2
+    },
+    "voter-engagement": {
+      "id": "voter-engagement",
+      "preferred": "voter engagement",
+      "aliases": [
+        "voter engagement",
+        "voter participation"
+      ],
+      "count": 2
+    },
+    "shared-link": {
+      "id": "shared-link",
+      "preferred": "shared link",
+      "aliases": [
+        "shared link"
+      ],
+      "count": 1
+    },
+    "technical-area-sales-manager": {
+      "id": "technical-area-sales-manager",
+      "preferred": "technical area sales manager",
+      "aliases": [
+        "technical area sales manager"
+      ],
+      "count": 1
+    },
+    "communication-skills": {
+      "id": "communication-skills",
+      "preferred": "communication skills",
+      "aliases": [
+        "communication skills"
+      ],
+      "count": 1
+    },
+    "conversational-skills": {
+      "id": "conversational-skills",
+      "preferred": "conversational skills",
+      "aliases": [
+        "conversational skills"
+      ],
+      "count": 1
+    },
+    "intentional-speaking": {
+      "id": "intentional-speaking",
+      "preferred": "intentional speaking",
+      "aliases": [
+        "intentional speaking"
+      ],
+      "count": 1
+    },
+    "leadership": {
+      "id": "leadership",
+      "preferred": "leadership",
+      "aliases": [
+        "leadership"
+      ],
+      "count": 1
+    },
+    "internal-monologue-and-external-communication": {
+      "id": "internal-monologue-and-external-communication",
+      "preferred": "internal monologue and external communication",
+      "aliases": [
+        "internal monologue and external communication"
+      ],
+      "count": 1
+    },
+    "perception-in-communication": {
+      "id": "perception-in-communication",
+      "preferred": "perception in communication",
+      "aliases": [
+        "perception in communication"
+      ],
+      "count": 1
+    },
+    "feelings-and-perception": {
+      "id": "feelings-and-perception",
+      "preferred": "feelings and perception",
+      "aliases": [
+        "feelings and perception"
+      ],
+      "count": 1
+    },
+    "job-networking": {
+      "id": "job-networking",
+      "preferred": "job networking",
+      "aliases": [
+        "job networking"
+      ],
+      "count": 1
+    },
+    "human-resources": {
+      "id": "human-resources",
+      "preferred": "human resources",
+      "aliases": [
+        "human resources"
+      ],
+      "count": 1
+    },
+    "general-feedback": {
+      "id": "general-feedback",
+      "preferred": "general feedback",
+      "aliases": [
+        "general feedback"
+      ],
+      "count": 1
+    },
+    "negotiation-skills": {
+      "id": "negotiation-skills",
+      "preferred": "negotiation skills",
+      "aliases": [
+        "negotiation skills"
+      ],
+      "count": 1
+    },
+    "interpersonal-communication": {
+      "id": "interpersonal-communication",
+      "preferred": "interpersonal communication",
+      "aliases": [
+        "interpersonal communication"
+      ],
+      "count": 1
+    },
+    "visual-thoughts-in-conversation-framing": {
+      "id": "visual-thoughts-in-conversation-framing",
+      "preferred": "visual thoughts in conversation framing",
+      "aliases": [
+        "visual thoughts in conversation framing"
+      ],
+      "count": 1
+    },
+    "customer-connection": {
+      "id": "customer-connection",
+      "preferred": "customer connection",
+      "aliases": [
+        "customer connection"
+      ],
+      "count": 1
+    },
+    "customer-strategy": {
+      "id": "customer-strategy",
+      "preferred": "customer strategy",
+      "aliases": [
+        "customer strategy"
+      ],
+      "count": 1
+    },
+    "design-thinking": {
+      "id": "design-thinking",
+      "preferred": "design thinking",
+      "aliases": [
+        "design thinking"
+      ],
+      "count": 1
+    },
+    "workplace-communication": {
+      "id": "workplace-communication",
+      "preferred": "workplace communication",
+      "aliases": [
+        "workplace communication"
+      ],
+      "count": 1
+    },
+    "team-dynamics": {
+      "id": "team-dynamics",
+      "preferred": "team dynamics",
+      "aliases": [
+        "team dynamics"
+      ],
+      "count": 1
+    },
+    "empathy-in-leadership": {
+      "id": "empathy-in-leadership",
+      "preferred": "empathy in leadership",
+      "aliases": [
+        "empathy in leadership"
+      ],
+      "count": 1
+    },
+    "ai-ethics": {
+      "id": "ai-ethics",
+      "preferred": "AI ethics",
+      "aliases": [
+        "AI ethics"
+      ],
+      "count": 1
+    },
+    "communication-coaching": {
+      "id": "communication-coaching",
+      "preferred": "communication coaching",
+      "aliases": [
+        "communication coaching"
+      ],
+      "count": 1
+    },
+    "emotional-intelligence": {
+      "id": "emotional-intelligence",
+      "preferred": "emotional intelligence",
+      "aliases": [
+        "emotional intelligence"
+      ],
+      "count": 1
+    },
+    "political-running-mate-selection": {
+      "id": "political-running-mate-selection",
+      "preferred": "political running mate selection",
+      "aliases": [
+        "political running mate selection"
+      ],
+      "count": 1
+    },
+    "internal-dialogue-and-social-capital": {
+      "id": "internal-dialogue-and-social-capital",
+      "preferred": "internal dialogue and social capital",
+      "aliases": [
+        "internal dialogue and social capital"
+      ],
+      "count": 1
+    },
+    "company-culture": {
+      "id": "company-culture",
+      "preferred": "company culture",
+      "aliases": [
+        "company culture"
+      ],
+      "count": 1
+    },
+    "effective-communication": {
+      "id": "effective-communication",
+      "preferred": "Effective Communication",
+      "aliases": [
+        "Effective Communication"
+      ],
+      "count": 1
+    },
+    "event-attendance": {
+      "id": "event-attendance",
+      "preferred": "event attendance",
+      "aliases": [
+        "event attendance"
+      ],
+      "count": 1
+    },
+    "speech-rate-and-articulation": {
+      "id": "speech-rate-and-articulation",
+      "preferred": "speech rate and articulation",
+      "aliases": [
+        "speech rate and articulation"
+      ],
+      "count": 1
+    },
+    "syllable-duration": {
+      "id": "syllable-duration",
+      "preferred": "syllable duration",
+      "aliases": [
+        "syllable duration"
+      ],
+      "count": 1
+    },
+    "speech-prosody": {
+      "id": "speech-prosody",
+      "preferred": "speech prosody",
+      "aliases": [
+        "speech prosody"
+      ],
+      "count": 1
+    },
+    "speaking-pace": {
+      "id": "speaking-pace",
+      "preferred": "speaking pace",
+      "aliases": [
+        "speaking pace"
+      ],
+      "count": 1
+    },
+    "phrase-length-and-breath-control": {
+      "id": "phrase-length-and-breath-control",
+      "preferred": "phrase length and breath control",
+      "aliases": [
+        "phrase length and breath control"
+      ],
+      "count": 1
+    },
+    "tempo-variation": {
+      "id": "tempo-variation",
+      "preferred": "tempo variation",
+      "aliases": [
+        "tempo variation"
+      ],
+      "count": 1
+    },
+    "voice-over-career": {
+      "id": "voice-over-career",
+      "preferred": "voice over career",
+      "aliases": [
+        "voice over career"
+      ],
+      "count": 1
+    },
+    "reading-stability": {
+      "id": "reading-stability",
+      "preferred": "reading stability",
+      "aliases": [
+        "reading stability"
+      ],
+      "count": 1
+    },
+    "speech-pacing": {
+      "id": "speech-pacing",
+      "preferred": "speech pacing",
+      "aliases": [
+        "speech pacing"
+      ],
+      "count": 1
+    },
+    "sound-and-vocal-branding": {
+      "id": "sound-and-vocal-branding",
+      "preferred": "sound and vocal branding",
+      "aliases": [
+        "sound and vocal branding"
+      ],
+      "count": 1
+    },
+    "vocal-tone-and-frequency": {
+      "id": "vocal-tone-and-frequency",
+      "preferred": "vocal tone and frequency",
+      "aliases": [
+        "vocal tone and frequency"
+      ],
+      "count": 1
+    },
+    "pitch-declination": {
+      "id": "pitch-declination",
+      "preferred": "pitch declination",
+      "aliases": [
+        "pitch declination"
+      ],
+      "count": 1
+    },
+    "breathing-exercises": {
+      "id": "breathing-exercises",
+      "preferred": "breathing exercises",
+      "aliases": [
+        "breathing exercises"
+      ],
+      "count": 1
+    },
+    "intonation-contour": {
+      "id": "intonation-contour",
+      "preferred": "intonation contour",
+      "aliases": [
+        "intonation contour"
+      ],
+      "count": 1
+    },
+    "media-engagement-preparation": {
+      "id": "media-engagement-preparation",
+      "preferred": "media engagement preparation",
+      "aliases": [
+        "media engagement preparation"
+      ],
+      "count": 1
+    },
+    "communication-styles": {
+      "id": "communication-styles",
+      "preferred": "communication styles",
+      "aliases": [
+        "communication styles"
+      ],
+      "count": 1
+    },
+    "speaking-with-intention": {
+      "id": "speaking-with-intention",
+      "preferred": "speaking with intention",
+      "aliases": [
+        "speaking with intention"
+      ],
+      "count": 1
+    },
+    "message-alignment": {
+      "id": "message-alignment",
+      "preferred": "message alignment",
+      "aliases": [
+        "message alignment"
+      ],
+      "count": 1
+    },
+    "human-communication": {
+      "id": "human-communication",
+      "preferred": "human communication",
+      "aliases": [
+        "human communication"
+      ],
+      "count": 1
+    },
+    "ai-in-the-workplace": {
+      "id": "ai-in-the-workplace",
+      "preferred": "AI in the workplace",
+      "aliases": [
+        "AI in the workplace"
+      ],
+      "count": 1
+    },
+    "eye-contact": {
+      "id": "eye-contact",
+      "preferred": "eye contact",
+      "aliases": [
+        "eye contact"
+      ],
+      "count": 1
+    },
+    "posture-and-body-language": {
+      "id": "posture-and-body-language",
+      "preferred": "posture and body language",
+      "aliases": [
+        "posture and body language"
+      ],
+      "count": 1
+    },
+    "vocal-tone-and-projection": {
+      "id": "vocal-tone-and-projection",
+      "preferred": "vocal tone and projection",
+      "aliases": [
+        "vocal tone and projection"
+      ],
+      "count": 1
+    },
+    "respecting-the-audience": {
+      "id": "respecting-the-audience",
+      "preferred": "respecting the audience",
+      "aliases": [
+        "respecting the audience"
+      ],
+      "count": 1
+    },
+    "truthfulness-and-honesty": {
+      "id": "truthfulness-and-honesty",
+      "preferred": "truthfulness and honesty",
+      "aliases": [
+        "truthfulness and honesty"
+      ],
+      "count": 1
+    },
+    "pitch-reset": {
+      "id": "pitch-reset",
+      "preferred": "pitch reset",
+      "aliases": [
+        "pitch reset"
+      ],
+      "count": 1
+    },
+    "educational-product-packaging": {
+      "id": "educational-product-packaging",
+      "preferred": "educational product packaging",
+      "aliases": [
+        "educational product packaging"
+      ],
+      "count": 1
+    },
+    "vocal-presence": {
+      "id": "vocal-presence",
+      "preferred": "vocal presence",
+      "aliases": [
+        "vocal presence"
+      ],
+      "count": 1
+    },
+    "authentic-public-speaking": {
+      "id": "authentic-public-speaking",
+      "preferred": "authentic public speaking",
+      "aliases": [
+        "authentic public speaking"
+      ],
+      "count": 1
+    },
+    "communication-strategy-and-brand-consulting": {
+      "id": "communication-strategy-and-brand-consulting",
+      "preferred": "communication strategy and brand consulting",
+      "aliases": [
+        "communication strategy and brand consulting"
+      ],
+      "count": 1
+    },
+    "speech-clarity-and-cut-through": {
+      "id": "speech-clarity-and-cut-through",
+      "preferred": "speech clarity and cut-through",
+      "aliases": [
+        "speech clarity and cut-through"
+      ],
+      "count": 1
+    },
+    "executive-presence-and-energy": {
+      "id": "executive-presence-and-energy",
+      "preferred": "executive presence and energy",
+      "aliases": [
+        "executive presence and energy"
+      ],
+      "count": 1
+    },
+    "audience-engagement-and-clarity": {
+      "id": "audience-engagement-and-clarity",
+      "preferred": "audience engagement and clarity",
+      "aliases": [
+        "audience engagement and clarity"
+      ],
+      "count": 1
+    },
+    "subject-matter-expertise": {
+      "id": "subject-matter-expertise",
+      "preferred": "subject matter expertise",
+      "aliases": [
+        "subject matter expertise"
+      ],
+      "count": 1
+    },
+    "media-interview-preparation": {
+      "id": "media-interview-preparation",
+      "preferred": "media interview preparation",
+      "aliases": [
+        "media interview preparation"
+      ],
+      "count": 1
+    },
+    "intentional-business-communication": {
+      "id": "intentional-business-communication",
+      "preferred": "intentional business communication",
+      "aliases": [
+        "intentional business communication"
+      ],
+      "count": 1
+    },
+    "audience-personalization": {
+      "id": "audience-personalization",
+      "preferred": "audience personalization",
+      "aliases": [
+        "audience personalization"
+      ],
+      "count": 1
+    },
+    "message-tailoring": {
+      "id": "message-tailoring",
+      "preferred": "message tailoring",
+      "aliases": [
+        "message tailoring"
+      ],
+      "count": 1
+    },
+    "executive-speech-coaching": {
+      "id": "executive-speech-coaching",
+      "preferred": "executive speech coaching",
+      "aliases": [
+        "executive speech coaching"
+      ],
+      "count": 1
+    },
+    "peer-speech-coaching": {
+      "id": "peer-speech-coaching",
+      "preferred": "peer speech coaching",
+      "aliases": [
+        "peer speech coaching"
+      ],
+      "count": 1
+    },
+    "conciseness-and-silence": {
+      "id": "conciseness-and-silence",
+      "preferred": "conciseness and silence",
+      "aliases": [
+        "conciseness and silence"
+      ],
+      "count": 1
+    },
+    "thinking-before-speaking": {
+      "id": "thinking-before-speaking",
+      "preferred": "thinking before speaking",
+      "aliases": [
+        "thinking before speaking"
+      ],
+      "count": 1
+    },
+    "mobilization": {
+      "id": "mobilization",
+      "preferred": "mobilization",
+      "aliases": [
+        "mobilization"
+      ],
+      "count": 1
+    },
+    "campaign-messaging": {
+      "id": "campaign-messaging",
+      "preferred": "campaign messaging",
+      "aliases": [
+        "campaign messaging"
+      ],
+      "count": 1
+    },
+    "authoritative-communication": {
+      "id": "authoritative-communication",
+      "preferred": "authoritative communication",
+      "aliases": [
+        "authoritative communication"
+      ],
+      "count": 1
+    },
+    "storytelling": {
+      "id": "storytelling",
+      "preferred": "storytelling",
+      "aliases": [
+        "storytelling"
+      ],
+      "count": 1
+    },
+    "authentic-confidence": {
+      "id": "authentic-confidence",
+      "preferred": "authentic confidence",
+      "aliases": [
+        "authentic confidence"
+      ],
+      "count": 1
+    },
+    "credibility-building": {
+      "id": "credibility-building",
+      "preferred": "credibility building",
+      "aliases": [
+        "credibility building"
+      ],
+      "count": 1
+    },
+    "ethical-leadership-communication": {
+      "id": "ethical-leadership-communication",
+      "preferred": "ethical leadership communication",
+      "aliases": [
+        "ethical leadership communication"
+      ],
+      "count": 1
+    },
+    "vocal-and-verbal-delivery": {
+      "id": "vocal-and-verbal-delivery",
+      "preferred": "vocal and verbal delivery",
+      "aliases": [
+        "vocal and verbal delivery"
+      ],
+      "count": 1
+    },
+    "authentic-communication": {
+      "id": "authentic-communication",
+      "preferred": "authentic communication",
+      "aliases": [
+        "authentic communication"
+      ],
+      "count": 1
+    },
+    "respectful-disagreement": {
+      "id": "respectful-disagreement",
+      "preferred": "respectful disagreement",
+      "aliases": [
+        "respectful disagreement"
+      ],
+      "count": 1
+    },
+    "reflective-listening": {
+      "id": "reflective-listening",
+      "preferred": "reflective listening",
+      "aliases": [
+        "reflective listening"
+      ],
+      "count": 1
+    },
+    "transparency-in-communication": {
+      "id": "transparency-in-communication",
+      "preferred": "transparency in communication",
+      "aliases": [
+        "transparency in communication"
+      ],
+      "count": 1
+    },
+    "divisive-rhetoric": {
+      "id": "divisive-rhetoric",
+      "preferred": "divisive rhetoric",
+      "aliases": [
+        "divisive rhetoric"
+      ],
+      "count": 1
+    },
+    "nonverbal-communication": {
+      "id": "nonverbal-communication",
+      "preferred": "nonverbal communication",
+      "aliases": [
+        "nonverbal communication"
+      ],
+      "count": 1
+    },
+    "interviewing-strategy": {
+      "id": "interviewing-strategy",
+      "preferred": "interviewing strategy",
+      "aliases": [
+        "interviewing strategy"
+      ],
+      "count": 1
+    },
+    "coherent-narrative": {
+      "id": "coherent-narrative",
+      "preferred": "coherent narrative",
+      "aliases": [
+        "coherent narrative"
+      ],
+      "count": 1
+    },
+    "spokesperson-strategy": {
+      "id": "spokesperson-strategy",
+      "preferred": "spokesperson strategy",
+      "aliases": [
+        "spokesperson strategy"
+      ],
+      "count": 1
+    },
+    "crisis-communication": {
+      "id": "crisis-communication",
+      "preferred": "crisis communication",
+      "aliases": [
+        "crisis communication"
+      ],
+      "count": 1
+    },
+    "defensive-communication": {
+      "id": "defensive-communication",
+      "preferred": "defensive communication",
+      "aliases": [
+        "defensive communication"
+      ],
+      "count": 1
+    }
+  }
+}

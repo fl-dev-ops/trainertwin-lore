@@ -1,0 +1,4663 @@
+{
+  "sources": {
+    "linkedin-posts-2020-01-06-6620027348664315904-md-c71249867d": {
+      "path": "linkedin/posts/2020-01-06-6620027348664315904.md",
+      "sha256": "7f31caa88864c098313c72a3b88ddd58b105415f3fcc3c97d124b3d29d5057b1",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-02-20-6636154734552150016-md-8932f25089": {
+      "path": "linkedin/posts/2020-02-20-6636154734552150016.md",
+      "sha256": "2df14c91ee33f66533a82f0fe4ea8b1eae8de4eed5f7ee502e39864785cd189d",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-02-21-best-facility-and-best-customer-md-1d384225c8": {
+      "path": "linkedin/posts/2020-02-21-best-facility-and-best-customer.md",
+      "sha256": "72f0cb9c294397b9bf837a494acd9af658f1181855131173f5433c886eafe0f9",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-01-04-6619219610333999104-md-5ef015a5ce": {
+      "path": "linkedin/posts/2020-01-04-6619219610333999104.md",
+      "sha256": "dc3ae104bbfa7d15832e6a93b595e4b29621b863aed25a183b178fb30bdcf1ef",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-02-18-fantastic-md-ad4663be07": {
+      "path": "linkedin/posts/2020-02-18-fantastic.md",
+      "sha256": "47e1c5b6c551365ff73bd979daebe2e78608ac997c1f0b994e5a962a100be15e",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-01-19-cant-wait-to-see-it-md-f0f35a8bc4": {
+      "path": "linkedin/posts/2020-01-19-cant-wait-to-see-it.md",
+      "sha256": "4782fa2d852f07d803d6343ccee91553aabfdb50ca764c09b1660cba0e274b80",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-02-25-fantastic-performance-as-expected-great-md-373a6dbb8e": {
+      "path": "linkedin/posts/2020-02-25-fantastic-performance-as-expected-great.md",
+      "sha256": "bcdf21ca452fd5fa6bfefd9774ec0b7d8dfda40085f3d6113567c7a81e8417b5",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-01-6639926746667945984-md-3f0526f145": {
+      "path": "linkedin/posts/2020-03-01-6639926746667945984.md",
+      "sha256": "096014de52d72e177a5920a9d9ba9f35bb57ffcdd5d41ed3e0b2580e75ea9bb1",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-18-6645949592103989250-md-efb331a6c6": {
+      "path": "linkedin/posts/2020-03-18-6645949592103989250.md",
+      "sha256": "168d9459e2a3ffa3d854440f3568aad0a3be9f9adaa78956d972c7bca35d41e5",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-17-excellent-initiative-congratulations-ano-md-d921b2e733": {
+      "path": "linkedin/posts/2020-03-17-excellent-initiative-congratulations-ano.md",
+      "sha256": "5d866aba2b0c442cc3cbd370444de5525617ef9be9d7e2c8bfcd2b3f12c53b1e",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-18-6645949261672525824-md-c4528c1b26": {
+      "path": "linkedin/posts/2020-03-18-6645949261672525824.md",
+      "sha256": "3bf3e438ff8f7a3f745deac609f5ba2a61837dddfece75931185fcad367cd922",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-21-6647209141020569600-md-0bf9b45e8b": {
+      "path": "linkedin/posts/2020-03-21-6647209141020569600.md",
+      "sha256": "2579bf8bd4c4b6842bc28d47a6df09847368c7fda6d4fd154becbbb2b8fdec21",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-27-6649234358601388032-md-4f3e9e03e0": {
+      "path": "linkedin/posts/2020-03-27-6649234358601388032.md",
+      "sha256": "dbe9ff7a5099f076287f47fc6a0db10520ee9e7d6f566cc86cd1941c20dd7970",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-13-un-showroom-v-hicules-doccasion-md-89b34f44f2": {
+      "path": "linkedin/posts/2020-03-13-un-showroom-véhicules-doccasion-à.md",
+      "sha256": "011d7a28cb7e27edd9197b7e4985b6cf1fefbe20d72d963ed4f2da4a6d5ee75c",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-19-6646252627938033664-md-77c4c2b719": {
+      "path": "linkedin/posts/2020-03-19-6646252627938033664.md",
+      "sha256": "0632e0e8848ee2012392e0981568f1afd067365856ab9e5da87c7f18d09fa545",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-29-stayhome-md-8c0c717343": {
+      "path": "linkedin/posts/2020-03-29-stayhome.md",
+      "sha256": "0746550b8b0e2fd3003cb7fed52403341db150bfe3ee81f14fe96ad112cd10e2",
+      "basis": "empty"
+    },
+    "linkedin-posts-2020-03-30-a-great-initiative-from-land-md-c8c6f40919": {
+      "path": "linkedin/posts/2020-03-30-a-great-initiative-from-land.md",
+      "sha256": "6664dd68d6e883be6021fd2ea456311905a0135e98b936aecf3b2b125b7cfc58",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-29-gr-t-initiative-md-4a66417037": {
+      "path": "linkedin/posts/2020-03-29-gréât-initiative.md",
+      "sha256": "53f787f97f017b4180f234006ec9474683b617a2ac36340d82c05e2c85b68484",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-03-10-6643168213750386689-md-b9a3956709": {
+      "path": "linkedin/posts/2020-03-10-6643168213750386689.md",
+      "sha256": "acc8f4edd669195ec3970204712467092679261fdf63d2f39f9e9b12fc46f610",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-04-03-6651801147990515712-md-1731ad7013": {
+      "path": "linkedin/posts/2020-04-03-6651801147990515712.md",
+      "sha256": "3adf12ceb5d48559873cf75ed6a394768fdc306f7539d7df14e5f9015337c6ce",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-04-16-i-usually-dont-like-advertising-md-9ef6854e82": {
+      "path": "linkedin/posts/2020-04-16-i-usually-dont-like-advertising.md",
+      "sha256": "330a01ba9ec1edc99022a469b792b3d2bcc9d929a4d996d649020a61ee6cbf1b",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-04-09-6654070366773829632-md-0c1087ec36": {
+      "path": "linkedin/posts/2020-04-09-6654070366773829632.md",
+      "sha256": "1a65b3bb8883c6611d64c644d13c5b11fbe5a1fbccccfff9cc8fd4664dae38a2",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-04-23-6658938629878087680-md-3c7e11477f": {
+      "path": "linkedin/posts/2020-04-23-6658938629878087680.md",
+      "sha256": "726b76074aee4d94b1aade3c2e524d38adfc4b95c7d76278cdbc0ec1cfa471a2",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-04-09-6653879757442248704-md-851774378f": {
+      "path": "linkedin/posts/2020-04-09-6653879757442248704.md",
+      "sha256": "4de9a9f0308d54f3b5caf21e1b46fb454952d1563e3f91768eadb02b25d739dc",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-04-26-yes-md-518698c0df": {
+      "path": "linkedin/posts/2020-04-26-yes.md",
+      "sha256": "3f13de673e3023623fa32d9a3192b1b7918fadbc201bb8f43a3097a1a76dd4cf",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-04-27-6660397069192310784-md-0f889f42ea": {
+      "path": "linkedin/posts/2020-04-27-6660397069192310784.md",
+      "sha256": "646cd84458012c18c8b5e882dbbe475f9a2e8d16cf4e1df68830383de8818e4b",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-04-28-6661000354152493056-md-a88cb05ef1": {
+      "path": "linkedin/posts/2020-04-28-6661000354152493056.md",
+      "sha256": "1efb3f2819bd503a4e53778edf45ab11f8b700561965631636d1b8939f957ac7",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-04-23-6659025383410806784-md-2ad61631ce": {
+      "path": "linkedin/posts/2020-04-23-6659025383410806784.md",
+      "sha256": "497f5176d96e678fd26edbb2ebe7b660491256cc870048a4996bcfe0539e5e2d",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-05-01-6661799857591726080-md-b0bb526e42": {
+      "path": "linkedin/posts/2020-05-01-6661799857591726080.md",
+      "sha256": "a590f1e18d32a749d8e793fdc732222c9bafb9d56681b14fd37ba63b9b299c35",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-04-30-ramadan-kareem-with-jaguar-land-md-7f3ac3e7c5": {
+      "path": "linkedin/posts/2020-04-30-ramadan-kareem-with-jaguar-land.md",
+      "sha256": "580b716c6daa035bf0c3f9ac19ffc26374286e89ca50045488f1de66ac43eb7c",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-05-05-is-the-light-saber-part-md-b5a44a7ec6": {
+      "path": "linkedin/posts/2020-05-05-is-the-light-saber-part.md",
+      "sha256": "6caaa84ec3209b560a64a7bd1d8913814ab083033139d400f6e6672e459842c6",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-05-02-6662276796295323648-md-9b083d1131": {
+      "path": "linkedin/posts/2020-05-02-6662276796295323648.md",
+      "sha256": "891672839eae017eb95fa3c72606d19144ecd55ffcfdb343a75b4bcae4a95528",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-05-12-6665821225639641088-md-014a3e1a8b": {
+      "path": "linkedin/posts/2020-05-12-6665821225639641088.md",
+      "sha256": "0ef8b7920487dec7a08e0c94dec3821cfd3c1aaa8ed19f03569534ca73866099",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-05-19-6668347022946439169-md-753d5e3c53": {
+      "path": "linkedin/posts/2020-05-19-6668347022946439169.md",
+      "sha256": "62e7eb56bea39f49fc2302833864fb9691e5a7bb8b021aeb990c542e4429e526",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-05-20-6668733306005139456-md-84cd0c2995": {
+      "path": "linkedin/posts/2020-05-20-6668733306005139456.md",
+      "sha256": "64d6a80c9f16f6671ef4997905dea28642737153bba9b26e717b7e33faa0bdcb",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-05-19-6668348328587120640-md-1b472d61b8": {
+      "path": "linkedin/posts/2020-05-19-6668348328587120640.md",
+      "sha256": "b71a869946548e6234c9aaf7edecc222ce0c6d76131a7597fd6f6813e74d38de",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-05-21-6669089920910426112-md-67b382f509": {
+      "path": "linkedin/posts/2020-05-21-6669089920910426112.md",
+      "sha256": "c6caa3a1a39ebe44cf138eefb570ed70c720703238df43f5592b33bd1909794b",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-05-25-6670677476529770497-md-418c4a1173": {
+      "path": "linkedin/posts/2020-05-25-6670677476529770497.md",
+      "sha256": "9631c591903fbb865188325e19dbbb9c77852e4e2705f318dbf7da86dac55650",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-05-28-6671849983823646720-md-9d574cf7b2": {
+      "path": "linkedin/posts/2020-05-28-6671849983823646720.md",
+      "sha256": "b2ab8486153b01ec041e421a233febb3ee583b679a38e3d0bac6820a111f878e",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-05-31-6672708897238786048-md-79bb31b6a0": {
+      "path": "linkedin/posts/2020-05-31-6672708897238786048.md",
+      "sha256": "1ce2b33a4d4faecb0e96abc72048e6b52b6217bc1a9d8d104edd195b2fe1eabe",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-06-06-6674922922764722176-md-bd9356aaff": {
+      "path": "linkedin/posts/2020-06-06-6674922922764722176.md",
+      "sha256": "86874a968f33a05f20e8abd78efc83cde76fdabdb1c6a935b7f67814db2e9d3a",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-06-03-6673794143786975232-md-91c37ddaf4": {
+      "path": "linkedin/posts/2020-06-03-6673794143786975232.md",
+      "sha256": "0bc6faf724e8b4a7754977b50eea4f2d6b66d68b517b7b2e153e35dba0a184ae",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-06-14-6677792818464866304-md-29f43a7775": {
+      "path": "linkedin/posts/2020-06-14-6677792818464866304.md",
+      "sha256": "eedd89aa5cac3d291e43c2e75195171a120f9cd63523d9f42ad925ff3d1126b8",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-06-13-6677531409696993280-md-f5d5d542f2": {
+      "path": "linkedin/posts/2020-06-13-6677531409696993280.md",
+      "sha256": "a2b4c9010e232ad82313c93a6b07452d7bc0476e646fe374fa634c7810eee761",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-06-11-6676699757370466304-md-33957db0dd": {
+      "path": "linkedin/posts/2020-06-11-6676699757370466304.md",
+      "sha256": "e9f4f4b28b64d3276d89b422480da766d7b14da719805cc36e2f352f0d990035",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-06-18-fantastic-vehicle-in-a-great-md-7c23a813ee": {
+      "path": "linkedin/posts/2020-06-18-fantastic-vehicle-in-a-great.md",
+      "sha256": "f9c46f8241477fa8d2515726e337c9f5294e8694fc22aa89552b576dbbce3535",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-07-07-6686396588769738752-md-7b78592249": {
+      "path": "linkedin/posts/2020-07-07-6686396588769738752.md",
+      "sha256": "2ad700f7f12b882540ce18c8147fd320809b22d8dd738b294167a93526d54599",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-06-26-6682347121783398400-md-65eb54a416": {
+      "path": "linkedin/posts/2020-06-26-6682347121783398400.md",
+      "sha256": "040b5be47676444d7e24ee3bb82c51dfb8e1df0becdf5975c016c452558ed8e5",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-07-09-6687031465168916480-md-904e9a0388": {
+      "path": "linkedin/posts/2020-07-09-6687031465168916480.md",
+      "sha256": "81d256c619a2893ab42f2685e80031dc9e567ba18b664127a13efcbb719eb639",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-06-24-time-to-test-the-beast-md-5f743e2f00": {
+      "path": "linkedin/posts/2020-06-24-time-to-test-the-beast.md",
+      "sha256": "f4d8b4689723bf3bb90aeaa30294296a870180c633fe0294c70a29a9b7554005",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-07-17-6689862688115310592-md-9598aa1938": {
+      "path": "linkedin/posts/2020-07-17-6689862688115310592.md",
+      "sha256": "343c8551c263b063ccad9dca04a0daccd94ed8fb36e8f17080ce26664245f75c",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-07-10-6687219166706991104-md-fdc7f2c871": {
+      "path": "linkedin/posts/2020-07-10-6687219166706991104.md",
+      "sha256": "7a29b4c1919c342c3be1fa91e96f4e67c30d431e9aecf3bac05785208b4c181b",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-07-12-6688086429026816000-md-43cca9df16": {
+      "path": "linkedin/posts/2020-07-12-6688086429026816000.md",
+      "sha256": "0c32b5db2b092ceeabf39ec49a8aa08d82281f5fde2d17a6e46231c249a39712",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-07-18-jaguar-land-rover-engine-family-md-09092477fb": {
+      "path": "linkedin/posts/2020-07-18-jaguar-land-rover-engine-family.md",
+      "sha256": "cd6aa7ac4a499d9a9817e84edf236e3055024c1354e4f1ef74cf0760b7d31fd7",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-07-24-interesting-concept-md-e359e7033a": {
+      "path": "linkedin/posts/2020-07-24-interesting-concept.md",
+      "sha256": "4a3706e8efbb8f4bcc1f5f7a411e0bd1560caead510352e3f3d08e445dfa5533",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-07-27-simply-the-best-4x4xfar-md-df1c80b13a": {
+      "path": "linkedin/posts/2020-07-27-simply-the-best-4x4xfar.md",
+      "sha256": "b8e06e111b1a2d09f0f061e945841e74b6c5cae06419652f8aa635ac98ac367a",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-07-21-can-it-simply-be-the-md-58c1f19a84": {
+      "path": "linkedin/posts/2020-07-21-can-it-simply-be-the.md",
+      "sha256": "e21ab774285b68e7bdd6e337ee531b931079b97c5a89d5a8b45c5e1cde272af9",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-08-22-interesting-performance-md-5aa9d3faec": {
+      "path": "linkedin/posts/2020-08-22-interesting-performance.md",
+      "sha256": "c5c14ee95ae183101f8940e7620cf700a1599880f7c65b2334db3a9853ab72cf",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-09-13-6710752143940300800-md-f1f238d2de": {
+      "path": "linkedin/posts/2020-09-13-6710752143940300800.md",
+      "sha256": "6fca55cc256ebfeb80624c96f819486f74ac5b37f6531eaf7dea9df72f55d47e",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-08-29-6705553324193673217-md-022c390209": {
+      "path": "linkedin/posts/2020-08-29-6705553324193673217.md",
+      "sha256": "2fcdeeecb9e5316419c9a188ed212f79732cfad7db184835559958a33c53f419",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-09-01-6706492846964264960-md-238562a105": {
+      "path": "linkedin/posts/2020-09-01-6706492846964264960.md",
+      "sha256": "95674342ddc8832bfad7287eb328fe4964b8ec3d5a11ea4ea9dd077b6cb59a41",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-08-03-very-impressive-4x4xfar-md-931869478a": {
+      "path": "linkedin/posts/2020-08-03-very-impressive-4x4xfar.md",
+      "sha256": "33f167c0d810f11eb2a7eddce35db95ed1b6e0a7a5047799f04c9e3934e0a39b",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-09-13-6710879788254425088-md-6517d3737c": {
+      "path": "linkedin/posts/2020-09-13-6710879788254425088.md",
+      "sha256": "b12627418629363a855fca979afc565a87eb8fef8e736877ec5b5006a11bc266",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-09-08-superbe-et-fran-ais-md-8b292d79e3": {
+      "path": "linkedin/posts/2020-09-08-superbe-et-français.md",
+      "sha256": "02192bf942d2554969ddf5b8b071da3cd93ca5a9d310c8198b9fc2d47c1421ea",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-09-09-6709495473671172096-md-742d678bd5": {
+      "path": "linkedin/posts/2020-09-09-6709495473671172096.md",
+      "sha256": "6bbcf52175155e6698b9a838ad7afbfbdc85d9d0f0f62394e1ae20b9a15ff879",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-09-15-just-the-way-it-should-md-e4451310ec": {
+      "path": "linkedin/posts/2020-09-15-just-the-way-it-should.md",
+      "sha256": "df04b3cfc4ebe4988424d944ac400ade839d4488137797670b981b187fb9e49e",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-09-23-very-inspiring-video-md-00b9e69b39": {
+      "path": "linkedin/posts/2020-09-23-very-inspiring-video.md",
+      "sha256": "4b506e6d08bafc0f81e9539122c5055724cbc072d28404ce9d251c7e41abdc58",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-09-16-6711870179648774144-md-20aae3e806": {
+      "path": "linkedin/posts/2020-09-16-6711870179648774144.md",
+      "sha256": "2fa2051296d5c8e7aa824fdec0946404f64332caee51498cf7dbae8505967129",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-10-08-6719899622610898944-md-df2f5fce3c": {
+      "path": "linkedin/posts/2020-10-08-6719899622610898944.md",
+      "sha256": "fbcf62a517282c8efe3238b77eb5d408643632d22d14c1d9732bc73ed7a9824e",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-10-08-6720026034974027776-md-586517641e": {
+      "path": "linkedin/posts/2020-10-08-6720026034974027776.md",
+      "sha256": "9f8cbeedca854eaeb9b51c6e0f2b146b1d785b65eb9a7d92a1c4f1e3f81afefe",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-09-22-just-love-it-md-f74fe1a672": {
+      "path": "linkedin/posts/2020-09-22-just-love-it.md",
+      "sha256": "6c5187f4bef749d26f5d9495a01a0fa58aa1f914cd6545380b2a839c3f3afc7b",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-10-19-beautiful-and-a-great-initiative-md-3d1b295ff4": {
+      "path": "linkedin/posts/2020-10-19-beautiful-and-a-great-initiative.md",
+      "sha256": "8935b2324924daf60f508291d3a416356fae68c8aa003e846726d0f0ace1942f",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-10-22-excellent-md-fde81d749e": {
+      "path": "linkedin/posts/2020-10-22-excellent.md",
+      "sha256": "13d2043e38e03eb2352141e0249a533bde9fcaf0d8582bcc11eefcf4648bf2fb",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-12-12-excellent-continuing-land-rover-success-md-1e8a3e46f1": {
+      "path": "linkedin/posts/2020-12-12-excellent-continuing-land-rover-success.md",
+      "sha256": "62796354be1e79cc3a04b053bfab82c32e59477b10785ae83a71372cacbb5354",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-10-30-6727839958163312640-md-d465bf1a18": {
+      "path": "linkedin/posts/2020-10-30-6727839958163312640.md",
+      "sha256": "bbe206d37eda2ed6953aa3226e5a1a83f4c42241b8bcfc3591f475c4b81ca981",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-11-23-6736646436261269505-md-707e73049d": {
+      "path": "linkedin/posts/2020-11-23-6736646436261269505.md",
+      "sha256": "f14377ced64e62c8201a0441aa9fe66cd6f88f38e96a7a5b64ad8e744bfdb7cb",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-12-02-6739981061377282049-md-667604c83e": {
+      "path": "linkedin/posts/2020-12-02-6739981061377282049.md",
+      "sha256": "a21c53dd5de80aa09c7c16094e52c133235c3f3cf7a927018811f1233598211d",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-12-10-6742877432207970304-md-567988c8cf": {
+      "path": "linkedin/posts/2020-12-10-6742877432207970304.md",
+      "sha256": "41159d042ef6cbf8a17a4bcc944b4b2459bf79fb93434573f4df7289646a36e4",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-12-04-6740557689836863488-md-4d59c4df67": {
+      "path": "linkedin/posts/2020-12-04-6740557689836863488.md",
+      "sha256": "f36a6bded354818f793a54f42b6e82222544a30be250e08a25ab79fa7f0938a0",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-10-13-superbement-sportive-et-luxueuse-md-351399073b": {
+      "path": "linkedin/posts/2020-10-13-superbement-sportive-et-luxueuse.md",
+      "sha256": "841a786c7b40512e5934f6ac30901c742fa79fd5168f53c59b7711999dae2d0f",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-12-12-looks-super-cool-md-833f5172ef": {
+      "path": "linkedin/posts/2020-12-12-looks-super-cool.md",
+      "sha256": "2b0ad0c199118d7614f52e8aa7885d220aa8961bb310717f0a34a024850206c0",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-12-23-6747391086953545728-md-9387e70aee": {
+      "path": "linkedin/posts/2020-12-23-6747391086953545728.md",
+      "sha256": "0b4cbf84f067027ba65325b563a8f64e255e19eb3d47ebf547dc21aac5d54b46",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-12-31-excellent-i-pace-story-and-demonstrated-md-f95f5bf51b": {
+      "path": "linkedin/posts/2020-12-31-excellent-i-pace-story-and-demonstrated.md",
+      "sha256": "2929a1b148f649da82cf0deceea70b1da4048c67c9c39eae474e3bdcb6af0ba6",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-12-15-one-of-jaguar-land-rover-md-75fd17c055": {
+      "path": "linkedin/posts/2020-12-15-one-of-jaguar-land-rover.md",
+      "sha256": "1f3c8e9f3565193b468ab535a72ca22f8725645aa04004ba929a197000fb0300",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-12-31-happy-new-year-md-3c11b1eaf1": {
+      "path": "linkedin/posts/2020-12-31-happy-new-year.md",
+      "sha256": "1f505b2d8e8471893cece32355a1e84f11c975a037403834b5cc98a8d688e894",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-01-01-6750695910130364417-md-c512b062eb": {
+      "path": "linkedin/posts/2021-01-01-6750695910130364417.md",
+      "sha256": "894efd71b8fbd2e92b172b74c1bd368021a19598be7a8c5814c6793bd5a61132",
+      "basis": "whole"
+    },
+    "linkedin-posts-2020-12-23-6747585196859658240-md-d46f26bc1b": {
+      "path": "linkedin/posts/2020-12-23-6747585196859658240.md",
+      "sha256": "b34489c0468bb3bafb1456ad60413cf12dc39edb0c405832ac22273fb69247f0",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-01-09-first-desert-drive-with-my-md-13e993ff83": {
+      "path": "linkedin/posts/2021-01-09-first-desert-drive-with-my.md",
+      "sha256": "412b636d714370060bbe090d7dcfa8311c23898a8b16a48b0b452e156ba8b470",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-01-27-impressive-vision-of-the-future-md-1bcfb3df50": {
+      "path": "linkedin/posts/2021-01-27-impressive-vision-of-the-future.md",
+      "sha256": "2c4a7adcfa08e305f9993d40fe7433745817cb71a521ba9b448990f8fcb1d215",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-01-29-great-achievement-md-a89758e0da": {
+      "path": "linkedin/posts/2021-01-29-great-achievement.md",
+      "sha256": "f342206bda703ab76569cc069208f141f26781e069a93b92c373c4031d9fded9",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-01-10-6753901650257162240-md-1d15909f59": {
+      "path": "linkedin/posts/2021-01-10-6753901650257162240.md",
+      "sha256": "07df7915c1d783451c3ca04e48337b3a0f2d19922fd683ad503ab2617e83c921",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-01-10-6753901341770301440-md-fd95a53b79": {
+      "path": "linkedin/posts/2021-01-10-6753901341770301440.md",
+      "sha256": "45c41c03142169b9e94c1b922579cdac40a41ea1ef17399672a9cc13b70d03e3",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-02-09-6764974364057206784-md-e298e60d54": {
+      "path": "linkedin/posts/2021-02-09-6764974364057206784.md",
+      "sha256": "b7115eb24d76b3ba240961ab1c28bcbd3d7bbda936f76bfcf71b6805a57ddeaf",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-02-20-6768762181241589760-md-3c266c90af": {
+      "path": "linkedin/posts/2021-02-20-6768762181241589760.md",
+      "sha256": "ff01fc30fd48043dcd74ab793043fe0ec0989c839ec9b8e60a947e7d893d15d4",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-02-21-fantastic-showroom-in-tunisia-for-md-88abdc7071": {
+      "path": "linkedin/posts/2021-02-21-fantastic-showroom-in-tunisia-for.md",
+      "sha256": "7206893582ef069d3c7e9004530fe40c6ede7a5beae4021f7ae7532afda78e44",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-03-21-superbe-performance-allez-les-bleus-md-31580e5e5d": {
+      "path": "linkedin/posts/2021-03-21-superbe-performance-allez-les-bleus.md",
+      "sha256": "25f23fda834e61ba57a8d83aac1161b7bad85683347c27e173b2ec3f02da2aca",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-03-09-6775114685143375872-md-4c1f212379": {
+      "path": "linkedin/posts/2021-03-09-6775114685143375872.md",
+      "sha256": "b1dc0d40cd1a3da5c34c5ada538c0bd749b577b092ba33a7323328f242baac8f",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-02-20-6768763326831857664-md-7c288436c9": {
+      "path": "linkedin/posts/2021-02-20-6768763326831857664.md",
+      "sha256": "fd0ffdcfa4585a529e40329455815a431b148506e9279b5e27fb86d5ca19cd3b",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-03-27-excellent-et-bravo-a-lequipe-md-6f84070afa": {
+      "path": "linkedin/posts/2021-03-27-excellent-et-bravo-a-lequipe.md",
+      "sha256": "cea4ff0f40b8a0aec101ec86315e2989ea4f2eee3514d48952e2fafa9d4f28bf",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-03-19-amazing-training-tool-md-6c800d9f99": {
+      "path": "linkedin/posts/2021-03-19-amazing-training-tool.md",
+      "sha256": "2fc11f8fafc56c8852438a1a80554ca69d5f344ca4ba5905dd0ed44edb629157",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-03-09-6775112011194880000-md-1c0bcfb7ab": {
+      "path": "linkedin/posts/2021-03-09-6775112011194880000.md",
+      "sha256": "8f84af1cce54b5ccb3128490f8e2ff78d9a43b8298b53b1aeddcc8a8d2883ef0",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-04-07-amazing-story-md-2772e59cf9": {
+      "path": "linkedin/posts/2021-04-07-amazing-story.md",
+      "sha256": "0e0fc3c04ac04d775ab8a7e81b74b3c52399a15c37343d60f0c6b6b0244a07ef",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-04-21-6790702319643181056-md-a6289bc52b": {
+      "path": "linkedin/posts/2021-04-21-6790702319643181056.md",
+      "sha256": "992c1a0c2737d17acde6ab8339068ee0a8a51b28a927a05c1f17d409c4cc9b45",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-05-08-6796760208677855232-md-1f74c02466": {
+      "path": "linkedin/posts/2021-05-08-6796760208677855232.md",
+      "sha256": "c9bff2856e6e5d956273cce373838274fef3e02ccb71ca612bec313a086f4aa5",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-05-05-incroyable-md-664f757190": {
+      "path": "linkedin/posts/2021-05-05-incroyable.md",
+      "sha256": "c2e7eeaa3b70df452d33b1d49e3285b0294520228afc20a6e09e1083c838b0fc",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-04-24-amazing-adventure-and-wonderful-pictures-md-6e3a5c985a": {
+      "path": "linkedin/posts/2021-04-24-amazing-adventure-and-wonderful-pictures.md",
+      "sha256": "9d2120e85020cd0c52d399435f157c6f80a96b390ca2f7c44c63f450824b4f0f",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-05-08-really-nice-md-70f20e3aae": {
+      "path": "linkedin/posts/2021-05-08-really-nice.md",
+      "sha256": "50c0546227999b2acc005b49d3995dae9e2abfd986b74f8ade9707481244c9ab",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-05-12-superb-md-9fd5ce5c3e": {
+      "path": "linkedin/posts/2021-05-12-superb.md",
+      "sha256": "027cf0119c88291698b4bd522f2383fb2648be7a701d5413c67328c27436505b",
+      "basis": "empty"
+    },
+    "linkedin-posts-2021-04-28-the-last-range-rover-sport-md-9316d126cc": {
+      "path": "linkedin/posts/2021-04-28-the-last-range-rover-sport.md",
+      "sha256": "65339120f310e1f0be4c656ca7874574fc7bd8eb357245c6c8de743a6157f6b0",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-05-29-beautiful-md-ec45730047": {
+      "path": "linkedin/posts/2021-05-29-beautiful.md",
+      "sha256": "3af16d09104e78bfb1cd5a26d88530f7e7d7a8638f1ab8f84d06ff6fee42ff04",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-06-15-6810558519599734784-md-fae69e6e4a": {
+      "path": "linkedin/posts/2021-06-15-6810558519599734784.md",
+      "sha256": "4917831d7507be34772021c8a6f816d0ff3da28706155740c14921ce80d4a395",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-06-22-amazing-future-ahead-md-98b252e876": {
+      "path": "linkedin/posts/2021-06-22-amazing-future-ahead.md",
+      "sha256": "2b68fc9378db2634b3c829463b41d3653b8cf24e970cbbf16b4d57dc8b0d1a69",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-06-20-6812344403529609216-md-7fd646afed": {
+      "path": "linkedin/posts/2021-06-20-6812344403529609216.md",
+      "sha256": "40d1de3c3ce47ac9e683ac3ef8f1096b0ed0178cfa3993cc62c15832aa0af219",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-07-02-that-one-was-funny-md-7c149ae196": {
+      "path": "linkedin/posts/2021-07-02-that-one-was-funny.md",
+      "sha256": "106bc142412ca2f4e040b8a8c9948a5fcd3c7838b338717fff1509ef525c50d0",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-06-27-to-the-real-heroes-md-c9ea596bdc": {
+      "path": "linkedin/posts/2021-06-27-to-the-real-heroes.md",
+      "sha256": "b13d93b4449de036c260f59457d28b306deb218c6609b37cb32b4d21c0f16d29",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-05-31-superbe-for-plane-lovers-md-2c58c00691": {
+      "path": "linkedin/posts/2021-05-31-superbe-for-plane-lovers.md",
+      "sha256": "2032fa937ad60da1fe198c4855df5bea3aaf7555d62589205fd20199170cecb2",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-06-14-very-exciting-challenge-indeed-md-f5db123cff": {
+      "path": "linkedin/posts/2021-06-14-very-exciting-challenge-indeed.md",
+      "sha256": "2cd74aa98133287e545fbcabe0fa083ec13ac0180680b0ec498b91b1e3a8847a",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-07-06-interesting-news-md-79ebdac219": {
+      "path": "linkedin/posts/2021-07-06-interesting-news.md",
+      "sha256": "e06496991782e6403c1034b078ecb6148c73a5d1c8270a70f0bda6977d5cc581",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-07-08-looks-fantastic-amazing-artificial-divin-md-53e22e0c8a": {
+      "path": "linkedin/posts/2021-07-08-looks-fantastic-amazing-artificial-divin.md",
+      "sha256": "55aac60af362ef00da1a834eb5da91bb11a9e3e565f886a6398af41350ca74d1",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-07-17-great-testimony-md-572c4c6d38": {
+      "path": "linkedin/posts/2021-07-17-great-testimony.md",
+      "sha256": "db31cbc429c1d9deaf9fab263f50ac82422d22118c755a62f6bbcca06e7a5a50",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-08-03-6828332666379616256-md-5147e70443": {
+      "path": "linkedin/posts/2021-08-03-6828332666379616256.md",
+      "sha256": "d80db6d1f1a29cf9526ff8da6aec41f24b6fbe452ea080c63419badbdea20e13",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-07-22-6824096298258440192-md-1377b4f7d9": {
+      "path": "linkedin/posts/2021-07-22-6824096298258440192.md",
+      "sha256": "f1848791697457b5ea5fc167f38231e687343fc7d99bfe5eb92032a1cf06c3d5",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-08-05-superbe-performance-md-9bb9056898": {
+      "path": "linkedin/posts/2021-08-05-superbe-performance.md",
+      "sha256": "921b274eaa83e74132a9fb7d8d993e9405f623471d1f0bb0881750d6df9ad189",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-07-08-just-superb-md-e304a3c146": {
+      "path": "linkedin/posts/2021-07-08-just-superb.md",
+      "sha256": "9f1113ea18e934271f1b382658b9ef3cfcaf31923341755079357367adf3e027",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-07-20-looks-like-an-excellent-and-md-1e08f5aca2": {
+      "path": "linkedin/posts/2021-07-20-looks-like-an-excellent-and.md",
+      "sha256": "7da169989735c833423a464ce236c951171948583336e6228361ab32fbd47d0f",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-08-14-6832284002129330176-md-76b30922ab": {
+      "path": "linkedin/posts/2021-08-14-6832284002129330176.md",
+      "sha256": "b8a2ea1af7e8965b3f033071a1e116bd04f422746ef7e398c3d76e8168e87d9f",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-08-20-pure-beauty-md-dcd7b4aedb": {
+      "path": "linkedin/posts/2021-08-20-pure-beauty.md",
+      "sha256": "e01924f221a9534377bfaa45cd22dfa016f966ea931e6611b92bf295efda785e",
+      "basis": "empty"
+    },
+    "linkedin-posts-2021-08-20-6834404834813198336-md-e2e7ab5a4a": {
+      "path": "linkedin/posts/2021-08-20-6834404834813198336.md",
+      "sha256": "176be0240af546cd216771c6bbbcae0539a33479b6e9be2b8f6c6a6abf63ce27",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-08-26-excellent-idea-md-719fa8c5b6": {
+      "path": "linkedin/posts/2021-08-26-excellent-idea.md",
+      "sha256": "f4544968fc0c0310a1b72fac2904f1732cfebe8d31f89c3ccc81b3b82e9cb968",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-09-06-well-done-md-d04ec87403": {
+      "path": "linkedin/posts/2021-09-06-well-done.md",
+      "sha256": "1baff0e1980b525ee55400cc37314edf4e76eaa27238bb74df804b58112c5b44",
+      "basis": "empty"
+    },
+    "linkedin-posts-2021-09-09-amazing-technology-md-b93cbb08ce": {
+      "path": "linkedin/posts/2021-09-09-amazing-technology.md",
+      "sha256": "7639f388b893c70eeff2dcecd9054ed583efdafa0e9a707fe7ce8ba819d87beb",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-09-07-impressive-md-771632b5e9": {
+      "path": "linkedin/posts/2021-09-07-impressive.md",
+      "sha256": "2d64d79d695d2f6fb6c35a940364cccb02871e35e027e3fb3031ba85475d3a6c",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-09-09-excellent-md-fa43ee7e46": {
+      "path": "linkedin/posts/2021-09-09-excellent.md",
+      "sha256": "c244a7eba4c365f84dec53cf50b62e9ad7958cd1d2f0d7cf07e2a95aca72c571",
+      "basis": "empty"
+    },
+    "linkedin-posts-2021-09-29-amazing-performance-from-a-production-md-be1ac081f5": {
+      "path": "linkedin/posts/2021-09-29-amazing-performance-from-a-production.md",
+      "sha256": "7438c07dbca5c13e14a18ab32c66097d3a85ad5feee636c35c61de717540c0db",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-09-13-6843301534525194240-md-383512799a": {
+      "path": "linkedin/posts/2021-09-13-6843301534525194240.md",
+      "sha256": "9374c8a0456992a4de22ff96c4d98f43f05f510bd9bb5420f56bb27b699dbf4b",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-09-13-defender-taking-a-bath-md-a6d230640d": {
+      "path": "linkedin/posts/2021-09-13-defender-taking-a-bath.md",
+      "sha256": "54f9a565a04389ea6bd12d8985de0f9af0f41bb2a1b9971bd88450445e5a1dc0",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-09-14-fantastic-visual-effect-md-363cfdbc72": {
+      "path": "linkedin/posts/2021-09-14-fantastic-visual-effect.md",
+      "sha256": "90d81ae682003923e2112b9436cd7202930acb2ada02c1327213f342257164ee",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-09-29-it-is-coming-md-7b99b8b7c6": {
+      "path": "linkedin/posts/2021-09-29-it-is-coming.md",
+      "sha256": "f47304effe2f2cf0b1409d29c85f1059d17cded9dcd45c1a08cf47c86f1b0434",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-09-29-they-had-to-turn-off-md-9dbcb2db49": {
+      "path": "linkedin/posts/2021-09-29-they-had-to-turn-off.md",
+      "sha256": "4a18b3893772d836bca3fb22fc224ce4412983ff98618512e3c7ecb2e2cb3882",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-09-29-will-this-be-the-future-md-1ff03372e3": {
+      "path": "linkedin/posts/2021-09-29-will-this-be-the-future.md",
+      "sha256": "afb8f8ad48a33e5b51981d34ee56eb59c09bd45532d992ab79edf569522838a3",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-10-03-join-me-for-inc-real-md-e47b891ec8": {
+      "path": "linkedin/posts/2021-10-03-join-me-for-inc-real.md",
+      "sha256": "3ce7bfb8b8d818ae0e0c088ab8c033c427d931e4ac53bd06710e9e708838c5b9",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-10-08-6852158842889883649-md-004685d75f": {
+      "path": "linkedin/posts/2021-10-08-6852158842889883649.md",
+      "sha256": "8326e8380c37fa4fe6c734cf4754cc7727113598344f0aa271d4cf55eadf2aea",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-09-29-not-to-be-missed-md-1efee51c8b": {
+      "path": "linkedin/posts/2021-09-29-not-to-be-missed.md",
+      "sha256": "58bb29ba774acdd6517d11ae83c428716a00810c4960665f65cd57f296eeb883",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-10-11-impressive-to-see-morocco-grow-md-e682f15949": {
+      "path": "linkedin/posts/2021-10-11-impressive-to-see-morocco-grow.md",
+      "sha256": "437c088e02edbad1737d6fe84371576fc7779b9e44b02749a49b3492e36c6c46",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-10-21-great-spot-for-a-coffee-md-7276c08e67": {
+      "path": "linkedin/posts/2021-10-21-great-spot-for-a-coffee.md",
+      "sha256": "b10940454d899adc55201a4153d700a286fdd40b5df08ece6b87d7f13ded07cf",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-10-30-6860143486721638400-md-0ea42d56f1": {
+      "path": "linkedin/posts/2021-10-30-6860143486721638400.md",
+      "sha256": "051571385851632d592812d6fa06cb24d584ecede028340971eb5b9ca7f3fc1f",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-10-24-im-excited-to-attend-incs-md-6a2abd0538": {
+      "path": "linkedin/posts/2021-10-24-im-excited-to-attend-incs.md",
+      "sha256": "4f50a4ea8f57c510079336cc8aa8f261456773f2784856d89f57ecc021aaac77",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-10-13-after-24-years-of-automotive-md-614ec3ef79": {
+      "path": "linkedin/posts/2021-10-13-after-24-years-of-automotive.md",
+      "sha256": "4efe9448c164e562fad9718a1ffb0bba524deb014127608ffcd073d309b2c5e2",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-10-29-yeahhhhhh-md-c01987f7f1": {
+      "path": "linkedin/posts/2021-10-29-yeahhhhhh.md",
+      "sha256": "0244d76258b21b5a981fc156b467d45abcc23c45a80f9fc2b74a1f99b492fc33",
+      "basis": "empty"
+    },
+    "linkedin-posts-2021-11-24-6869294244239032320-md-951ce63b45": {
+      "path": "linkedin/posts/2021-11-24-6869294244239032320.md",
+      "sha256": "75edb21a8949288c7050331889b411af506789ed7a420c5fdedfed7f5e7b3729",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-11-17-6866798229904728065-md-d296b57762": {
+      "path": "linkedin/posts/2021-11-17-6866798229904728065.md",
+      "sha256": "08decedd80185893cfc23a80efdc7fbc31d57e2920100560e023dfd3438e52cc",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-10-29-artistic-simplicity-and-beauty-just-md-029bbe54c9": {
+      "path": "linkedin/posts/2021-10-29-artistic-simplicity-and-beauty-just.md",
+      "sha256": "bb1a80ad6e2b0c7627949ae2c89693322a5bbbdd8595e7f21a276dd458e9cb11",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-12-09-6874782852425228288-md-4d459fe778": {
+      "path": "linkedin/posts/2021-12-09-6874782852425228288.md",
+      "sha256": "4eb1f0a3b984ef1d17efe41191df23987ec199c28b74cb8e0c5baf0cd505bc3e",
+      "basis": "whole"
+    },
+    "linkedin-posts-2021-12-15-6876820917356388352-md-df41447037": {
+      "path": "linkedin/posts/2021-12-15-6876820917356388352.md",
+      "sha256": "d02d3d382e00ae1d39af956ccccba06dc5b60920b427b20d012920fd2804603b",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-01-13-amazing-work-md-0a36d848ba": {
+      "path": "linkedin/posts/2022-01-13-amazing-work.md",
+      "sha256": "da7aba94a7fdadf2e509a69bce238d131797e35819476e3e08165a5bfcb4bff3",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-02-15-very-smart-solution-md-5beb6b5450": {
+      "path": "linkedin/posts/2022-02-15-very-smart-solution.md",
+      "sha256": "36f061f3c5451226f6f06e38b99055ec72cd88e1b9b08efd1a30f15821b534c2",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-01-26-6891960623542931456-md-0895182fbf": {
+      "path": "linkedin/posts/2022-01-26-6891960623542931456.md",
+      "sha256": "0b75cd5250c0eca519eb35e05a9963085b55565faea178e0447bb30ea187ee4b",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-02-11-amazing-md-8f3998c685": {
+      "path": "linkedin/posts/2022-02-11-amazing.md",
+      "sha256": "21973b55eb775d10aba510a7e1af93ea42a4deb988cab55ab715b6644117d0fa",
+      "basis": "empty"
+    },
+    "linkedin-posts-2022-02-11-it-is-unexpected-indeed-md-524f1a8933": {
+      "path": "linkedin/posts/2022-02-11-it-is-unexpected-indeed.md",
+      "sha256": "d23eefeffd78c3ae598288a8b6e59b7f972dff16cfa9a36f0cf6fe35fbc58234",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-02-11-tempting-md-c177703d65": {
+      "path": "linkedin/posts/2022-02-11-tempting.md",
+      "sha256": "88df5b077fd550a6fec0558ff7bc9cc415449a2cf545f954233cab3873c29bc0",
+      "basis": "empty"
+    },
+    "linkedin-posts-2022-03-11-i-want-to-be-part-md-64dff9f2be": {
+      "path": "linkedin/posts/2022-03-11-i-want-to-be-part.md",
+      "sha256": "116a0d049eb41d6bcd873d886d003f3fe92233984f24b0e62d3ce5f461d8ed73",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-02-26-amazing-md-000479d637": {
+      "path": "linkedin/posts/2022-02-26-amazing.md",
+      "sha256": "3a2bb1d7e97098d058f45d64c8b76a78a465664a7adb2e58b7ffe03e2ea1b573",
+      "basis": "empty"
+    },
+    "linkedin-posts-2022-03-18-6910638243906531328-md-356c02e9db": {
+      "path": "linkedin/posts/2022-03-18-6910638243906531328.md",
+      "sha256": "4bc795576c62fde7d1cdf61449804bb29e3955707b7bd8fbeb874928c375250c",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-03-20-6911386316521811968-md-f038688516": {
+      "path": "linkedin/posts/2022-03-20-6911386316521811968.md",
+      "sha256": "266affc46b44822bb857edf05e6bbd2852a581e2c195c4c4a3fbe77f74f4b677",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-04-19-6922024108859777024-md-7883cbc03c": {
+      "path": "linkedin/posts/2022-04-19-6922024108859777024.md",
+      "sha256": "292fb21a906cf6464c4592b55b497f52d3a240010fb2d26c37e0bbcf4e2f834f",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-03-02-superb-md-3b6873bb75": {
+      "path": "linkedin/posts/2022-03-02-superb.md",
+      "sha256": "24c40b9e6ff9ab3d161825429ae4f96b4ed318b53a4688e932fcb5af5f740d49",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-04-21-6922984690651906048-md-4e4cba9178": {
+      "path": "linkedin/posts/2022-04-21-6922984690651906048.md",
+      "sha256": "467aa8a980870466eb64ebd80becefe86cc8456f7824163c1ceb4bad2bfff9d0",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-04-29-enlightening-md-cc8f15a7eb": {
+      "path": "linkedin/posts/2022-04-29-enlightening.md",
+      "sha256": "747abf067236174ad277d1d6c3709d23b53be48546ddd007edf60b153788a21c",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-04-30-6926042566677159936-md-097c525a11": {
+      "path": "linkedin/posts/2022-04-30-6926042566677159936.md",
+      "sha256": "84b6638cf886574c04bccffc65689b593148ba35b6233b9ca3559311afa71aa0",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-11-10-im-happy-to-share-that-md-c3e34cd12b": {
+      "path": "linkedin/posts/2022-11-10-im-happy-to-share-that.md",
+      "sha256": "b107ab7f2e54d660b7f7f765d53811092fa1638e95aad587259e7646f40f4165",
+      "basis": "whole"
+    },
+    "linkedin-posts-2023-05-22-smart-innovative-and-very-practicle-md-7ed75217d9": {
+      "path": "linkedin/posts/2023-05-22-smart-innovative-and-very-practicle.md",
+      "sha256": "39e39eb9457b6e14689074da0a768dc6402932acab02d13ef27cd410f3298908",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-12-15-congratulations-to-our-moroccan-team-md-8693b41a26": {
+      "path": "linkedin/posts/2022-12-15-congratulations-to-our-moroccan-team.md",
+      "sha256": "b557fe830859f5e4ef22aa616c8ab93c62a006ce306985771a6960c9c9e7047a",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-06-22-amazing-dubai-md-d041cdd6a4": {
+      "path": "linkedin/posts/2022-06-22-amazing-dubai.md",
+      "sha256": "aec25f98ce10d4ac0be007d94b0e29c42a66236756abf1794e99754d298df31b",
+      "basis": "whole"
+    },
+    "linkedin-posts-2023-08-02-7092428447221788673-md-1cdd88ca92": {
+      "path": "linkedin/posts/2023-08-02-7092428447221788673.md",
+      "sha256": "8f572bd70edbd862815d4a70f501f0fcc1366eb0871432606fcf3ddc51e4c881",
+      "basis": "whole"
+    },
+    "linkedin-posts-2023-09-10-dear-moroccan-friends-with-the-md-d1b635d63c": {
+      "path": "linkedin/posts/2023-09-10-dear-moroccan-friends-with-the.md",
+      "sha256": "b423cb22799fbd081139793b8f318f6c9848cb17e04c463094c010bf5fad5078",
+      "basis": "whole"
+    },
+    "linkedin-posts-2024-02-20-impressive-technology-is-this-the-md-a19e08653d": {
+      "path": "linkedin/posts/2024-02-20-impressive-technology-is-this-the.md",
+      "sha256": "32a9803085ff4f21f3a5198d2db8bd842a87c017b39063bba49888bbe5501758",
+      "basis": "whole"
+    },
+    "linkedin-posts-2025-02-03-just-returned-from-japan-where-md-8e53e5b706": {
+      "path": "linkedin/posts/2025-02-03-just-returned-from-japan-where.md",
+      "sha256": "6fa6dd0b050013a47551313d06a6fd9e0abd7d4b9d64c7017c9f1ec404a6f578",
+      "basis": "whole"
+    },
+    "linkedin-posts-2024-05-24-interesting-and-promising-company-md-ce48a0834e": {
+      "path": "linkedin/posts/2024-05-24-interesting-and-promising-company.md",
+      "sha256": "dac9d967bc9a5708e0f54cc0e5060589aa9df69624126897e3092448088241ed",
+      "basis": "whole"
+    },
+    "linkedin-posts-2025-01-24-im-happy-to-share-that-md-7e35dd385e": {
+      "path": "linkedin/posts/2025-01-24-im-happy-to-share-that.md",
+      "sha256": "9e0b7907819dea049ce53861e284fe32e627726086f25dd1d29259dfbaaa09d9",
+      "basis": "whole"
+    },
+    "linkedin-posts-2024-01-30-a-year-after-the-successful-md-6c2f2cd5c6": {
+      "path": "linkedin/posts/2024-01-30-a-year-after-the-successful.md",
+      "sha256": "33daf38b3e4e4df23aa667cb441f518431cac0bb5d6db65db4d096a2a421e366",
+      "basis": "whole"
+    },
+    "linkedin-posts-2025-02-03-lotus-expanding-rapidly-in-the-md-853e6aea10": {
+      "path": "linkedin/posts/2025-02-03-lotus-expanding-rapidly-in-the.md",
+      "sha256": "5299a8c9a17f33837afe48a9ed744444724518036e532b3c5297d0799ffb579d",
+      "basis": "whole"
+    },
+    "linkedin-posts-2025-02-06-another-nice-demonstration-of-continuous-md-b423baeef2": {
+      "path": "linkedin/posts/2025-02-06-another-nice-demonstration-of-continuous.md",
+      "sha256": "8ef252d9ff1c7422fae95876774202b5ba8ab70a247a956f9cfc01e9c8897034",
+      "basis": "whole"
+    },
+    "linkedin-posts-2024-01-30-7157982168089047040-md-cf89cd0df7": {
+      "path": "linkedin/posts/2024-01-30-7157982168089047040.md",
+      "sha256": "8a0c7e58dae373a1fd369c8db1b0137b004a0b48a00a3644643e2c6e1d618251",
+      "basis": "whole"
+    },
+    "linkedin-posts-2025-02-24-in-a-very-challenging-and-md-9505ced31a": {
+      "path": "linkedin/posts/2025-02-24-in-a-very-challenging-and.md",
+      "sha256": "c4612f754ee572f6cb274252526c7cd70efb7c5939a709531401f9c59f2d4ecc",
+      "basis": "whole"
+    },
+    "linkedin-posts-2025-06-25-happy-to-share-a-selection-md-20369adf69": {
+      "path": "linkedin/posts/2025-06-25-happy-to-share-a-selection.md",
+      "sha256": "98de7b0d6cc071ad34efda1e6237d6df27117e29ad4e10d38586854c90b8c4a3",
+      "basis": "whole"
+    },
+    "website-icare-consultancy-com-about-us-md-08bc2ad0b0": {
+      "path": "website/icare-consultancy-com-about-us.md",
+      "sha256": "0c3ec85696994ea780d0e585056eb358f67e785d396a1e4fa75b28c44cdd5a72",
+      "basis": "whole"
+    },
+    "website-icare-consultancy-com-contact-md-e599143d30": {
+      "path": "website/icare-consultancy-com-contact.md",
+      "sha256": "094005557e0a3e4f37a6f7ef4db3590e37ff1cd2822df3bf0c1a3cc5ef87f052",
+      "basis": "whole"
+    },
+    "linkedin-posts-2022-04-21-6922985991439798272-md-6479ead5ac": {
+      "path": "linkedin/posts/2022-04-21-6922985991439798272.md",
+      "sha256": "c057a94137cb26c21edc0d6b9e745ed7ffc070fd380bd8a63bde6797ef10edae",
+      "basis": "whole"
+    },
+    "youtube-video-2014-02-12-access-to-jlr-importer-in-algeria-gg1cz5atjj0-md-017fdb7a3b": {
+      "path": "youtube/video/2014-02-12-access-to-jlr-importer-in-algeria-Gg1CZ5AtJJ0.md",
+      "sha256": "afd8043be3950653f597771a996d3d3149953f3122661639ffeded55419b6bad",
+      "basis": "whole"
+    },
+    "website-icare-consultancy-com-home-md-47faf30e83": {
+      "path": "website/icare-consultancy-com-home.md",
+      "sha256": "5a2a6457f79513795c164cdab13488c08fed8e01cb5c3c7bfbe1d4318188af8c",
+      "basis": "whole"
+    },
+    "website-icare-consultancy-com-meet-the-team-md-8e708a964c": {
+      "path": "website/icare-consultancy-com-meet-the-team.md",
+      "sha256": "fef1ece2d1ffe7deb4fd4da02e97d31e4c4b14152947df20d470a8010f825e69",
+      "basis": "whole"
+    },
+    "website-icare-consultancy-com-what-we-do-md-9c8f08fcdc": {
+      "path": "website/icare-consultancy-com-what-we-do.md",
+      "sha256": "eba7ada63a30f68d3acac30ad0c47d3b1719e63a8247a621b4718aaebffd4428",
+      "basis": "whole"
+    },
+    "youtube-guests-video-2019-06-14-yann-thepaut-directeur-regional-menap-pour-land-rover-ed6e4bd428": {
+      "path": "youtube-guests/video/2019-06-14-yann-thepaut-directeur-regional-menap-pour-land-rover-jaguar-YRJ35usZcQU.md",
+      "sha256": "e0f16ea7db2a30108a8934b323e90cf889e9db98b26bfb4486709a7872ca4451",
+      "basis": "whole"
+    },
+    "youtube-guests-video-2013-06-24-interview-de-m-yann-thepaut-directeur-r-gional-mena-l-0441438d39": {
+      "path": "youtube-guests/video/2013-06-24-interview-de-m-yann-thepaut-directeur-régional-mena-land-rov-oBSI8mD5cyY.md",
+      "sha256": "6bf0ff6a85c64214f005417717e3a8b1382dac256e51c26de887822129bffb62",
+      "basis": "whole"
+    }
+  },
+  "items": [
+    {
+      "title": "Jaguar Land Rover US Full-Year Sales Record",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive sales records"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6620027348664315904' date: '2020-01-06T19:05:14.082Z' url: https://www.linkedin.com/posts/yannthepaut_jaguar-land-rover-sets-new-us-full-year-sales-activity-6620027348664315904-2756 likes: 4 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-01-06-6620027348664315904-md-c71249867d:0001-0007",
+      "source_id": "linkedin-posts-2020-01-06-6620027348664315904-md-c71249867d",
+      "path": "linkedin/posts/2020-01-06-6620027348664315904.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Jaguar Land Rover Unveils Future of Urban Mobility",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "urban mobility"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6636154734552150016' date: '2020-02-20T07:09:42.510Z' url: https://www.linkedin.com/posts/yannthepaut_jaguar-land-rover-unveils-future-of-urban-activity-6636154734552150016-BH5W likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-02-20-6636154734552150016-md-8932f25089:0001-0007",
+      "source_id": "linkedin-posts-2020-02-20-6636154734552150016-md-8932f25089",
+      "path": "linkedin/posts/2020-02-20-6636154734552150016.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Alfardan Premier Motors customer experience and facility recognition",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "customer experience"
+        },
+        {
+          "facet": "topic",
+          "label": "dealership facility excellence"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Best facility and Best customer experience in the World! Congratulations to Alfardan Team and Family for the constant commitment to represent the Jaguar Land Rover brands at their best!",
+      "item_id": "linkedin-posts-2020-02-21-best-facility-and-best-customer-md-1d384225c8:0009-0009",
+      "source_id": "linkedin-posts-2020-02-21-best-facility-and-best-customer-md-1d384225c8",
+      "path": "linkedin/posts/2020-02-21-best-facility-and-best-customer.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover and Range Rover Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6619219610333999104' date: '2020-01-04T13:35:34.257Z' url: https://www.linkedin.com/posts/yannthepaut_landrover-aboveandbeyond-rangerover-activity-6619219610333999104-ofVj likes: 3 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-01-04-6619219610333999104-md-5ef015a5ce:0001-0007",
+      "source_id": "linkedin-posts-2020-01-04-6619219610333999104-md-5ef015a5ce",
+      "path": "linkedin/posts/2020-01-04-6619219610333999104.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Fantastic !",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover Defender"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6635432319324909568' date: '2020-02-18T07:19:05.298Z' url: https://www.linkedin.com/posts/yannthepaut_icon-landrover-defender-activity-6635432319324909568-PsgZ likes: 10 comments: 2 --- Fantastic !",
+      "item_id": "linkedin-posts-2020-02-18-fantastic-md-ad4663be07:0001-0009",
+      "source_id": "linkedin-posts-2020-02-18-fantastic-md-ad4663be07",
+      "path": "linkedin/posts/2020-02-18-fantastic.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Anticipation for Market Launch",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "market launch"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Can’t wait to see it launched in the markets",
+      "item_id": "linkedin-posts-2020-01-19-cant-wait-to-see-it-md-f0f35a8bc4:0009-0009",
+      "source_id": "linkedin-posts-2020-01-19-cant-wait-to-see-it-md-f0f35a8bc4",
+      "path": "linkedin/posts/2020-01-19-cant-wait-to-see-it.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover team performance and spirit",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "team performance and culture"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 10
+      },
+      "quote": "Fantastic performance.... as expected Great team spirit .... expected too at Land Rover !",
+      "item_id": "linkedin-posts-2020-02-25-fantastic-performance-as-expected-great-md-373a6dbb8e:0009-0010",
+      "source_id": "linkedin-posts-2020-02-25-fantastic-performance-as-expected-great-md-373a6dbb8e",
+      "path": "linkedin/posts/2020-02-25-fantastic-performance-as-expected-great.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Begründer des SUV-Segments",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "SUV segment"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6639926746667945984' date: '2020-03-01T16:58:20.279Z' url: https://www.linkedin.com/posts/yannthepaut_begr%C3%BCnder-des-suv-segments-liebling-der-activity-6639926746667945984-SABx likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-03-01-6639926746667945984-md-3f0526f145:0001-0007",
+      "source_id": "linkedin-posts-2020-03-01-6639926746667945984-md-3f0526f145",
+      "path": "linkedin/posts/2020-03-01-6639926746667945984.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Post metadata and automotive activity link",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive activity"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6645949592103989250' date: '2020-03-18T07:50:58.530Z' url: https://www.linkedin.com/posts/yannthepaut_mclaren-jlr-svr-activity-6645949592103989250-SNg1 likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-03-18-6645949592103989250-md-efb331a6c6:0001-0007",
+      "source_id": "linkedin-posts-2020-03-18-6645949592103989250-md-efb331a6c6",
+      "path": "linkedin/posts/2020-03-18-6645949592103989250.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover success and milestone initiative in Qatar",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "brand milestone"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 12
+      },
+      "quote": "Excellent initiative ! Congratulations! Another milestone in Land Rover continuous success in Qatar. Can’t wait to the real one cruising in Doha and of course riding the desert dunes!",
+      "item_id": "linkedin-posts-2020-03-17-excellent-initiative-congratulations-ano-md-d921b2e733:0009-0012",
+      "source_id": "linkedin-posts-2020-03-17-excellent-initiative-congratulations-ano-md-d921b2e733",
+      "path": "linkedin/posts/2020-03-17-excellent-initiative-congratulations-ano.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Mahmoudia Motors Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Mahmoudia Motors"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6645949261672525824' date: '2020-03-18T07:49:39.749Z' url: https://www.linkedin.com/posts/yannthepaut_mahmoudiamotors-fearlesslyaboveandbeyond-activity-6645949261672525824-FreM likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-03-18-6645949261672525824-md-c4528c1b26:0001-0007",
+      "source_id": "linkedin-posts-2020-03-18-6645949261672525824-md-c4528c1b26",
+      "path": "linkedin/posts/2020-03-18-6645949261672525824.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover activity"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6647209141020569600' date: '2020-03-21T19:15:58.393Z' url: https://www.linkedin.com/posts/yannthepaut_aboveandbeyond-landrover-activity-6647209141020569600-s-Jr likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-03-21-6647209141020569600-md-0bf9b45e8b:0001-0007",
+      "source_id": "linkedin-posts-2020-03-21-6647209141020569600-md-0bf9b45e8b",
+      "path": "linkedin/posts/2020-03-21-6647209141020569600.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover COVID-19 response",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "brand response"
+        },
+        {
+          "facet": "situation",
+          "label": "covid-19"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6649234358601388032' date: '2020-03-27T09:23:27.891Z' url: https://www.linkedin.com/posts/yannthepaut_landrover-covid19-activity-6649234358601388032-0PbY likes: 5 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-03-27-6649234358601388032-md-4f3e9e03e0:0001-0007",
+      "source_id": "linkedin-posts-2020-03-27-6649234358601388032-md-4f3e9e03e0",
+      "path": "linkedin/posts/2020-03-27-6649234358601388032.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Standards et qualité d'accueil en showroom véhicules d'occasion au Maroc",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "showroom véhicules d'occasion"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Un showroom véhicules d’occasion à la hauteur d’un showroom de véhicules neuf en terme de présentation, process et qualité d’accueil. Unique au Maroc !",
+      "item_id": "linkedin-posts-2020-03-13-un-showroom-v-hicules-doccasion-md-89b34f44f2:0009-0009",
+      "source_id": "linkedin-posts-2020-03-13-un-showroom-v-hicules-doccasion-md-89b34f44f2",
+      "path": "linkedin/posts/2020-03-13-un-showroom-véhicules-doccasion-à.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover Defender Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover Defender"
+        },
+        {
+          "facet": "activity",
+          "label": "social media post"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6646252627938033664' date: '2020-03-19T03:55:07.903Z' url: https://www.linkedin.com/posts/yannthepaut_landrover-defender-newdefender-activity-6646252627938033664-sIvP likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-03-19-6646252627938033664-md-77c4c2b719:0001-0007",
+      "source_id": "linkedin-posts-2020-03-19-6646252627938033664-md-77c4c2b719",
+      "path": "linkedin/posts/2020-03-19-6646252627938033664.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover Coronavirus Initiative",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover Defender coronavirus response"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6650252183482798080' date: '2020-03-30T04:47:56.253Z' url: https://www.linkedin.com/posts/yannthepaut_land-rover-defender-deployed-to-the-coronavirus-activity-6650252183482798080-0fZS likes: 2 comments: 0 --- A great initiative from Land Rover !",
+      "item_id": "linkedin-posts-2020-03-30-a-great-initiative-from-land-md-c8c6f40919:0001-0009",
+      "source_id": "linkedin-posts-2020-03-30-a-great-initiative-from-land-md-c8c6f40919",
+      "path": "linkedin/posts/2020-03-30-a-great-initiative-from-land.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Great initiative appreciation",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "business initiatives"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Gréât initiative !",
+      "item_id": "linkedin-posts-2020-03-29-gr-t-initiative-md-4a66417037:0009-0009",
+      "source_id": "linkedin-posts-2020-03-29-gr-t-initiative-md-4a66417037",
+      "path": "linkedin/posts/2020-03-29-gréât-initiative.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Jaguar Land Rover Breaks Ground on Parts Distribution Centre",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "parts distribution centre"
+        },
+        {
+          "facet": "topic",
+          "label": "facility ground-breaking"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6643168213750386689' date: '2020-03-10T15:38:46.255Z' url: https://www.linkedin.com/posts/yannthepaut_jaguar-land-rover-breaks-ground-on-parts-activity-6643168213750386689-CTTv likes: 6 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-03-10-6643168213750386689-md-b9a3956709:0001-0007",
+      "source_id": "linkedin-posts-2020-03-10-6643168213750386689-md-b9a3956709",
+      "path": "linkedin/posts/2020-03-10-6643168213750386689.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Solidarity with initiatives during COVID-19",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "solidarity initiatives"
+        },
+        {
+          "facet": "situation",
+          "label": "COVID-19 pandemic response"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6651801147990515712' date: '2020-04-03T11:22:58.170Z' url: https://www.linkedin.com/posts/yannthepaut_solidaire-des-initiatives-prises-par-de-nombreux-activity-6651801147990515712-rOTk likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-04-03-6651801147990515712-md-1731ad7013:0001-0007",
+      "source_id": "linkedin-posts-2020-04-03-6651801147990515712-md-1731ad7013",
+      "path": "linkedin/posts/2020-04-03-6651801147990515712.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Humorous Brand Advertising",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "brand advertising"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "I usually don’t like advertising other brands I have to say this one is spot on with a good sense of humour.",
+      "item_id": "linkedin-posts-2020-04-16-i-usually-dont-like-advertising-md-9ef6854e82:0009-0009",
+      "source_id": "linkedin-posts-2020-04-16-i-usually-dont-like-advertising-md-9ef6854e82",
+      "path": "linkedin/posts/2020-04-16-i-usually-dont-like-advertising.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover and Red Cross Partnership Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "brand partnership"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6654070366773829632' date: '2020-04-09T17:40:02.088Z' url: https://www.linkedin.com/posts/yannthepaut_landrover-redcross-staysafe-activity-6654070366773829632-ofVY likes: 10 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-04-09-6654070366773829632-md-0c1087ec36:0001-0007",
+      "source_id": "linkedin-posts-2020-04-09-6654070366773829632-md-0c1087ec36",
+      "path": "linkedin/posts/2020-04-09-6654070366773829632.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover Evoque and Discovery Sport Update",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover Evoque and Discovery Sport"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6658938629878087680' date: '2020-04-23T04:04:46.460Z' url: https://www.linkedin.com/posts/yannthepaut_land-rover-evoque-et-discovery-sport-place-activity-6658938629878087680-rsW0 likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-04-23-6658938629878087680-md-3c7e11477f:0001-0007",
+      "source_id": "linkedin-posts-2020-04-23-6658938629878087680-md-3c7e11477f",
+      "path": "linkedin/posts/2020-04-23-6658938629878087680.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "UAE Nation Brand Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "nation branding"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6653879757442248704' date: '2020-04-09T05:02:37.282Z' url: https://www.linkedin.com/posts/yannthepaut_nationbranduae-inuaewetrust-activity-6653879757442248704-loJH likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-04-09-6653879757442248704-md-851774378f:0001-0007",
+      "source_id": "linkedin-posts-2020-04-09-6653879757442248704-md-851774378f",
+      "path": "linkedin/posts/2020-04-09-6653879757442248704.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Jaguar Land Rover Plans to Gradually Resume Production",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "resuming automotive production"
+        },
+        {
+          "facet": "situation",
+          "label": "post-lockdown operational reopening"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6660029008933191680' date: '2020-04-26T04:17:33.085Z' url: https://www.linkedin.com/posts/yannthepaut_jaguar-land-rover-plans-to-gradually-resume-activity-6660029008933191680-JqMC likes: 5 comments: 0 --- Yes !!!",
+      "item_id": "linkedin-posts-2020-04-26-yes-md-518698c0df:0001-0009",
+      "source_id": "linkedin-posts-2020-04-26-yes-md-518698c0df",
+      "path": "linkedin/posts/2020-04-26-yes.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn post metadata and engagement",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "social media metadata"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6660397069192310784' date: '2020-04-27T04:40:05.489Z' url: https://www.linkedin.com/posts/yannthepaut_activity-6660397069192310784-R9Pp likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-04-27-6660397069192310784-md-0f889f42ea:0001-0007",
+      "source_id": "linkedin-posts-2020-04-27-6660397069192310784-md-0f889f42ea",
+      "path": "linkedin/posts/2020-04-27-6660397069192310784.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn Post Metadata",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "social media metadata"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6661000354152493056' date: '2020-04-28T20:37:19.832Z' url: https://www.linkedin.com/posts/yannthepaut_nhs-activity-6661000354152493056-a1XZ likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-04-28-6661000354152493056-md-a88cb05ef1:0001-0007",
+      "source_id": "linkedin-posts-2020-04-28-6661000354152493056-md-a88cb05ef1",
+      "path": "linkedin/posts/2020-04-28-6661000354152493056.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Cassis Post Metadata",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "social media post metadata"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6659025383410806784' date: '2020-04-23T09:49:30.114Z' url: https://www.linkedin.com/posts/yannthepaut_cassis-lapassionpourtoujours-stayathome-activity-6659025383410806784-28H1 likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-04-23-6659025383410806784-md-2ad61631ce:0001-0007",
+      "source_id": "linkedin-posts-2020-04-23-6659025383410806784-md-2ad61631ce",
+      "path": "linkedin/posts/2020-04-23-6659025383410806784.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Post update",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "social media update"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6661799857591726080' date: '2020-05-01T01:34:16.306Z' url: https://www.linkedin.com/posts/yannthepaut_wewillbeatthis-activity-6661799857591726080-yZfg likes: 0 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-05-01-6661799857591726080-md-b0bb526e42:0001-0007",
+      "source_id": "linkedin-posts-2020-05-01-6661799857591726080-md-b0bb526e42",
+      "path": "linkedin/posts/2020-05-01-6661799857591726080.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Ramadan Kareem with Jaguar Land Rover",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Ramadan greetings"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Ramadan Kareem with Jaguar Land Rover",
+      "item_id": "linkedin-posts-2020-04-30-ramadan-kareem-with-jaguar-land-md-7f3ac3e7c5:0009-0009",
+      "source_id": "linkedin-posts-2020-04-30-ramadan-kareem-with-jaguar-land-md-7f3ac3e7c5",
+      "path": "linkedin/posts/2020-04-30-ramadan-kareem-with-jaguar-land.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Light saber accessory inquiry",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "accessories"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Is the light saber part of the accessory lineup ?",
+      "item_id": "linkedin-posts-2020-05-05-is-the-light-saber-part-md-b5a44a7ec6:0009-0009",
+      "source_id": "linkedin-posts-2020-05-05-is-the-light-saber-part-md-b5a44a7ec6",
+      "path": "linkedin/posts/2020-05-05-is-the-light-saber-part.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Congratulations to Chief Executive",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "executive congratulations"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6662276796295323648' date: '2020-05-02T09:09:27.354Z' url: https://www.linkedin.com/posts/yannthepaut_congratulations-to-our-chief-executive-prof-activity-6662276796295323648-T6BL likes: 4 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-05-02-6662276796295323648-md-9b083d1131:0001-0007",
+      "source_id": "linkedin-posts-2020-05-02-6662276796295323648-md-9b083d1131",
+      "path": "linkedin/posts/2020-05-02-6662276796295323648.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Showroom Invitation",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "showroom invitation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6665821225639641088' date: '2020-05-12T03:53:45.162Z' url: https://www.linkedin.com/posts/yannthepaut_youre-welcome-in-our-showroom-showroom-activity-6665821225639641088-4J-z likes: 6 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-05-12-6665821225639641088-md-014a3e1a8b:0001-0007",
+      "source_id": "linkedin-posts-2020-05-12-6665821225639641088-md-014a3e1a8b",
+      "path": "linkedin/posts/2020-05-12-6665821225639641088.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Jaguar E-PACE and F-PACE Social Update",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Jaguar E-PACE and F-PACE"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6668347022946439169' date: '2020-05-19T03:10:22.167Z' url: https://www.linkedin.com/posts/yannthepaut_jaguar-epace-fpace-activity-6668347022946439169-ovBc likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-05-19-6668347022946439169-md-753d5e3c53:0001-0007",
+      "source_id": "linkedin-posts-2020-05-19-6668347022946439169-md-753d5e3c53",
+      "path": "linkedin/posts/2020-05-19-6668347022946439169.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "New Defender Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "New Defender"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6668733306005139456' date: '2020-05-20T04:45:19.225Z' url: https://www.linkedin.com/posts/yannthepaut_newdefender-activity-6668733306005139456-64kr likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-05-20-6668733306005139456-md-84cd0c2995:0001-0007",
+      "source_id": "linkedin-posts-2020-05-20-6668733306005139456-md-84cd0c2995",
+      "path": "linkedin/posts/2020-05-20-6668733306005139456.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Post metadata and activity update",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "social media update"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6668348328587120640' date: '2020-05-19T03:15:33.456Z' url: https://www.linkedin.com/posts/yannthepaut_staysafe-bekind-staywell-activity-6668348328587120640-UuNQ likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-05-19-6668348328587120640-md-1b472d61b8:0001-0007",
+      "source_id": "linkedin-posts-2020-05-19-6668348328587120640-md-1b472d61b8",
+      "path": "linkedin/posts/2020-05-19-6668348328587120640.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Range Rover Production Under New Measures",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive manufacturing"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6669089920910426112' date: '2020-05-21T04:22:22.844Z' url: https://www.linkedin.com/posts/yannthepaut_today-the-first-range-rover-made-under-new-activity-6669089920910426112-Hc2E likes: 6 comments: 1 ---",
+      "item_id": "linkedin-posts-2020-05-21-6669089920910426112-md-67b382f509:0001-0007",
+      "source_id": "linkedin-posts-2020-05-21-6669089920910426112-md-67b382f509",
+      "path": "linkedin/posts/2020-05-21-6669089920910426112.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Eid Mubarak Greetings from Jaguar Land Rover",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Eid Mubarak"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6670677476529770497' date: '2020-05-25T13:30:45.599Z' url: https://www.linkedin.com/posts/yannthepaut_eidmubarak-ramadan-jaguarlandrover-activity-6670677476529770497-qMFp likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-05-25-6670677476529770497-md-418c4a1173:0001-0007",
+      "source_id": "linkedin-posts-2020-05-25-6670677476529770497-md-418c4a1173",
+      "path": "linkedin/posts/2020-05-25-6670677476529770497.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Technology post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "technology"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6671849983823646720' date: '2020-05-28T19:09:53.122Z' url: https://www.linkedin.com/posts/yannthepaut_technology-activity-6671849983823646720-nLA8 likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-05-28-6671849983823646720-md-9d574cf7b2:0001-0007",
+      "source_id": "linkedin-posts-2020-05-28-6671849983823646720-md-9d574cf7b2",
+      "path": "linkedin/posts/2020-05-28-6671849983823646720.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "People and Events that Shaped D-Day: Agent Garbo",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Agent Garbo"
+        },
+        {
+          "facet": "topic",
+          "label": "D-Day espionage"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6672708897238786048' date: '2020-05-31T04:02:54.038Z' url: https://www.linkedin.com/posts/yannthepaut_people-and-events-that-shaped-d-day-agent-activity-6672708897238786048-OxXX likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-05-31-6672708897238786048-md-79bb31b6a0:0001-0007",
+      "source_id": "linkedin-posts-2020-05-31-6672708897238786048-md-79bb31b6a0",
+      "path": "linkedin/posts/2020-05-31-6672708897238786048.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "New Land Rover Defender Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover Defender"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6674922922764722176' date: '2020-06-06T06:40:38.858Z' url: https://www.linkedin.com/posts/yannthepaut_defender-landrover-newdefender-activity-6674922922764722176-Jx3q likes: 4 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-06-06-6674922922764722176-md-bd9356aaff:0001-0007",
+      "source_id": "linkedin-posts-2020-06-06-6674922922764722176-md-bd9356aaff",
+      "path": "linkedin/posts/2020-06-06-6674922922764722176.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "New Defender D240 First Edition demonstrator",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Defender D240 First Edition"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6673794143786975232' date: '2020-06-03T03:55:16.978Z' url: https://www.linkedin.com/posts/yannthepaut_our-new-defender-d240-first-edition-demonstrator-activity-6673794143786975232-X13x likes: 7 comments: 1 ---",
+      "item_id": "linkedin-posts-2020-06-03-6673794143786975232-md-91c37ddaf4:0001-0007",
+      "source_id": "linkedin-posts-2020-06-03-6673794143786975232-md-91c37ddaf4",
+      "path": "linkedin/posts/2020-06-03-6673794143786975232.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Defender 110 D240 SE Showcase",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Defender 110 D240 SE"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6677792818464866304' date: '2020-06-14T04:44:35.313Z' url: https://www.linkedin.com/posts/yannthepaut_another-stunning-defender-110-d240-se-has-activity-6677792818464866304-T0Ti likes: 10 comments: 1 ---",
+      "item_id": "linkedin-posts-2020-06-14-6677792818464866304-md-29f43a7775:0001-0007",
+      "source_id": "linkedin-posts-2020-06-14-6677792818464866304-md-29f43a7775",
+      "path": "linkedin/posts/2020-06-14-6677792818464866304.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Seamless digital buying experience",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "digital buying experience"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6677531409696993280' date: '2020-06-13T11:25:50.606Z' url: https://www.linkedin.com/posts/yannthepaut_seamless-digital-buying-experience-while-activity-6677531409696993280-WglV likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-06-13-6677531409696993280-md-f5d5d542f2:0001-0007",
+      "source_id": "linkedin-posts-2020-06-13-6677531409696993280-md-f5d5d542f2",
+      "path": "linkedin/posts/2020-06-13-6677531409696993280.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Stay safe, be kind, and stay well message",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "wellbeing and community support"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6676699757370466304' date: '2020-06-11T04:21:09.240Z' url: https://www.linkedin.com/posts/yannthepaut_staysafe-bekind-staywell-activity-6676699757370466304-grHC likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-06-11-6676699757370466304-md-33957db0dd:0001-0007",
+      "source_id": "linkedin-posts-2020-06-11-6676699757370466304-md-33957db0dd",
+      "path": "linkedin/posts/2020-06-11-6676699757370466304.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Anticipation and waiting list concerns for the new Defender",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover Defender"
+        },
+        {
+          "facet": "situation",
+          "label": "vehicle waiting list concerns"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 12
+      },
+      "quote": "Fantastic vehicle in a great environment. So many friends can’t wait to see the car and take to its playground, the dunes. Hopefully it is arriving soon! I am afraid of the waiting list though ...",
+      "item_id": "linkedin-posts-2020-06-18-fantastic-vehicle-in-a-great-md-7c23a813ee:0009-0012",
+      "source_id": "linkedin-posts-2020-06-18-fantastic-vehicle-in-a-great-md-7c23a813ee",
+      "path": "linkedin/posts/2020-06-18-fantastic-vehicle-in-a-great.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Congratulations to Professor Gerry McGovern",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Gerry McGovern"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6686396588769738752' date: '2020-07-07T22:32:54.004Z' url: https://www.linkedin.com/posts/yannthepaut_congratulations-to-professor-gerry-mcgovern-activity-6686396588769738752--D8w likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-07-07-6686396588769738752-md-7b78592249:0001-0007",
+      "source_id": "linkedin-posts-2020-07-07-6686396588769738752-md-7b78592249",
+      "path": "linkedin/posts/2020-07-07-6686396588769738752.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover Defender Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover Defender"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6682347121783398400' date: '2020-06-26T18:21:45.839Z' url: https://www.linkedin.com/posts/yannthepaut_landrover-defender-landroverdefender-activity-6682347121783398400-HuEV likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-06-26-6682347121783398400-md-65eb54a416:0001-0007",
+      "source_id": "linkedin-posts-2020-06-26-6682347121783398400-md-65eb54a416",
+      "path": "linkedin/posts/2020-06-26-6682347121783398400.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Defender Available for Sale",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "vehicle availability"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6687031465168916480' date: '2020-07-09T16:35:40.333Z' url: https://www.linkedin.com/posts/yannthepaut_another-stunning-defender-is-now-available-activity-6687031465168916480-yBlU likes: 14 comments: 1 ---",
+      "item_id": "linkedin-posts-2020-07-09-6687031465168916480-md-904e9a0388:0001-0007",
+      "source_id": "linkedin-posts-2020-07-09-6687031465168916480-md-904e9a0388",
+      "path": "linkedin/posts/2020-07-09-6687031465168916480.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Testing the New Defender",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "vehicle testing"
+        },
+        {
+          "facet": "activity",
+          "label": "test drive"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Time to test the Beast!",
+      "item_id": "linkedin-posts-2020-06-24-time-to-test-the-beast-md-5f743e2f00:0009-0009",
+      "source_id": "linkedin-posts-2020-06-24-time-to-test-the-beast-md-5f743e2f00",
+      "path": "linkedin/posts/2020-06-24-time-to-test-the-beast.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Sale of matt black item and inventory update",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "inventory updates"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6689862688115310592' date: '2020-07-17T12:05:56.485Z' url: https://www.linkedin.com/posts/yannthepaut_the-matt-black-sold-almost-immediately-so-activity-6689862688115310592-ogWv likes: 13 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-07-17-6689862688115310592-md-9598aa1938:0001-0007",
+      "source_id": "linkedin-posts-2020-07-17-6689862688115310592-md-9598aa1938",
+      "path": "linkedin/posts/2020-07-17-6689862688115310592.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn post about defender",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "defender"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6687219166706991104' date: '2020-07-10T05:01:31.867Z' url: https://www.linkedin.com/posts/yannthepaut_defender-activity-6687219166706991104-w6PE likes: 3 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-07-10-6687219166706991104-md-fdc7f2c871:0001-0007",
+      "source_id": "linkedin-posts-2020-07-10-6687219166706991104-md-fdc7f2c871",
+      "path": "linkedin/posts/2020-07-10-6687219166706991104.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Jaguar post link sharing",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "social media sharing"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6688086429026816000' date: '2020-07-12T14:27:43.317Z' url: https://www.linkedin.com/posts/yannthepaut_jaguar-on-twitter-activity-6688086429026816000-YoIA likes: 0 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-07-12-6688086429026816000-md-43cca9df16:0001-0007",
+      "source_id": "linkedin-posts-2020-07-12-6688086429026816000-md-43cca9df16",
+      "path": "linkedin/posts/2020-07-12-6688086429026816000.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Jaguar Land Rover engine family is expanding",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive engine manufacturing"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Jaguar Land Rover engine family is expanding !",
+      "item_id": "linkedin-posts-2020-07-18-jaguar-land-rover-engine-family-md-09092477fb:0009-0009",
+      "source_id": "linkedin-posts-2020-07-18-jaguar-land-rover-engine-family-md-09092477fb",
+      "path": "linkedin/posts/2020-07-18-jaguar-land-rover-engine-family.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Interesting concept",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "electric and off-road vehicles"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Interesting concept.",
+      "item_id": "linkedin-posts-2020-07-24-interesting-concept-md-e359e7033a:0009-0009",
+      "source_id": "linkedin-posts-2020-07-24-interesting-concept-md-e359e7033a",
+      "path": "linkedin/posts/2020-07-24-interesting-concept.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover Defender 4x4",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover Defender"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Simply the Best 4X4XFAR....",
+      "item_id": "linkedin-posts-2020-07-27-simply-the-best-4x4xfar-md-df1c80b13a:0009-0009",
+      "source_id": "linkedin-posts-2020-07-27-simply-the-best-4x4xfar-md-df1c80b13a",
+      "path": "linkedin/posts/2020-07-27-simply-the-best-4x4xfar.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Alfardan Premium Motors Jaguar Land Rover Showroom Experience in Doha",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive showroom experience"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Can it simply be the best Jaguar Land Rover showroom in the world? Surely worth a visit if you pass by Doha, the Alfardan Premium Motors team will provide the best experience in the world.",
+      "item_id": "linkedin-posts-2020-07-21-can-it-simply-be-the-md-58c1f19a84:0009-0009",
+      "source_id": "linkedin-posts-2020-07-21-can-it-simply-be-the-md-58c1f19a84",
+      "path": "linkedin/posts/2020-07-21-can-it-simply-be-the.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Jaguar I-Pace single charge mileage record performance",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "electric vehicle range performance"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Interesting performance",
+      "item_id": "linkedin-posts-2020-08-22-interesting-performance-md-5aa9d3faec:0009-0009",
+      "source_id": "linkedin-posts-2020-08-22-interesting-performance-md-5aa9d3faec",
+      "path": "linkedin/posts/2020-08-22-interesting-performance.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Bespoke Department in Leeds Project Highlight",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "bespoke department operations"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6710752143940300800' date: '2020-09-13T03:33:10.861Z' url: https://www.linkedin.com/posts/yannthepaut_our-bespoke-department-in-leeds-have-done-activity-6710752143940300800-3ArK likes: 12 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-09-13-6710752143940300800-md-f1f238d2de:0001-0007",
+      "source_id": "linkedin-posts-2020-09-13-6710752143940300800-md-f1f238d2de",
+      "path": "linkedin/posts/2020-09-13-6710752143940300800.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Retrofit and Agence Sergeant Paper post metadata",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "retrofit"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6705553324193673217' date: '2020-08-29T19:14:55.644Z' url: https://www.linkedin.com/posts/yannthepaut_retrofit-agencesergeantpaper-activity-6705553324193673217-B4EX likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-08-29-6705553324193673217-md-022c390209:0001-0007",
+      "source_id": "linkedin-posts-2020-08-29-6705553324193673217-md-022c390209",
+      "path": "linkedin/posts/2020-08-29-6705553324193673217.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Vision and leadership post metadata",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "leadership"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6706492846964264960' date: '2020-09-01T09:28:15.328Z' url: https://www.linkedin.com/posts/yannthepaut_vision-leadership-activity-6706492846964264960-oeRj likes: 4 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-09-01-6706492846964264960-md-238562a105:0001-0007",
+      "source_id": "linkedin-posts-2020-09-01-6706492846964264960-md-238562a105",
+      "path": "linkedin/posts/2020-09-01-6706492846964264960.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Impression of the Land Rover Defender",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover Defender"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Very impressive. 4X4XFAR !!!",
+      "item_id": "linkedin-posts-2020-08-03-very-impressive-4x4xfar-md-931869478a:0009-0009",
+      "source_id": "linkedin-posts-2020-08-03-very-impressive-4x4xfar-md-931869478a",
+      "path": "linkedin/posts/2020-08-03-very-impressive-4x4xfar.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Bordeaux Wine Harvest",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "wine harvest"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6710879788254425088' date: '2020-09-13T12:00:23.637Z' url: https://www.linkedin.com/posts/yannthepaut_harvest-bordeaux-wine-activity-6710879788254425088-id5S likes: 0 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-09-13-6710879788254425088-md-6517d3737c:0001-0007",
+      "source_id": "linkedin-posts-2020-09-13-6710879788254425088-md-6517d3737c",
+      "path": "linkedin/posts/2020-09-13-6710879788254425088.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Superbe .... et Français!",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "French luxury watches"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Superbe .... et Français!",
+      "item_id": "linkedin-posts-2020-09-08-superbe-et-fran-ais-md-8b292d79e3:0009-0009",
+      "source_id": "linkedin-posts-2020-09-08-superbe-et-fran-ais-md-8b292d79e3",
+      "path": "linkedin/posts/2020-09-08-superbe-et-français.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "World EV Day and Defender PHEV Announcement",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "electric vehicles"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6709495473671172096' date: '2020-09-09T16:19:37.321Z' url: https://www.linkedin.com/posts/yannthepaut_worldevday-defenderphev-destinationzero-activity-6709495473671172096-NR6v likes: 4 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-09-09-6709495473671172096-md-742d678bd5:0001-0007",
+      "source_id": "linkedin-posts-2020-09-09-6709495473671172096-md-742d678bd5",
+      "path": "linkedin/posts/2020-09-09-6709495473671172096.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "New Jaguar F-PACE Impressions",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Jaguar F-PACE"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Just the way it should be. Perfect !",
+      "item_id": "linkedin-posts-2020-09-15-just-the-way-it-should-md-e4451310ec:0009-0009",
+      "source_id": "linkedin-posts-2020-09-15-just-the-way-it-should-md-e4451310ec",
+      "path": "linkedin/posts/2020-09-15-just-the-way-it-should.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Inspiring video reaction",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "inspirational content"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Very inspiring video",
+      "item_id": "linkedin-posts-2020-09-23-very-inspiring-video-md-00b9e69b39:0009-0009",
+      "source_id": "linkedin-posts-2020-09-23-very-inspiring-video-md-00b9e69b39",
+      "path": "linkedin/posts/2020-09-23-very-inspiring-video.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Jaguar F-Pace LinkedIn Post Metadata",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Jaguar F-Pace"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6711870179648774144' date: '2020-09-16T05:35:51.346Z' url: https://www.linkedin.com/posts/yannthepaut_jaguar-fpace-activity-6711870179648774144-ckrM likes: 14 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-09-16-6711870179648774144-md-20aae3e806:0001-0007",
+      "source_id": "linkedin-posts-2020-09-16-6711870179648774144-md-20aae3e806",
+      "path": "linkedin/posts/2020-09-16-6711870179648774144.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "La nouvelle Jaguar XF",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Jaguar XF"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6719899622610898944' date: '2020-10-08T09:21:59.728Z' url: https://www.linkedin.com/posts/yannthepaut_la-nouvelle-jaguar-xf-%C3%A9l%C3%A9gante-luxueuse-activity-6719899622610898944-4U-z likes: 3 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-10-08-6719899622610898944-md-df2f5fce3c:0001-0007",
+      "source_id": "linkedin-posts-2020-10-08-6719899622610898944-md-df2f5fce3c",
+      "path": "linkedin/posts/2020-10-08-6719899622610898944.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "The Stunning All-New Jaguar XF Arrival",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Jaguar XF"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6720026034974027776' date: '2020-10-08T17:44:18.784Z' url: https://www.linkedin.com/posts/yannthepaut_the-stunning-all-new-jaguar-xf-arriving-activity-6720026034974027776-Kwsq likes: 6 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-10-08-6720026034974027776-md-586517641e:0001-0007",
+      "source_id": "linkedin-posts-2020-10-08-6720026034974027776-md-586517641e",
+      "path": "linkedin/posts/2020-10-08-6720026034974027776.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "New Jaguar F-PACE Plug-in Hybrid Electric",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Jaguar F-PACE Plug-in Hybrid Electric"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6714091992122441729' date: '2020-09-22T08:44:32.719Z' url: https://www.linkedin.com/posts/yannthepaut_new-jaguar-f-pace-plug-in-hybrid-electric-activity-6714091992122441729--JTj likes: 6 comments: 0 --- Just Love it !",
+      "item_id": "linkedin-posts-2020-09-22-just-love-it-md-f74fe1a672:0001-0009",
+      "source_id": "linkedin-posts-2020-09-22-just-love-it-md-f74fe1a672",
+      "path": "linkedin/posts/2020-09-22-just-love-it.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Praise for initiative",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "initiative recognition"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Beautiful and a great initiative !",
+      "item_id": "linkedin-posts-2020-10-19-beautiful-and-a-great-initiative-md-3d1b295ff4:0009-0009",
+      "source_id": "linkedin-posts-2020-10-19-beautiful-and-a-great-initiative-md-3d1b295ff4",
+      "path": "linkedin/posts/2020-10-19-beautiful-and-a-great-initiative.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Bottoms Up draft beer system commentary",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Bottoms Up draft beer system"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6724902533547991040' date: '2020-10-22T04:41:46.645Z' url: https://www.linkedin.com/posts/yannthepaut_the-bottoms-up-draft-beer-system-is-the-most-activity-6724902533547991040-9tdB likes: 3 comments: 0 --- Excellent !",
+      "item_id": "linkedin-posts-2020-10-22-excellent-md-fde81d749e:0001-0009",
+      "source_id": "linkedin-posts-2020-10-22-excellent-md-fde81d749e",
+      "path": "linkedin/posts/2020-10-22-excellent.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover success in Qatar",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover success"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 10
+      },
+      "quote": "Excellent ! Continuing Land Rover success in Qatar",
+      "item_id": "linkedin-posts-2020-12-12-excellent-continuing-land-rover-success-md-1e8a3e46f1:0009-0010",
+      "source_id": "linkedin-posts-2020-12-12-excellent-continuing-land-rover-success-md-1e8a3e46f1",
+      "path": "linkedin/posts/2020-12-12-excellent-continuing-land-rover-success.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Jaguar Land Rover returns to profit and generates positive cash flow",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Jaguar Land Rover financial recovery"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6727839958163312640' date: '2020-10-30T07:14:03.248Z' url: https://www.linkedin.com/posts/yannthepaut_jaguar-land-rover-returns-to-profit-and-generates-activity-6727839958163312640-oGak likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-10-30-6727839958163312640-md-d465bf1a18:0001-0007",
+      "source_id": "linkedin-posts-2020-10-30-6727839958163312640-md-d465bf1a18",
+      "path": "linkedin/posts/2020-10-30-6727839958163312640.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover Defender Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover Defender"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6736646436261269505' date: '2020-11-23T14:27:51.243Z' url: https://www.linkedin.com/posts/yannthepaut_landrover-defender-epic-activity-6736646436261269505-VHIu likes: 28 comments: 1 ---",
+      "item_id": "linkedin-posts-2020-11-23-6736646436261269505-md-707e73049d:0001-0007",
+      "source_id": "linkedin-posts-2020-11-23-6736646436261269505-md-707e73049d",
+      "path": "linkedin/posts/2020-11-23-6736646436261269505.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Smeia Pre-order Launch Announcement",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "pre-order launch"
+        },
+        {
+          "facet": "activity",
+          "label": "product announcement"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6739981061377282049' date: '2020-12-02T19:18:27.825Z' url: https://www.linkedin.com/posts/yannthepaut_smeia-lance-en-pr%C3%A9-commande-son-tout-nouveau-activity-6739981061377282049-0-9d likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-12-02-6739981061377282049-md-667604c83e:0001-0007",
+      "source_id": "linkedin-posts-2020-12-02-6739981061377282049-md-667604c83e",
+      "path": "linkedin/posts/2020-12-02-6739981061377282049.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Sherwood Green Jaguar",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Sherwood Green Jaguar"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6742877432207970304' date: '2020-12-10T19:07:36.443Z' url: https://www.linkedin.com/posts/yannthepaut_sherwood-green-jaguar-activity-6742877432207970304-B0uT likes: 0 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-12-10-6742877432207970304-md-567988c8cf:0001-0007",
+      "source_id": "linkedin-posts-2020-12-10-6742877432207970304-md-567988c8cf",
+      "path": "linkedin/posts/2020-12-10-6742877432207970304.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover Defender Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover Defender"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6740557689836863488' date: '2020-12-04T09:29:46.763Z' url: https://www.linkedin.com/posts/yannthepaut_defender-car-landrover-activity-6740557689836863488-5j6d likes: 4 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-12-04-6740557689836863488-md-4d59c4df67:0001-0007",
+      "source_id": "linkedin-posts-2020-12-04-6740557689836863488-md-4d59c4df67",
+      "path": "linkedin/posts/2020-12-04-6740557689836863488.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Superbement sportive et luxueuse",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "luxury car design"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Superbement sportive et luxueuse !",
+      "item_id": "linkedin-posts-2020-10-13-superbement-sportive-et-luxueuse-md-351399073b:0009-0009",
+      "source_id": "linkedin-posts-2020-10-13-superbement-sportive-et-luxueuse-md-351399073b",
+      "path": "linkedin/posts/2020-10-13-superbement-sportive-et-luxueuse.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Qatar Foundation Golf Championship post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Qatar Foundation Golf Championship"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6743601941781221377' date: '2020-12-12T19:06:32.986Z' url: https://www.linkedin.com/posts/yannthepaut_qatar-foundation-golf-championship-presented-activity-6743601941781221377-QyuS likes: 7 comments: 0 --- Looks super cool!",
+      "item_id": "linkedin-posts-2020-12-12-looks-super-cool-md-833f5172ef:0001-0009",
+      "source_id": "linkedin-posts-2020-12-12-looks-super-cool-md-833f5172ef",
+      "path": "linkedin/posts/2020-12-12-looks-super-cool.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Year-End Reflection and Wrap-Up",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "year-end reflection"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6747391086953545728' date: '2020-12-23T06:03:15.594Z' url: https://www.linkedin.com/posts/yannthepaut_as-2020-draws-to-a-close-i-wanted-to-take-activity-6747391086953545728-iawK likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-12-23-6747391086953545728-md-9387e70aee:0001-0007",
+      "source_id": "linkedin-posts-2020-12-23-6747391086953545728-md-9387e70aee",
+      "path": "linkedin/posts/2020-12-23-6747391086953545728.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Jaguar I-Pace performance story",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Jaguar I-Pace"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Excellent I-Pace story .... and demonstrated performance!",
+      "item_id": "linkedin-posts-2020-12-31-excellent-i-pace-story-and-demonstrated-md-f95f5bf51b:0009-0009",
+      "source_id": "linkedin-posts-2020-12-31-excellent-i-pace-story-and-demonstrated-md-f95f5bf51b",
+      "path": "linkedin/posts/2020-12-31-excellent-i-pace-story-and-demonstrated.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Making Customers Feel Special at Alfardan Premium Motors",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "customer experience"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 10
+      },
+      "quote": "One of Jaguar Land Rover key values is to make the customer feel special. With Alfardan Premium Motors this value goes way Above and Beyond! Congratulations to Samer and his Team!",
+      "item_id": "linkedin-posts-2020-12-15-one-of-jaguar-land-rover-md-75fd17c055:0009-0010",
+      "source_id": "linkedin-posts-2020-12-15-one-of-jaguar-land-rover-md-75fd17c055",
+      "path": "linkedin/posts/2020-12-15-one-of-jaguar-land-rover.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "New Year Greeting",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "New Year greetings"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Happy new Year!",
+      "item_id": "linkedin-posts-2020-12-31-happy-new-year-md-3c11b1eaf1:0009-0009",
+      "source_id": "linkedin-posts-2020-12-31-happy-new-year-md-3c11b1eaf1",
+      "path": "linkedin/posts/2020-12-31-happy-new-year.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Expo 2020 Dubai Update",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Expo 2020"
+        },
+        {
+          "facet": "activity",
+          "label": "social media update"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6750695910130364417' date: '2021-01-01T08:55:26.840Z' url: https://www.linkedin.com/posts/yannthepaut_mydubai-expo2020-activity-6750695910130364417-Qham likes: 3 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-01-01-6750695910130364417-md-c512b062eb:0001-0007",
+      "source_id": "linkedin-posts-2021-01-01-6750695910130364417-md-c512b062eb",
+      "path": "linkedin/posts/2021-01-01-6750695910130364417.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Logistics in Dakar",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "logistics"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6747585196859658240' date: '2020-12-23T18:54:35.002Z' url: https://www.linkedin.com/posts/yannthepaut_logistics-dakar-activity-6747585196859658240-R-Vz likes: 25 comments: 0 ---",
+      "item_id": "linkedin-posts-2020-12-23-6747585196859658240-md-d46f26bc1b:0001-0007",
+      "source_id": "linkedin-posts-2020-12-23-6747585196859658240-md-d46f26bc1b",
+      "path": "linkedin/posts/2020-12-23-6747585196859658240.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "First desert drive with the Land Rover Defender",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover Defender performance"
+        },
+        {
+          "facet": "activity",
+          "label": "desert driving"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "First desert drive with my new Defender. I could not wait, could not resist. Without any surprises, the Defender was a real delight to drive, perfect balance of efficiency, power, precision and comfort in a wonderful design!",
+      "item_id": "linkedin-posts-2021-01-09-first-desert-drive-with-my-md-13e993ff83:0009-0009",
+      "source_id": "linkedin-posts-2021-01-09-first-desert-drive-with-my-md-13e993ff83",
+      "path": "linkedin/posts/2021-01-09-first-desert-drive-with-my.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Impressive vision of the future",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Sono Motors Sion"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Impressive vision of the future ! And it is coming now !!!",
+      "item_id": "linkedin-posts-2021-01-27-impressive-vision-of-the-future-md-1bcfb3df50:0009-0009",
+      "source_id": "linkedin-posts-2021-01-27-impressive-vision-of-the-future-md-1bcfb3df50",
+      "path": "linkedin/posts/2021-01-27-impressive-vision-of-the-future.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Great achievement during the pandemic",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "achievement"
+        },
+        {
+          "facet": "situation",
+          "label": "pandemic"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Great achievement!",
+      "item_id": "linkedin-posts-2021-01-29-great-achievement-md-a89758e0da:0009-0009",
+      "source_id": "linkedin-posts-2021-01-29-great-achievement-md-a89758e0da",
+      "path": "linkedin/posts/2021-01-29-great-achievement.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Citroën Automobile Advertisement Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive advertising"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6753901650257162240' date: '2021-01-10T05:13:54.846Z' url: https://www.linkedin.com/posts/yannthepaut_citroen-pub-automobile-activity-6753901650257162240-fImi likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-01-10-6753901650257162240-md-1d15909f59:0001-0007",
+      "source_id": "linkedin-posts-2021-01-10-6753901650257162240-md-1d15909f59",
+      "path": "linkedin/posts/2021-01-10-6753901650257162240.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn post metadata and activity update",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "social media metadata"
+        },
+        {
+          "facet": "activity",
+          "label": "post tracking"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 8
+      },
+      "quote": "--- id: '6753901341770301440' date: '2021-01-10T05:12:41.297Z' url: https://www.linkedin.com/posts/yannthepaut_activity-6753901341770301440-8k_W likes: 37 comments: 1 images_count: 6 ---",
+      "item_id": "linkedin-posts-2021-01-10-6753901341770301440-md-fd95a53b79:0001-0008",
+      "source_id": "linkedin-posts-2021-01-10-6753901341770301440-md-fd95a53b79",
+      "path": "linkedin/posts/2021-01-10-6753901341770301440.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Le rétrofit sur France 2 et Télématin",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "retrofit"
+        },
+        {
+          "facet": "activity",
+          "label": "media coverage"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6764974364057206784' date: '2021-02-09T18:32:55.537Z' url: https://www.linkedin.com/posts/yannthepaut_le-retrofit-sur-france-2-et-t%C3%A9l%C3%A9-matin-activity-6764974364057206784-BU6V likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-02-09-6764974364057206784-md-e298e60d54:0001-0007",
+      "source_id": "linkedin-posts-2021-02-09-6764974364057206784-md-e298e60d54",
+      "path": "linkedin/posts/2021-02-09-6764974364057206784.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Land Rover Defender Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Land Rover Defender"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6768762181241589760' date: '2021-02-20T05:24:21.528Z' url: https://www.linkedin.com/posts/yannthepaut_landrover-defender-landroverdefender-activity-6768762181241589760-7VKY likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-02-20-6768762181241589760-md-3c266c90af:0001-0007",
+      "source_id": "linkedin-posts-2021-02-20-6768762181241589760-md-3c266c90af",
+      "path": "linkedin/posts/2021-02-20-6768762181241589760.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Automotive showroom in Tunisia",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "showroom design"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Fantastic showroom in Tunisia. For sure the nicest automotive showroom in the country all brands included. Congratulations !",
+      "item_id": "linkedin-posts-2021-02-21-fantastic-showroom-in-tunisia-for-md-88abdc7071:0009-0009",
+      "source_id": "linkedin-posts-2021-02-21-fantastic-showroom-in-tunisia-for-md-88abdc7071",
+      "path": "linkedin/posts/2021-02-21-fantastic-showroom-in-tunisia-for.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Superbe performance. Allez les bleus !!!!",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "French Rugby Team (XV de France)"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Superbe performance. Allez les bleus !!!!",
+      "item_id": "linkedin-posts-2021-03-21-superbe-performance-allez-les-bleus-md-31580e5e5d:0009-0009",
+      "source_id": "linkedin-posts-2021-03-21-superbe-performance-allez-les-bleus-md-31580e5e5d",
+      "path": "linkedin/posts/2021-03-21-superbe-performance-allez-les-bleus.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "World Tennis Day Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "World Tennis Day"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6775114685143375872' date: '2021-03-09T18:06:56.482Z' url: https://www.linkedin.com/posts/yannthepaut_journaezemondialedutennis-activity-6775114685143375872-4N6u likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-03-09-6775114685143375872-md-4c1f212379:0001-0007",
+      "source_id": "linkedin-posts-2021-03-09-6775114685143375872-md-4c1f212379",
+      "path": "linkedin/posts/2021-03-09-6775114685143375872.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn Post Metadata",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "social media metadata"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6768763326831857664' date: '2021-02-20T05:28:54.658Z' url: https://www.linkedin.com/posts/yannthepaut_dubai-activity-6768763326831857664-MRz1 likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-02-20-6768763326831857664-md-7c288436c9:0001-0007",
+      "source_id": "linkedin-posts-2021-02-20-6768763326831857664-md-7c288436c9",
+      "path": "linkedin/posts/2021-02-20-6768763326831857664.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Bravo à L'Équipe Alpha",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "team congratulations"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Excellent et Bravo a L'Equipe Alpha!",
+      "item_id": "linkedin-posts-2021-03-27-excellent-et-bravo-a-lequipe-md-6f84070afa:0009-0009",
+      "source_id": "linkedin-posts-2021-03-27-excellent-et-bravo-a-lequipe-md-6f84070afa",
+      "path": "linkedin/posts/2021-03-27-excellent-et-bravo-a-lequipe.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Augmented Reality Cards as a Training Tool",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "augmented reality"
+        },
+        {
+          "facet": "activity",
+          "label": "training"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Amazing training tool!",
+      "item_id": "linkedin-posts-2021-03-19-amazing-training-tool-md-6c800d9f99:0009-0009",
+      "source_id": "linkedin-posts-2021-03-19-amazing-training-tool-md-6c800d9f99",
+      "path": "linkedin/posts/2021-03-19-amazing-training-tool.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Electric vehicle conversion kit update",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "electric vehicle conversion kits"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6775112011194880000' date: '2021-03-09T17:56:18.963Z' url: https://www.linkedin.com/posts/yannthepaut_rfit-electrickit-kitdeconversion-activity-6775112011194880000-_46U likes: 5 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-03-09-6775112011194880000-md-1c0bcfb7ab:0001-0007",
+      "source_id": "linkedin-posts-2021-03-09-6775112011194880000-md-1c0bcfb7ab",
+      "path": "linkedin/posts/2021-03-09-6775112011194880000.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Amazing story",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "kindness and gratitude"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Amazing story",
+      "item_id": "linkedin-posts-2021-04-07-amazing-story-md-2772e59cf9:0009-0009",
+      "source_id": "linkedin-posts-2021-04-07-amazing-story-md-2772e59cf9",
+      "path": "linkedin/posts/2021-04-07-amazing-story.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Motormindz Global Industry Consulting Presence Expansion",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "consulting expansion"
+        },
+        {
+          "facet": "activity",
+          "label": "press release"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6790702319643181056' date: '2021-04-21T18:26:38.151Z' url: https://www.linkedin.com/posts/yannthepaut_httpwwwprnewswirecomnews-releasesmotormindz-expands-global-industry-consulting-presence-to-over-activity-6790702319643181056-A3zS likes: 0 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-04-21-6790702319643181056-md-a6289bc52b:0001-0007",
+      "source_id": "linkedin-posts-2021-04-21-6790702319643181056-md-a6289bc52b",
+      "path": "linkedin/posts/2021-04-21-6790702319643181056.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "No drama",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "workplace culture"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6796760208677855232' date: '2021-05-08T11:38:31.447Z' url: https://www.linkedin.com/posts/yannthepaut_no-drama-activity-6796760208677855232-jLoT likes: 0 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-05-08-6796760208677855232-md-1f74c02466:0001-0007",
+      "source_id": "linkedin-posts-2021-05-08-6796760208677855232-md-1f74c02466",
+      "path": "linkedin/posts/2021-05-08-6796760208677855232.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Guépards en Inde dans le village de Siriholini",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "cheetah sightings in India"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6795574586160254976' date: '2021-05-05T05:07:17.011Z' url: https://www.linkedin.com/posts/yannthepaut_gu%C3%A9pards-en-inde-dans-le-village-de-siriholini-activity-6795574586160254976-JT_o likes: 0 comments: 0 --- Incroyable !",
+      "item_id": "linkedin-posts-2021-05-05-incroyable-md-664f757190:0001-0009",
+      "source_id": "linkedin-posts-2021-05-05-incroyable-md-664f757190",
+      "path": "linkedin/posts/2021-05-05-incroyable.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "SpaceX Adventure and Pictures",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "SpaceX photography"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Amazing adventure and wonderful pictures !",
+      "item_id": "linkedin-posts-2021-04-24-amazing-adventure-and-wonderful-pictures-md-6e3a5c985a:0009-0009",
+      "source_id": "linkedin-posts-2021-04-24-amazing-adventure-and-wonderful-pictures-md-6e3a5c985a",
+      "path": "linkedin/posts/2021-04-24-amazing-adventure-and-wonderful-pictures.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Falcons accuracy in crossing post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Falcons accuracy in crossing"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6796758785986699264' date: '2021-05-08T11:32:52.251Z' url: https://www.linkedin.com/posts/yannthepaut_falcons-accuracy-in-crossing-activity-6796758785986699264-qPfB likes: 5 comments: 1 --- Really Nice !",
+      "item_id": "linkedin-posts-2021-05-08-really-nice-md-70f20e3aae:0001-0009",
+      "source_id": "linkedin-posts-2021-05-08-really-nice-md-70f20e3aae",
+      "path": "linkedin/posts/2021-05-08-really-nice.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "The last Range Rover Sport Ultimate Edition",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Range Rover Sport Ultimate Edition"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 10
+      },
+      "quote": "The last Range Rover Sport Ultimate Edition! Amazing!",
+      "item_id": "linkedin-posts-2021-04-28-the-last-range-rover-sport-md-9316d126cc:0009-0010",
+      "source_id": "linkedin-posts-2021-04-28-the-last-range-rover-sport-md-9316d126cc",
+      "path": "linkedin/posts/2021-04-28-the-last-range-rover-sport.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Himalaya viewed from space",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Himalaya from space"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6804499517598138368' date: '2021-05-29T20:11:46.483Z' url: https://www.linkedin.com/posts/yannthepaut_lhimalaya-vue-depuis-lespace-voir-une-activity-6804499517598138368-8k4V likes: 2 comments: 0 --- Beautiful !",
+      "item_id": "linkedin-posts-2021-05-29-beautiful-md-ec45730047:0001-0009",
+      "source_id": "linkedin-posts-2021-05-29-beautiful-md-ec45730047",
+      "path": "linkedin/posts/2021-05-29-beautiful.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Respect Kjaer: Be Human and Be Brave",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "leadership and compassion"
+        },
+        {
+          "facet": "situation",
+          "label": "crisis response"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6810558519599734784' date: '2021-06-15T13:28:05.131Z' url: https://www.linkedin.com/posts/yannthepaut_respectkjaer-behuman-bebrave-activity-6810558519599734784-Q3NN likes: 4 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-06-15-6810558519599734784-md-fae69e6e4a:0001-0007",
+      "source_id": "linkedin-posts-2021-06-15-6810558519599734784-md-fae69e6e4a",
+      "path": "linkedin/posts/2021-06-15-6810558519599734784.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Future Outlook on Electric Car Charging",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "electric car charging"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Amazing future ahead !",
+      "item_id": "linkedin-posts-2021-06-22-amazing-future-ahead-md-98b252e876:0009-0009",
+      "source_id": "linkedin-posts-2021-06-22-amazing-future-ahead-md-98b252e876",
+      "path": "linkedin/posts/2021-06-22-amazing-future-ahead.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "24 Hours of Le Mans Peugeot 905 Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "24 Hours of Le Mans"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6812344403529609216' date: '2021-06-20T11:44:33.040Z' url: https://www.linkedin.com/posts/yannthepaut_24hoursoflemans-peugeot905-peugeot905-activity-6812344403529609216-8gR7 likes: 0 comments: 0 --- 👍👍👍",
+      "item_id": "linkedin-posts-2021-06-20-6812344403529609216-md-7fd646afed:0001-0009",
+      "source_id": "linkedin-posts-2021-06-20-6812344403529609216-md-7fd646afed",
+      "path": "linkedin/posts/2021-06-20-6812344403529609216.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Mercedes-Benz vs Jaguar advertisement humor",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "competitor advertising"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6816598186778468352' date: '2021-07-02T05:27:33.998Z' url: https://www.linkedin.com/posts/yannthepaut_mercedes-benz-vs-jaguar-activity-6816598186778468352-sz6m likes: 3 comments: 0 --- That one was funny",
+      "item_id": "linkedin-posts-2021-07-02-that-one-was-funny-md-7c149ae196:0001-0009",
+      "source_id": "linkedin-posts-2021-07-02-that-one-was-funny-md-7c149ae196",
+      "path": "linkedin/posts/2021-07-02-that-one-was-funny.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "To the real heroes",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "tribute to first responders"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "To the real heroes",
+      "item_id": "linkedin-posts-2021-06-27-to-the-real-heroes-md-c9ea596bdc:0009-0009",
+      "source_id": "linkedin-posts-2021-06-27-to-the-real-heroes-md-c9ea596bdc",
+      "path": "linkedin/posts/2021-06-27-to-the-real-heroes.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Superbe ! (For plane lovers)",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Boeing 787 Dreamliner"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Superbe ! (For plane lovers)",
+      "item_id": "linkedin-posts-2021-05-31-superbe-for-plane-lovers-md-2c58c00691:0009-0009",
+      "source_id": "linkedin-posts-2021-05-31-superbe-for-plane-lovers-md-2c58c00691",
+      "path": "linkedin/posts/2021-05-31-superbe-for-plane-lovers.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Exciting challenge at Stellantis Lancia",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Stellantis Lancia"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6810267322687729664' date: '2021-06-14T18:10:58.377Z' url: https://www.linkedin.com/posts/yannthepaut_stellantis-lancia-activity-6810267322687729664-Qcx2 likes: 1 comments: 0 --- Very exciting challenge indeed !",
+      "item_id": "linkedin-posts-2021-06-14-very-exciting-challenge-indeed-md-f5db123cff:0001-0009",
+      "source_id": "linkedin-posts-2021-06-14-very-exciting-challenge-indeed-md-f5db123cff",
+      "path": "linkedin/posts/2021-06-14-very-exciting-challenge-indeed.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Interesting news",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "electric vehicles"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Interesting news.",
+      "item_id": "linkedin-posts-2021-07-06-interesting-news-md-79ebdac219:0009-0009",
+      "source_id": "linkedin-posts-2021-07-06-interesting-news-md-79ebdac219",
+      "path": "linkedin/posts/2021-07-06-interesting-news.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Amazing artificial diving spot",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "artificial diving attractions"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Looks fantastic !!!!! Amazing artificial diving spot !",
+      "item_id": "linkedin-posts-2021-07-08-looks-fantastic-amazing-artificial-divin-md-53e22e0c8a:0009-0009",
+      "source_id": "linkedin-posts-2021-07-08-looks-fantastic-amazing-artificial-divin-md-53e22e0c8a",
+      "path": "linkedin/posts/2021-07-08-looks-fantastic-amazing-artificial-divin.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Great testimony",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "testimonial"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Great testimony !",
+      "item_id": "linkedin-posts-2021-07-17-great-testimony-md-572c4c6d38:0009-0009",
+      "source_id": "linkedin-posts-2021-07-17-great-testimony-md-572c4c6d38",
+      "path": "linkedin/posts/2021-07-17-great-testimony.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "When I was 3 years old my biological father...",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "personal reflection"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6828332666379616256' date: '2021-08-03T14:36:11.951Z' url: https://www.linkedin.com/posts/yannthepaut_when-i-was-3-years-old-my-biological-father-activity-6828332666379616256-L-st likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-08-03-6828332666379616256-md-5147e70443:0001-0007",
+      "source_id": "linkedin-posts-2021-08-03-6828332666379616256-md-5147e70443",
+      "path": "linkedin/posts/2021-08-03-6828332666379616256.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Automotive Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive updates"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6824096298258440192' date: '2021-07-22T22:02:23.083Z' url: https://www.linkedin.com/posts/yannthepaut_automotive-sharjah-jeep-activity-6824096298258440192-wfti likes: 0 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-07-22-6824096298258440192-md-1377b4f7d9:0001-0007",
+      "source_id": "linkedin-posts-2021-07-22-6824096298258440192-md-1377b4f7d9",
+      "path": "linkedin/posts/2021-07-22-6824096298258440192.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Superbe performance",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Tokyo 2020 Olympics performance"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Superbe performance !!!",
+      "item_id": "linkedin-posts-2021-08-05-superbe-performance-md-9bb9056898:0009-0009",
+      "source_id": "linkedin-posts-2021-08-05-superbe-performance-md-9bb9056898",
+      "path": "linkedin/posts/2021-08-05-superbe-performance.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Peugeot 9X8 Back to Le Mans",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Peugeot 9X8"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6818797762604232705' date: '2021-07-08T07:07:53.741Z' url: https://www.linkedin.com/posts/yannthepaut_peugeot-9x8-back-to-le-mans-activity-6818797762604232705-3S7p likes: 6 comments: 0 --- Just superb …",
+      "item_id": "linkedin-posts-2021-07-08-just-superb-md-e304a3c146:0001-0009",
+      "source_id": "linkedin-posts-2021-07-08-just-superb-md-e304a3c146",
+      "path": "linkedin/posts/2021-07-08-just-superb.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Innovative Tool Recommendation",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "tool recommendation"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Looks like an excellent and innovative tool !",
+      "item_id": "linkedin-posts-2021-07-20-looks-like-an-excellent-and-md-1e08f5aca2:0009-0009",
+      "source_id": "linkedin-posts-2021-07-20-looks-like-an-excellent-and-md-1e08f5aca2",
+      "path": "linkedin/posts/2021-07-20-looks-like-an-excellent-and.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Vehicle retrofit and conversion update",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "vehicle retrofit"
+        },
+        {
+          "facet": "activity",
+          "label": "social media update"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6832284002129330176' date: '2021-08-14T12:17:23.806Z' url: https://www.linkedin.com/posts/yannthepaut_raeztrofit-rfit-conversion-activity-6832284002129330176-w0-8 likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-08-14-6832284002129330176-md-76b30922ab:0001-0007",
+      "source_id": "linkedin-posts-2021-08-14-6832284002129330176-md-76b30922ab",
+      "path": "linkedin/posts/2021-08-14-6832284002129330176.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Peugeot 9X8 Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Peugeot 9X8"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6834404834813198336' date: '2021-08-20T08:44:49.721Z' url: https://www.linkedin.com/posts/yannthepaut_peugeot9x8-activity-6834404834813198336-uYVY likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-08-20-6834404834813198336-md-e2e7ab5a4a:0001-0007",
+      "source_id": "linkedin-posts-2021-08-20-6834404834813198336-md-e2e7ab5a4a",
+      "path": "linkedin/posts/2021-08-20-6834404834813198336.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Mobile solar energy innovation",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "mobile solar energy"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6836538189352718336' date: '2021-08-26T06:02:01.079Z' url: https://www.linkedin.com/posts/yannthepaut_energy-everywhere-with-this-mobile-solar-activity-6836538189352718336-FpxB likes: 7 comments: 0 --- Excellent idea !",
+      "item_id": "linkedin-posts-2021-08-26-excellent-idea-md-719fa8c5b6:0001-0009",
+      "source_id": "linkedin-posts-2021-08-26-excellent-idea-md-719fa8c5b6",
+      "path": "linkedin/posts/2021-08-26-excellent-idea.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Amazing technology !!",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "manufacturing technology"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Amazing technology !!",
+      "item_id": "linkedin-posts-2021-09-09-amazing-technology-md-b93cbb08ce:0009-0009",
+      "source_id": "linkedin-posts-2021-09-09-amazing-technology-md-b93cbb08ce",
+      "path": "linkedin/posts/2021-09-09-amazing-technology.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Dario Costa's tunnel pass reaction",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "aerobatics stunt"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Impressive !",
+      "item_id": "linkedin-posts-2021-09-07-impressive-md-771632b5e9:0009-0009",
+      "source_id": "linkedin-posts-2021-09-07-impressive-md-771632b5e9",
+      "path": "linkedin/posts/2021-09-07-impressive.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Amazing performance from a production car",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "production car performance"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Amazing performance from a production car …",
+      "item_id": "linkedin-posts-2021-09-29-amazing-performance-from-a-production-md-be1ac081f5:0009-0009",
+      "source_id": "linkedin-posts-2021-09-29-amazing-performance-from-a-production-md-be1ac081f5",
+      "path": "linkedin/posts/2021-09-29-amazing-performance-from-a-production.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Jacques Chirac Quote and Post Metadata",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Jacques Chirac"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6843301534525194240' date: '2021-09-13T21:57:08.225Z' url: https://www.linkedin.com/posts/yannthepaut_mle-pr%C3%A9sident-jacques-chirac-a-%C3%A9t%C3%A9-le-premier-activity-6843301534525194240-awqi likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-09-13-6843301534525194240-md-383512799a:0001-0007",
+      "source_id": "linkedin-posts-2021-09-13-6843301534525194240-md-383512799a",
+      "path": "linkedin/posts/2021-09-13-6843301534525194240.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Defender taking a bath",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "off-road driving"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Defender taking a bath …",
+      "item_id": "linkedin-posts-2021-09-13-defender-taking-a-bath-md-a6d230640d:0009-0009",
+      "source_id": "linkedin-posts-2021-09-13-defender-taking-a-bath-md-a6d230640d",
+      "path": "linkedin/posts/2021-09-13-defender-taking-a-bath.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Fantastic visual effect",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "visual effects"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Fantastic visual effect !",
+      "item_id": "linkedin-posts-2021-09-14-fantastic-visual-effect-md-363cfdbc72:0009-0009",
+      "source_id": "linkedin-posts-2021-09-14-fantastic-visual-effect-md-363cfdbc72",
+      "path": "linkedin/posts/2021-09-14-fantastic-visual-effect.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Anticipation for Expo 2020 Dubai",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Expo 2020 Dubai"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "It is coming !!!!",
+      "item_id": "linkedin-posts-2021-09-29-it-is-coming-md-7b99b8b7c6:0009-0009",
+      "source_id": "linkedin-posts-2021-09-29-it-is-coming-md-7b99b8b7c6",
+      "path": "linkedin/posts/2021-09-29-it-is-coming.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Disabling vehicle safety features for film stunts",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "stunt driving"
+        },
+        {
+          "facet": "situation",
+          "label": "performing car stunts"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "They had to turn off safety feature to be able to do the stunts 😳😳😳",
+      "item_id": "linkedin-posts-2021-09-29-they-had-to-turn-off-md-9dbcb2db49:0009-0009",
+      "source_id": "linkedin-posts-2021-09-29-they-had-to-turn-off-md-9dbcb2db49",
+      "path": "linkedin/posts/2021-09-29-they-had-to-turn-off.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Citroën Autonomous Mobility Vision",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "autonomous mobility vision"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Will this be the future ?",
+      "item_id": "linkedin-posts-2021-09-29-will-this-be-the-future-md-1ff03372e3:0009-0009",
+      "source_id": "linkedin-posts-2021-09-29-will-this-be-the-future-md-1ff03372e3",
+      "path": "linkedin/posts/2021-09-29-will-this-be-the-future.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Inc. Real Talk—Leaning into Changing Consumer Behavior",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "changing consumer behavior"
+        },
+        {
+          "facet": "activity",
+          "label": "webinar registration"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 13
+      },
+      "quote": "--- id: '6850326682436440064' date: '2021-10-03T07:12:34.008Z' url: https://www.linkedin.com/posts/yannthepaut_inc-real-talkleaning-into-changing-consumer-activity-6850326682436440064-Ub3U likes: 0 comments: 0 article: title: Inc. Real Talk—Leaning into Changing Consumer Behavior subtitle: app.ingo.me link: https://app.ingo.me/q/e8l3b --- Join me for Inc. Real Talk—Leaning into Changing Consumer Behavior 10/6 at 3:00 PM ET. Free to attend! Register here https://lnkd.in/dNsdRT24",
+      "item_id": "linkedin-posts-2021-10-03-join-me-for-inc-real-md-e47b891ec8:0001-0013",
+      "source_id": "linkedin-posts-2021-10-03-join-me-for-inc-real-md-e47b891ec8",
+      "path": "linkedin/posts/2021-10-03-join-me-for-inc-real.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "UAE LinkedIn Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "social media engagement"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6852158842889883649' date: '2021-10-08T08:32:55.100Z' url: https://www.linkedin.com/posts/yannthepaut_uae-activity-6852158842889883649-uYBo likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-10-08-6852158842889883649-md-004685d75f:0001-0007",
+      "source_id": "linkedin-posts-2021-10-08-6852158842889883649-md-004685d75f",
+      "path": "linkedin/posts/2021-10-08-6852158842889883649.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Not to be missed",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Expo 2020 Dubai"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Not to be missed !",
+      "item_id": "linkedin-posts-2021-09-29-not-to-be-missed-md-1efee51c8b:0009-0009",
+      "source_id": "linkedin-posts-2021-09-29-not-to-be-missed-md-1efee51c8b",
+      "path": "linkedin/posts/2021-09-29-not-to-be-missed.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Impressive to see Morocco grow",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Morocco economic growth"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Impressive to see Morocco grow",
+      "item_id": "linkedin-posts-2021-10-11-impressive-to-see-morocco-grow-md-e682f15949:0009-0009",
+      "source_id": "linkedin-posts-2021-10-11-impressive-to-see-morocco-grow-md-e682f15949",
+      "path": "linkedin/posts/2021-10-11-impressive-to-see-morocco-grow.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Great spot for a coffee",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Ain Dubai"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Great spot for a coffee!",
+      "item_id": "linkedin-posts-2021-10-21-great-spot-for-a-coffee-md-7276c08e67:0009-0009",
+      "source_id": "linkedin-posts-2021-10-21-great-spot-for-a-coffee-md-7276c08e67",
+      "path": "linkedin/posts/2021-10-21-great-spot-for-a-coffee.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Jeep at SEMA",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "SEMA Jeep"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6860143486721638400' date: '2021-10-30T09:21:02.537Z' url: https://www.linkedin.com/posts/yannthepaut_jeep-sema-activity-6860143486721638400-ZOhe likes: 4 comments: 0 --- 👍👍👍",
+      "item_id": "linkedin-posts-2021-10-30-6860143486721638400-md-0ea42d56f1:0001-0009",
+      "source_id": "linkedin-posts-2021-10-30-6860143486721638400-md-0ea42d56f1",
+      "path": "linkedin/posts/2021-10-30-6860143486721638400.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "COVID’s Business Lessons Learned: Opportunities and Leadership in a Post Pandemic World",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "leadership in a post-pandemic world"
+        },
+        {
+          "facet": "activity",
+          "label": "virtual event"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 13
+      },
+      "quote": "--- id: '6857933385994657792' date: '2021-10-24T06:58:53.462Z' url: https://www.linkedin.com/posts/yannthepaut_covids-business-lessons-learned-opportunities-activity-6857933385994657792-6Roc likes: 5 comments: 0 article: title: 'COVID’s Business Lessons Learned: Opportunities and Leadership in a Post Pandemic World' subtitle: app.ingo.me link: https://app.ingo.me/q/1zx5b --- I'm excited to attend Inc.'s virtual event COVID’s Business Lessons Learned, Flip Side Opportunities, and Leadership in a ",
+      "item_id": "linkedin-posts-2021-10-24-im-excited-to-attend-incs-md-6a2abd0538:0001-0013",
+      "source_id": "linkedin-posts-2021-10-24-im-excited-to-attend-incs-md-6a2abd0538",
+      "path": "linkedin/posts/2021-10-24-im-excited-to-attend-incs.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Launching iCARe Automotive Consultancy",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive consultancy launch"
+        },
+        {
+          "facet": "activity",
+          "label": "business announcement"
+        }
+      ],
+      "span": {
+        "start_line": 13,
+        "end_line": 21
+      },
+      "quote": "After 24 years of Automotive experience including 15 in the Middle East - working primarily for OEMs in Sales, Marketing, Operations, Service & Parts, Network development and Audit - time came to give a new orientation to my career. To make my extensive experience more valuable and beneficial I have created iCARe my own automotive consultancy company - iCARe stands for International Consultancy in Automotive Resources FZ-LLC. This new challenge is extremely exciting and the first days of iCARe a",
+      "item_id": "linkedin-posts-2021-10-13-after-24-years-of-automotive-md-614ec3ef79:0013-0021",
+      "source_id": "linkedin-posts-2021-10-13-after-24-years-of-automotive-md-614ec3ef79",
+      "path": "linkedin/posts/2021-10-13-after-24-years-of-automotive.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Rugby Activity Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "rugby"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6869294244239032320' date: '2021-11-24T15:22:53.142Z' url: https://www.linkedin.com/posts/yannthepaut_rugby-activity-6869294244239032320-kBVk likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-11-24-6869294244239032320-md-951ce63b45:0001-0007",
+      "source_id": "linkedin-posts-2021-11-24-6869294244239032320-md-951ce63b45",
+      "path": "linkedin/posts/2021-11-24-6869294244239032320.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Internship Activity Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "internship"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6866798229904728065' date: '2021-11-17T18:04:36.951Z' url: https://www.linkedin.com/posts/yannthepaut_intern-activity-6866798229904728065--iuR likes: 0 comments: 0 ---",
+      "item_id": "linkedin-posts-2021-11-17-6866798229904728065-md-d296b57762:0001-0007",
+      "source_id": "linkedin-posts-2021-11-17-6866798229904728065-md-d296b57762",
+      "path": "linkedin/posts/2021-11-17-6866798229904728065.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Artistic Simplicity and beauty",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "artistic appreciation"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Artistic Simplicity and beauty. Just love it",
+      "item_id": "linkedin-posts-2021-10-29-artistic-simplicity-and-beauty-just-md-029bbe54c9:0009-0009",
+      "source_id": "linkedin-posts-2021-10-29-artistic-simplicity-and-beauty-just-md-029bbe54c9",
+      "path": "linkedin/posts/2021-10-29-artistic-simplicity-and-beauty-just.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Marketing and communication internship post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "marketing and communication internship"
+        },
+        {
+          "facet": "activity",
+          "label": "job posting"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6874782852425228288' date: '2021-12-09T18:52:39.307Z' url: https://www.linkedin.com/posts/yannthepaut_stage-marketing-communication-activity-6874782852425228288-XWz4 likes: 1 comments: 1 ---",
+      "item_id": "linkedin-posts-2021-12-09-6874782852425228288-md-4d459fe778:0001-0007",
+      "source_id": "linkedin-posts-2021-12-09-6874782852425228288-md-4d459fe778",
+      "path": "linkedin/posts/2021-12-09-6874782852425228288.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Training Manager Recruitment Announcement",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "recruitment"
+        },
+        {
+          "facet": "activity",
+          "label": "job posting"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6876820917356388352' date: '2021-12-15T09:51:11.852Z' url: https://www.linkedin.com/posts/yannthepaut_recruitment-trainingmanager-dubaijobs-activity-6876820917356388352-KKPr likes: 0 comments: 1 ---",
+      "item_id": "linkedin-posts-2021-12-15-6876820917356388352-md-df41447037:0001-0007",
+      "source_id": "linkedin-posts-2021-12-15-6876820917356388352-md-df41447037",
+      "path": "linkedin/posts/2021-12-15-6876820917356388352.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Turning waste into art by artist Deniz Sağdıç",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "turning waste into art"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6887340410050535424' date: '2022-01-13T10:31:54.353Z' url: https://www.linkedin.com/posts/yannthepaut_turning-waste-into-art-by-artist-deni%CC%87z-sa%C4%9Fdi%C3%A7-activity-6887340410050535424-Kh6Z likes: 14 comments: 3 --- Amazing work",
+      "item_id": "linkedin-posts-2022-01-13-amazing-work-md-0a36d848ba:0001-0009",
+      "source_id": "linkedin-posts-2022-01-13-amazing-work-md-0a36d848ba",
+      "path": "linkedin/posts/2022-01-13-amazing-work.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Very smart solution",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "smart solution"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Very smart solution",
+      "item_id": "linkedin-posts-2022-02-15-very-smart-solution-md-5beb6b5450:0009-0009",
+      "source_id": "linkedin-posts-2022-02-15-very-smart-solution-md-5beb6b5450",
+      "path": "linkedin/posts/2022-02-15-very-smart-solution.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Sailing Update",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "sailing"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6891960623542931456' date: '2022-01-26T04:30:59.089Z' url: https://www.linkedin.com/posts/yannthepaut_sailing-activity-6891960623542931456-Bahn likes: 3 comments: 0 ---",
+      "item_id": "linkedin-posts-2022-01-26-6891960623542931456-md-0895182fbf:0001-0007",
+      "source_id": "linkedin-posts-2022-01-26-6891960623542931456-md-0895182fbf",
+      "path": "linkedin/posts/2022-01-26-6891960623542931456.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Unexpected Event or Observation",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "nature conservation"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "It is unexpected indeed !",
+      "item_id": "linkedin-posts-2022-02-11-it-is-unexpected-indeed-md-524f1a8933:0009-0009",
+      "source_id": "linkedin-posts-2022-02-11-it-is-unexpected-indeed-md-524f1a8933",
+      "path": "linkedin/posts/2022-02-11-it-is-unexpected-indeed.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Joining next year's event with the Yellow Lifter TL",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Jeep Wrangler event participation"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "I want to be part of it next year with my Yellow Lifter TL !!!",
+      "item_id": "linkedin-posts-2022-03-11-i-want-to-be-part-md-64dff9f2be:0009-0009",
+      "source_id": "linkedin-posts-2022-03-11-i-want-to-be-part-md-64dff9f2be",
+      "path": "linkedin/posts/2022-03-11-i-want-to-be-part.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Inspiration",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "inspiration"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6910638243906531328' date: '2022-03-18T17:29:10.797Z' url: https://www.linkedin.com/posts/yannthepaut_inspiration-activity-6910638243906531328-pxWr likes: 0 comments: 0 ---",
+      "item_id": "linkedin-posts-2022-03-18-6910638243906531328-md-356c02e9db:0001-0007",
+      "source_id": "linkedin-posts-2022-03-18-6910638243906531328-md-356c02e9db",
+      "path": "linkedin/posts/2022-03-18-6910638243906531328.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "French Rugby Team Grand Slam Celebration",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "XV de France"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6911386316521811968' date: '2022-03-20T19:01:45.207Z' url: https://www.linkedin.com/posts/yannthepaut_xvdefrance-nefaisonsxv-letournoiestbleu-activity-6911386316521811968-GuAv likes: 5 comments: 1 ---",
+      "item_id": "linkedin-posts-2022-03-20-6911386316521811968-md-f038688516:0001-0007",
+      "source_id": "linkedin-posts-2022-03-20-6911386316521811968-md-f038688516",
+      "path": "linkedin/posts/2022-03-20-6911386316521811968.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Technology and marketing innovation post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "technology and marketing innovation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6922024108859777024' date: '2022-04-19T03:32:32.541Z' url: https://www.linkedin.com/posts/yannthepaut_technology-marketing-innovation-activity-6922024108859777024-E_OU likes: 5 comments: 1 ---",
+      "item_id": "linkedin-posts-2022-04-19-6922024108859777024-md-7883cbc03c:0001-0007",
+      "source_id": "linkedin-posts-2022-04-19-6922024108859777024-md-7883cbc03c",
+      "path": "linkedin/posts/2022-04-19-6922024108859777024.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Stellantis Dare Forward Jeep BEV Reaction",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Stellantis Dare Forward Jeep BEV"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6904852842310361088' date: '2022-03-02T18:20:03.569Z' url: https://www.linkedin.com/posts/yannthepaut_stellantisdareforward-jeep-jeepbev-activity-6904852842310361088-jsut likes: 1 comments: 0 --- Superb !",
+      "item_id": "linkedin-posts-2022-03-02-superb-md-3b6873bb75:0001-0009",
+      "source_id": "linkedin-posts-2022-03-02-superb-md-3b6873bb75",
+      "path": "linkedin/posts/2022-03-02-superb.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "GBH Digital Recruitment Fair Announcement",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "digital recruitment fair"
+        },
+        {
+          "facet": "activity",
+          "label": "recruitment announcement"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6922984690651906048' date: '2022-04-21T19:09:33.087Z' url: https://www.linkedin.com/posts/yannthepaut_gbh-recrute-participez-au-1er-salon-digital-activity-6922984690651906048-C57m likes: 0 comments: 0 ---",
+      "item_id": "linkedin-posts-2022-04-21-6922984690651906048-md-4e4cba9178:0001-0007",
+      "source_id": "linkedin-posts-2022-04-21-6922984690651906048-md-4e4cba9178",
+      "path": "linkedin/posts/2022-04-21-6922984690651906048.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Leadership explained in 5 minutes by Simon Sinek",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "leadership"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '6925725661705687041' date: '2022-04-29T08:41:11.511Z' url: https://www.linkedin.com/posts/yannthepaut_leadership-explained-in-5-minutes-by-simon-activity-6925725661705687041-1ttv likes: 4 comments: 0 --- Enlightening",
+      "item_id": "linkedin-posts-2022-04-29-enlightening-md-cc8f15a7eb:0001-0009",
+      "source_id": "linkedin-posts-2022-04-29-enlightening-md-cc8f15a7eb",
+      "path": "linkedin/posts/2022-04-29-enlightening.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Hiring Announcement",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "recruitment"
+        },
+        {
+          "facet": "activity",
+          "label": "job posting"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6926042566677159936' date: '2022-04-30T05:40:27.544Z' url: https://www.linkedin.com/posts/yannthepaut_we-are-hiring-exciting-opportunity-to-activity-6926042566677159936-ZaXH likes: 1 comments: 0 ---",
+      "item_id": "linkedin-posts-2022-04-30-6926042566677159936-md-097c525a11:0001-0007",
+      "source_id": "linkedin-posts-2022-04-30-6926042566677159936-md-097c525a11",
+      "path": "linkedin/posts/2022-04-30-6926042566677159936.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Certified BMW Group Retail Trainer certification achievement",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "professional certification"
+        },
+        {
+          "facet": "activity",
+          "label": "retail training certification"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 10
+      },
+      "quote": "I’m happy to share that I’ve obtained a new certification: Certified BMW Group Retail Trainer from BMW Group!",
+      "item_id": "linkedin-posts-2022-11-10-im-happy-to-share-that-md-c3e34cd12b:0010-0010",
+      "source_id": "linkedin-posts-2022-11-10-im-happy-to-share-that-md-c3e34cd12b",
+      "path": "linkedin/posts/2022-11-10-im-happy-to-share-that.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Smart, innovative and very practicle",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "innovation feedback"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Smart, innovative and very practicle!",
+      "item_id": "linkedin-posts-2023-05-22-smart-innovative-and-very-practicle-md-7ed75217d9:0009-0009",
+      "source_id": "linkedin-posts-2023-05-22-smart-innovative-and-very-practicle-md-7ed75217d9",
+      "path": "linkedin/posts/2023-05-22-smart-innovative-and-very-practicle.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Congratulations to the Moroccan team on World Cup semi-finals qualification",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Morocco World Cup qualification"
+        },
+        {
+          "facet": "situation",
+          "label": "Morocco qualifying for World Cup 2022 semi-finals"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 12
+      },
+      "quote": "Congratulations to our #moroccan team for qualifying to the #worldcup2022 semi finals. So proud of you, never had a doubt 🇲🇦🇲🇦🇲🇦🇲🇦🇲🇦🇲🇦🇲🇦🇲🇦🇲🇦🇲🇦🇲🇦🇲🇦",
+      "item_id": "linkedin-posts-2022-12-15-congratulations-to-our-moroccan-team-md-8693b41a26:0010-0012",
+      "source_id": "linkedin-posts-2022-12-15-congratulations-to-our-moroccan-team-md-8693b41a26",
+      "path": "linkedin/posts/2022-12-15-congratulations-to-our-moroccan-team.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Amazing Dubai",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Dubai city impressions"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Amazing Dubai",
+      "item_id": "linkedin-posts-2022-06-22-amazing-dubai-md-d041cdd6a4:0009-0009",
+      "source_id": "linkedin-posts-2022-06-22-amazing-dubai-md-d041cdd6a4",
+      "path": "linkedin/posts/2022-06-22-amazing-dubai.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "BMW Middle East Brand Post",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "brand promotion"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '7092428447221788673' date: '2023-08-02T08:58:32.766Z' url: https://www.linkedin.com/posts/yannthepaut_bmwme-bmwmiddleeast-brand-activity-7092428447221788673-r4su likes: 9 comments: 0 ---",
+      "item_id": "linkedin-posts-2023-08-02-7092428447221788673-md-1cdd88ca92:0001-0007",
+      "source_id": "linkedin-posts-2023-08-02-7092428447221788673-md-1cdd88ca92",
+      "path": "linkedin/posts/2023-08-02-7092428447221788673.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Support and Condolences for Moroccan Earthquake Relief and Resilience",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Morocco earthquake response"
+        },
+        {
+          "facet": "situation",
+          "label": "natural disaster condolences"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 18
+      },
+      "quote": "Dear Moroccan friends, With the recent tragic earthquake that has taken away too many lives, my heart goes to you, your families and your loved ones. Morocco is facing extremely challenging events and one of the saddest time in history. While witnessing the situation from Dubai, I believe in the strengths of the Moroccan people and the authorities to fight, recover, and come out stronger and more united. In the face of adversity, we see the resilience of the human spirit. Together, we can make a",
+      "item_id": "linkedin-posts-2023-09-10-dear-moroccan-friends-with-the-md-d1b635d63c:0010-0018",
+      "source_id": "linkedin-posts-2023-09-10-dear-moroccan-friends-with-the-md-d1b635d63c",
+      "path": "linkedin/posts/2023-09-10-dear-moroccan-friends-with-the.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Impressive technology. Is this the future ?",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "sustainability technology"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Impressive technology. Is this the future ?",
+      "item_id": "linkedin-posts-2024-02-20-impressive-technology-is-this-the-md-a19e08653d:0009-0009",
+      "source_id": "linkedin-posts-2024-02-20-impressive-technology-is-this-the-md-a19e08653d",
+      "path": "linkedin/posts/2024-02-20-impressive-technology-is-this-the.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Opening new locations in Sendai and Kobe to expand Lotus retail presence in Japan",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "retail expansion"
+        },
+        {
+          "facet": "activity",
+          "label": "store openings"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 11
+      },
+      "quote": "Just returned from Japan where we successfully opened two new locations in Sendai and Kobe. These openings mark the beginning of an extensive network transformation across Japan, with plans to expand and enhance our presence in the region. An exciting step forward in our strategy to grow the Lotus brand further in the Asia Pacific region. Thank you to our retail partners and everyone involved bringing these spaces to life!",
+      "item_id": "linkedin-posts-2025-02-03-just-returned-from-japan-where-md-8e53e5b706:0010-0011",
+      "source_id": "linkedin-posts-2025-02-03-just-returned-from-japan-where-md-8e53e5b706",
+      "path": "linkedin/posts/2025-02-03-just-returned-from-japan-where.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Interesting and promising company",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "EmiratesHR endorsement"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Interesting and promising company!",
+      "item_id": "linkedin-posts-2024-05-24-interesting-and-promising-company-md-ce48a0834e:0009-0009",
+      "source_id": "linkedin-posts-2024-05-24-interesting-and-promising-company-md-ce48a0834e",
+      "path": "linkedin/posts/2024-05-24-interesting-and-promising-company.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Starting a new position as Standards & Performance Manager at Lotus Middle East FZE",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "career update"
+        },
+        {
+          "facet": "activity",
+          "label": "job announcement"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "I’m happy to share that I’m starting a new position as Standards & Performance Manager – Asia Pacific, Middle East, Africa & India - (APAC-MEA) at Lotus Middle East FZE!",
+      "item_id": "linkedin-posts-2025-01-24-im-happy-to-share-that-md-7e35dd385e:0009-0009",
+      "source_id": "linkedin-posts-2025-01-24-im-happy-to-share-that-md-7e35dd385e",
+      "path": "linkedin/posts/2025-01-24-im-happy-to-share-that.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Placement of Automotive Division General Manager in Bahrain",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "executive recruitment"
+        },
+        {
+          "facet": "activity",
+          "label": "placement announcement"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "A year after the successful recruitment of a brand manager, the second recruitment has been achieved with the Automotive Division General Manager for a large distributor in Barhain.",
+      "item_id": "linkedin-posts-2024-01-30-a-year-after-the-successful-md-6c2f2cd5c6:0009-0009",
+      "source_id": "linkedin-posts-2024-01-30-a-year-after-the-successful-md-6c2f2cd5c6",
+      "path": "linkedin/posts/2024-01-30-a-year-after-the-successful.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Lotus expanding rapidly in the region",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "market expansion"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Lotus expanding rapidly in the region. very promising!",
+      "item_id": "linkedin-posts-2025-02-03-lotus-expanding-rapidly-in-the-md-853e6aea10:0009-0009",
+      "source_id": "linkedin-posts-2025-02-03-lotus-expanding-rapidly-in-the-md-853e6aea10",
+      "path": "linkedin/posts/2025-02-03-lotus-expanding-rapidly-in-the.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Continuous improvement demonstration",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "continuous improvement"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "Another nice demonstration of continuous improvement!",
+      "item_id": "linkedin-posts-2025-02-06-another-nice-demonstration-of-continuous-md-b423baeef2:0009-0009",
+      "source_id": "linkedin-posts-2025-02-06-another-nice-demonstration-of-continuous-md-b423baeef2",
+      "path": "linkedin/posts/2025-02-06-another-nice-demonstration-of-continuous.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "over 2 years after its opening, an updated Company profile",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "company profile update"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 9
+      },
+      "quote": "--- id: '7157982168089047040' date: '2024-01-30T06:25:37.750Z' url: https://www.linkedin.com/posts/yannthepaut_over-2-years-after-its-opening-an-updated-activity-7157982168089047040-LcP8 likes: 16 comments: 1 document: title: over 2 years after its opening, an updated Company profile ---",
+      "item_id": "linkedin-posts-2024-01-30-7157982168089047040-md-cf89cd0df7:0001-0009",
+      "source_id": "linkedin-posts-2024-01-30-7157982168089047040-md-cf89cd0df7",
+      "path": "linkedin/posts/2024-01-30-7157982168089047040.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Strong product and limited supply drive residual value in UK EV market",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "EV residual value"
+        },
+        {
+          "facet": "situation",
+          "label": "challenging and turbulent UK EV market"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 9
+      },
+      "quote": "In a very challenging and turbulent UK EV market, it’s satisfying that a strong product and limited supply combine to drive a strong residual value….",
+      "item_id": "linkedin-posts-2025-02-24-in-a-very-challenging-and-md-9505ced31a:0009-0009",
+      "source_id": "linkedin-posts-2025-02-24-in-a-very-challenging-and-md-9505ced31a",
+      "path": "linkedin/posts/2025-02-24-in-a-very-challenging-and.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Showcase of Lotus Evija Photography in the UAE",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Lotus Evija"
+        },
+        {
+          "facet": "activity",
+          "label": "automotive photography"
+        }
+      ],
+      "span": {
+        "start_line": 10,
+        "end_line": 11
+      },
+      "quote": "Happy to share a selection of stunning images of the Lotus Evija, captured right here in the UAE. These shots truly capture the essence of innovation, design, and performance that define the Lotus Evija — a masterpiece of electric automotive excellence. Proud to showcase our commitment to creating impactful, locally crafted content that highlights the synergy between Lotus heritage and modern innovation.",
+      "item_id": "linkedin-posts-2025-06-25-happy-to-share-a-selection-md-20369adf69:0010-0011",
+      "source_id": "linkedin-posts-2025-06-25-happy-to-share-a-selection-md-20369adf69",
+      "path": "linkedin/posts/2025-06-25-happy-to-share-a-selection.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Core Values and Mission of International Consultancy in Automotive Resources",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "company mission and core values"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 13
+      },
+      "quote": "Awake your potential and maximize your potential to achieve your goals. Build Trust with our clients to generate repetitive business and increase the areas of expertise. Trust Accountability Honesty",
+      "item_id": "website-icare-consultancy-com-about-us-md-08bc2ad0b0:0009-0013",
+      "source_id": "website-icare-consultancy-com-about-us-md-08bc2ad0b0",
+      "path": "website/icare-consultancy-com-about-us.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Contact Information and Office Details",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "office location and contact details"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 15
+      },
+      "quote": "Do you have questions request or comments and suggestions? Send us a message and let's talk! Office FDRK1395 Compass Building, Al Shohada Road, AL Hamra Industrial Zone-FZ, Ras Al Khaimah, United Arab Emirates Files coming soon. Copyright © 2023 International Consultancy in Automotive Resources FZ-LLC - All Rights Reserved. Powered by GoDaddy We use cookies to analyze website traffic and optimize your website experience. By accepting our use of cookies, your data will be aggregated with all othe",
+      "item_id": "website-icare-consultancy-com-contact-md-e599143d30:0009-0015",
+      "source_id": "website-icare-consultancy-com-contact-md-e599143d30",
+      "path": "website/icare-consultancy-com-contact.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Jeep Wrangler 4xe Update",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Jeep Wrangler 4xe"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 7
+      },
+      "quote": "--- id: '6922985991439798272' date: '2022-04-21T19:14:43.219Z' url: https://www.linkedin.com/posts/yannthepaut_jeep-jeepwrangler4xe-jeep-activity-6922985991439798272-LUjC likes: 2 comments: 0 ---",
+      "item_id": "linkedin-posts-2022-04-21-6922985991439798272-md-6479ead5ac:0001-0007",
+      "source_id": "linkedin-posts-2022-04-21-6922985991439798272-md-6479ead5ac",
+      "path": "linkedin/posts/2022-04-21-6922985991439798272.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Access to JLR IMPORTER in Algeria",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "JLR IMPORTER access"
+        }
+      ],
+      "span": {
+        "start_line": 15,
+        "end_line": 15
+      },
+      "quote": "Ah ça fait pas de temps Petit vague là On va y aller tranquille",
+      "item_id": "youtube-video-2014-02-12-access-to-jlr-importer-in-algeria-gg1cz5atjj0-md-017fdb7a3b:0015-0015",
+      "source_id": "youtube-video-2014-02-12-access-to-jlr-importer-in-algeria-gg1cz5atjj0-md-017fdb7a3b",
+      "path": "youtube/video/2014-02-12-access-to-jlr-importer-in-algeria-Gg1CZ5AtJJ0.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Automotive consultancy and operational improvement services",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive consultancy"
+        },
+        {
+          "facet": "topic",
+          "label": "operations improvements"
+        },
+        {
+          "facet": "activity",
+          "label": "consulting services"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 12
+      },
+      "quote": "Helping you achieve your goals! Our passion is cars and our Automotive experience has brought us relevant expertise allowing us to share what we love. iCARe address key challenges across a wide range of functional topics, including operations improvements, performance improvements, internal audit, personalized coaching, training. Expertise, Flexibility, Availability, Cost efficiency, Ability to understand clients needs and offer various solutions.",
+      "item_id": "website-icare-consultancy-com-home-md-47faf30e83:0009-0012",
+      "source_id": "website-icare-consultancy-com-home-md-47faf30e83",
+      "path": "website/icare-consultancy-com-home.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Automotive Executive Profile and Track Record",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "executive automotive management"
+        },
+        {
+          "facet": "topic",
+          "label": "regional performance management"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 45
+      },
+      "quote": "Automotive passionate with 25+ years of experience in various regions and functions. In the Middle East for 15+ years I have worked with the following brands - Chrysler Jeep Dodge - Mercedes - Jaguar Land Rover - Renault - DaimlerChrysler - BMW You want to know more? Click below! Business Growth Minded Professional Effective and accountable in high-profile executive roles: 26+ years of experience overcoming complex business challenges and making high-stakes decisions using experience-backed judg",
+      "item_id": "website-icare-consultancy-com-meet-the-team-md-8e708a964c:0009-0045",
+      "source_id": "website-icare-consultancy-com-meet-the-team-md-8e708a964c",
+      "path": "website/icare-consultancy-com-meet-the-team.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Automotive Consultancy and Dealership Improvement Services",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "dealership operations"
+        },
+        {
+          "facet": "topic",
+          "label": "NPS and CSI improvement"
+        },
+        {
+          "facet": "activity",
+          "label": "auditing and training"
+        }
+      ],
+      "span": {
+        "start_line": 9,
+        "end_line": 14
+      },
+      "quote": "Certified BMW (non-technical) Trainer Tailor made approach to help improve performance and behaviors Internal Audit specialized in Operating Standards, Processes, Warranty Structured approach to help you conduct job interviews in various positions Rational approach to help you assess individuals versus their job description, including soft skills and behavior. Facing Challenges with your NPS and / or CSI? We can help you improving it in both Sales and Service",
+      "item_id": "website-icare-consultancy-com-what-we-do-md-9c8f08fcdc:0009-0014",
+      "source_id": "website-icare-consultancy-com-what-we-do-md-9c8f08fcdc",
+      "path": "website/icare-consultancy-com-what-we-do.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Lancement et caractéristiques du nouveau Range Rover sur le marché tunisien",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Range Rover"
+        },
+        {
+          "facet": "topic",
+          "label": "lancement produit"
+        },
+        {
+          "facet": "activity",
+          "label": "interview"
+        }
+      ],
+      "span": {
+        "start_line": 16,
+        "end_line": 20
+      },
+      "quote": "Donc mon nom est Yann Tepo je suis responsable des ventes et du développement réseau pour Jaguar Land Rover et je couvre la région dAfrique du Nord Donc l événement de ce soir avait pour objet de lancer le tout nouveau modèle de la marque Land Rover le Range Rover sur le marché tunisien Donc le Range Rover a été conçu entièrement cest un nouveau véhicule de A à Z Il y a des gains à tous les niveaux Si on parle confort par exemple au niveau du confort vous voyez ici il y a 12 cm de plus que lanci",
+      "item_id": "youtube-guests-video-2013-06-24-interview-de-m-yann-thepaut-directeur-r-gional-mena-l-0441438d39:0016-0020",
+      "source_id": "youtube-guests-video-2013-06-24-interview-de-m-yann-thepaut-directeur-r-gional-mena-l-0441438d39",
+      "path": "youtube-guests/video/2013-06-24-interview-de-m-yann-thepaut-directeur-régional-mena-land-rov-oBSI8mD5cyY.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Lancement et caractéristiques de la nouvelle Range Rover Evoque en Tunisie",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "Range Rover Evoque"
+        },
+        {
+          "facet": "activity",
+          "label": "product launch interview"
+        }
+      ],
+      "span": {
+        "start_line": 16,
+        "end_line": 26
+      },
+      "quote": "Bonjour cest bon Bonsoir bonsoir bienvenue à la soirée de lancement du Range Rover Evoque en Tunisie Je mappelle Yann Thépot je suis français et je travaille au bureau régional de Dubaï donc pour toute la région MENA et je couvre les pays dAfrique du Nord donc le Maroc lAlgérie la Tunisie et dautres pays pour développer les importateurs et les aider à vendre plus de voitures de Jaguar Land Rover dans leur marché respectif Donc pour la nouvelle Evoque voiture qui sest vendue jusqu à présent à peu",
+      "item_id": "youtube-guests-video-2019-06-14-yann-thepaut-directeur-regional-menap-pour-land-rover-ed6e4bd428:0016-0026",
+      "source_id": "youtube-guests-video-2019-06-14-yann-thepaut-directeur-regional-menap-pour-land-rover-ed6e4bd428",
+      "path": "youtube-guests/video/2019-06-14-yann-thepaut-directeur-regional-menap-pour-land-rover-jaguar-YRJ35usZcQU.md",
+      "prev": null,
+      "next": null
+    }
+  ]
+}
