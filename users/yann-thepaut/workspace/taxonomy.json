@@ -225,19 +225,19 @@
       ],
       "count": 1
     },
-    "operational-improvement-and-coaching": {
-      "id": "operational-improvement-and-coaching",
-      "preferred": "operational improvement and coaching",
-      "aliases": [
-        "operational improvement and coaching"
-      ],
-      "count": 1
-    },
     "linkedin-recommendation": {
       "id": "linkedin-recommendation",
       "preferred": "LinkedIn recommendation",
       "aliases": [
         "LinkedIn recommendation"
+      ],
+      "count": 1
+    },
+    "dealership-operational-consulting": {
+      "id": "dealership-operational-consulting",
+      "preferred": "dealership operational consulting",
+      "aliases": [
+        "dealership operational consulting"
       ],
       "count": 1
     }
@@ -432,15 +432,6 @@
       ],
       "count": 2
     },
-    "brand-advertising": {
-      "id": "brand-advertising",
-      "preferred": "brand advertising",
-      "aliases": [
-        "brand advertising",
-        "brand promotion"
-      ],
-      "count": 2
-    },
     "french-rugby-team-xv-de-france": {
       "id": "french-rugby-team-xv-de-france",
       "preferred": "French Rugby Team (XV de France)",
@@ -600,6 +591,14 @@
       "preferred": "solidarity initiatives",
       "aliases": [
         "solidarity initiatives"
+      ],
+      "count": 1
+    },
+    "brand-advertising": {
+      "id": "brand-advertising",
+      "preferred": "brand advertising",
+      "aliases": [
+        "brand advertising"
       ],
       "count": 1
     },
@@ -1491,6 +1490,14 @@
       ],
       "count": 1
     },
+    "brand-promotion": {
+      "id": "brand-promotion",
+      "preferred": "brand promotion",
+      "aliases": [
+        "brand promotion"
+      ],
+      "count": 1
+    },
     "morocco-earthquake-response": {
       "id": "morocco-earthquake-response",
       "preferred": "Morocco earthquake response",
@@ -1755,19 +1762,19 @@
       ],
       "count": 1
     },
-    "automotive-retail-performance-consulting": {
-      "id": "automotive-retail-performance-consulting",
-      "preferred": "automotive retail performance consulting",
-      "aliases": [
-        "automotive retail performance consulting"
-      ],
-      "count": 1
-    },
     "automotive-dealership-consultancy-services": {
       "id": "automotive-dealership-consultancy-services",
       "preferred": "automotive dealership consultancy services",
       "aliases": [
         "automotive dealership consultancy services"
+      ],
+      "count": 1
+    },
+    "automotive-retail-performance-consulting": {
+      "id": "automotive-retail-performance-consulting",
+      "preferred": "automotive retail performance consulting",
+      "aliases": [
+        "automotive retail performance consulting"
       ],
       "count": 1
     }

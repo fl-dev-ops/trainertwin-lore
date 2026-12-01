@@ -1042,7 +1042,7 @@
     },
     "website-2026-icare-home-md-7c84e08a56": {
       "path": "website-2026/icare-home.md",
-      "sha256": "e863721e23727caaee2293109f9901b5835a3a6e5cbb945d4ea9671f6214a5c0",
+      "sha256": "b6d49d8bceccb6d0f344325b4ab1e2e8a267a31576f622870314880cee1dd8ee",
       "basis": "whole"
     },
     "website-2026-icare-services-md-4836654b0a": {
@@ -5071,29 +5071,6 @@
       "next": null
     },
     {
-      "title": "iCARe Automotive Retail Performance Consultancy Overview",
-      "tags": [
-        {
-          "facet": "topic",
-          "label": "automotive retail performance consulting"
-        },
-        {
-          "facet": "activity",
-          "label": "operational improvement and coaching"
-        }
-      ],
-      "span": {
-        "start_line": 1,
-        "end_line": 10
-      },
-      "quote": "--- title: 'iCARe | Automotive Retail Performance Consultancy' url: https://icareconsultancy.netlify.app/ date: '2026-12-01' source: website author: Yann Thepaut (iCARe) note: 'Live site, fetched 1 Dec 2026. English version only (the site also has French).' --- iCARe | Automotive Retail Performance Consultancy About Services Results Engagements Contact FR Automotive retail performance consultancy Driving performance across the automotive retail value chain. Strategic guidance, operational improv",
-      "item_id": "website-2026-icare-home-md-7c84e08a56:0001-0010",
-      "source_id": "website-2026-icare-home-md-7c84e08a56",
-      "path": "website-2026/icare-home.md",
-      "prev": null,
-      "next": null
-    },
-    {
       "title": "iCARe services and competency framework",
       "tags": [
         {
@@ -5132,6 +5109,29 @@
       "item_id": "linkedin-recommendations-2008-08-02-recommendation-13-md-11bb2631df:0001-0012",
       "source_id": "linkedin-recommendations-2008-08-02-recommendation-13-md-11bb2631df",
       "path": "linkedin-recommendations/2008-08-02-recommendation-13.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "iCARe Automotive Retail Performance Consultancy Overview",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive retail performance consulting"
+        },
+        {
+          "facet": "activity",
+          "label": "dealership operational consulting"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 82
+      },
+      "quote": "--- title: 'iCARe | Automotive Retail Performance Consultancy' url: https://icareconsultancy.netlify.app/ date: '2026-12-01' source: website author: Yann Thepaut (iCARe) note: 'Live site, fetched 1 Dec 2026. English version only (the site also has French).' --- iCARe | Automotive Retail Performance Consultancy About Services Results Engagements Contact FR Automotive retail performance consultancy Driving performance across the automotive retail value chain. Strategic guidance, operational improv",
+      "item_id": "website-2026-icare-home-md-7c84e08a56:0001-0082",
+      "source_id": "website-2026-icare-home-md-7c84e08a56",
+      "path": "website-2026/icare-home.md",
       "prev": null,
       "next": null
     }
