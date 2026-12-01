@@ -969,6 +969,91 @@
       "path": "youtube-guests/video/2013-06-24-interview-de-m-yann-thepaut-directeur-régional-mena-land-rov-oBSI8mD5cyY.md",
       "sha256": "6bf0ff6a85c64214f005417717e3a8b1382dac256e51c26de887822129bffb62",
       "basis": "whole"
+    },
+    "linkedin-recommendations-2011-01-11-recommendation-11-md-6a431a5c38": {
+      "path": "linkedin-recommendations/2011-01-11-recommendation-11.md",
+      "sha256": "5b1957fad5a85f25456f8ac3a70d21e3b475363ba4292ac049a24369f1beb340",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2008-07-28-recommendation-14-md-adb661499e": {
+      "path": "linkedin-recommendations/2008-07-28-recommendation-14.md",
+      "sha256": "d1917b3581368fa08562e7be82fdb3c3617e37ecea4cc6d39d4f70c8e4ded153",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2021-03-02-recommendation-08-md-6ca2d2addc": {
+      "path": "linkedin-recommendations/2021-03-02-recommendation-08.md",
+      "sha256": "332e7025d8b9c682a410ab6340a4e30eb88e86bd31bbbfc679da39895e5f9ffe",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2013-11-14-recommendation-10-md-25e6646dd9": {
+      "path": "linkedin-recommendations/2013-11-14-recommendation-10.md",
+      "sha256": "cb2f98a87ee0cff7af6f60008401a5310d1320dae0cec9d67ff3a839331317fc",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2010-04-20-recommendation-12-md-7e6e0a80bb": {
+      "path": "linkedin-recommendations/2010-04-20-recommendation-12.md",
+      "sha256": "a56224a7771e0739bb45e6606e165997697f0d1117455987ad190b72a0be6fcb",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2021-02-28-recommendation-09-md-b7b1a697a5": {
+      "path": "linkedin-recommendations/2021-02-28-recommendation-09.md",
+      "sha256": "34be7e1f582a20ee3de8bd056d06101f02b393d9858b8ca536b169c11a4c3cf1",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2021-03-10-recommendation-05-md-f65e287ed5": {
+      "path": "linkedin-recommendations/2021-03-10-recommendation-05.md",
+      "sha256": "1a0e4ad76db05ebf8d6704ce2d3c0d7c48dce7429c10efe439ee29e255d892ce",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2008-06-22-recommendation-15-md-aca0ba780f": {
+      "path": "linkedin-recommendations/2008-06-22-recommendation-15.md",
+      "sha256": "ac9bed8bd62592bf020bc5a012f3143cc0d17700ee8dcb715c29f787ba8c93c3",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2021-03-10-recommendation-06-md-ac2fa13911": {
+      "path": "linkedin-recommendations/2021-03-10-recommendation-06.md",
+      "sha256": "7b1fcd3e224565a45b696585d57689c743e5318e165dfc5e62f7b1132983825f",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2021-03-07-recommendation-07-md-1c0292190c": {
+      "path": "linkedin-recommendations/2021-03-07-recommendation-07.md",
+      "sha256": "b38a3ef9534c05aacd6dfb5cb595a5a6058db6a48e2bc33e5510ed3e84195b8e",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2021-03-11-recommendation-04-md-741d0c296c": {
+      "path": "linkedin-recommendations/2021-03-11-recommendation-04.md",
+      "sha256": "fef4d19119002059f82e789cd25a439a2c49da8d0da7c67f097450d2f7fcbb2d",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2021-03-27-recommendation-02-md-8666fd733f": {
+      "path": "linkedin-recommendations/2021-03-27-recommendation-02.md",
+      "sha256": "a37a42ccbd596267f165a365a9d6b660fcc5b22274f8f34d8b39b6d7bbe2e453",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2021-03-16-recommendation-03-md-a1db17ec4f": {
+      "path": "linkedin-recommendations/2021-03-16-recommendation-03.md",
+      "sha256": "80086c325cdc6dc57fa4289156e46f7fe60c36c9ad22d196384a09ddcdd9dced",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2026-05-05-recommendation-01-md-f5eea5414f": {
+      "path": "linkedin-recommendations/2026-05-05-recommendation-01.md",
+      "sha256": "705214c0c38dca0cb412420da8cf66f5aa9acd40d5e0a8308c7d52fb5b89011f",
+      "basis": "whole"
+    },
+    "website-2026-icare-home-md-7c84e08a56": {
+      "path": "website-2026/icare-home.md",
+      "sha256": "e863721e23727caaee2293109f9901b5835a3a6e5cbb945d4ea9671f6214a5c0",
+      "basis": "whole"
+    },
+    "website-2026-icare-services-md-4836654b0a": {
+      "path": "website-2026/icare-services.md",
+      "sha256": "11bbf9aa65254a38b6f1d7e1cac4ecf74afdcb82dc5d1572d00e0e6776d13fad",
+      "basis": "whole"
+    },
+    "linkedin-recommendations-2008-08-02-recommendation-13-md-11bb2631df": {
+      "path": "linkedin-recommendations/2008-08-02-recommendation-13.md",
+      "sha256": "fd7bc399c4ef7bbf641da2d7095f32961c5fd67d8a38f818fcf72d2db98d2c83",
+      "basis": "whole"
     }
   },
   "items": [
@@ -4656,6 +4741,397 @@
       "item_id": "youtube-guests-video-2019-06-14-yann-thepaut-directeur-regional-menap-pour-land-rover-ed6e4bd428:0016-0026",
       "source_id": "youtube-guests-video-2019-06-14-yann-thepaut-directeur-regional-menap-pour-land-rover-ed6e4bd428",
       "path": "youtube-guests/video/2019-06-14-yann-thepaut-directeur-regional-menap-pour-land-rover-jaguar-YRJ35usZcQU.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn recommendation for Yann Thepaut",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "professional skills assessment"
+        },
+        {
+          "facet": "activity",
+          "label": "recommendation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 11
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2011)' date: '2011-01-11' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Managing Director, automotive group); names left out on purpose' relationship: 'managed Yann directly' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- Yann is an automotive professional with excellent analytical skills, good unders",
+      "item_id": "linkedin-recommendations-2011-01-11-recommendation-11-md-6a431a5c38:0001-0011",
+      "source_id": "linkedin-recommendations-2011-01-11-recommendation-11-md-6a431a5c38",
+      "path": "linkedin-recommendations/2011-01-11-recommendation-11.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn recommendation for Yann Thepaut (2008)",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "colleague recommendation"
+        },
+        {
+          "facet": "activity",
+          "label": "professional endorsement"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 11
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2008)' date: '2008-07-28' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Customer experience and aftersales professional); names left out on purpose' relationship: 'worked with Yann on the same team' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- I had the opportunity of working with Yann for three yea",
+      "item_id": "linkedin-recommendations-2008-07-28-recommendation-14-md-adb661499e:0001-0011",
+      "source_id": "linkedin-recommendations-2008-07-28-recommendation-14-md-adb661499e",
+      "path": "linkedin-recommendations/2008-07-28-recommendation-14.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn recommendation for Yann Thepaut",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "professional endorsement"
+        },
+        {
+          "facet": "activity",
+          "label": "peer recommendation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 11
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2021)' date: '2021-03-02' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Regional commercial leader, Jaguar Land Rover); names left out on purpose' relationship: 'worked with Yann on the same team' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- Working with Yann at Jaguar Land Rover for the last 10 yea",
+      "item_id": "linkedin-recommendations-2021-03-02-recommendation-08-md-6ca2d2addc:0001-0011",
+      "source_id": "linkedin-recommendations-2021-03-02-recommendation-08-md-6ca2d2addc",
+      "path": "linkedin-recommendations/2021-03-02-recommendation-08.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn recommendation for Yann Thepaut (2013)",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "leadership and work ethic"
+        },
+        {
+          "facet": "activity",
+          "label": "recommendation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 11
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2013)' date: '2013-11-14' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Automotive CEO and board member); names left out on purpose' relationship: 'was senior to Yann but didn't manage Yann directly' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- Yann has impressed me with his commitment, hard work & ",
+      "item_id": "linkedin-recommendations-2013-11-14-recommendation-10-md-25e6646dd9:0001-0011",
+      "source_id": "linkedin-recommendations-2013-11-14-recommendation-10-md-25e6646dd9",
+      "path": "linkedin-recommendations/2013-11-14-recommendation-10.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn recommendation for Yann Thepaut",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "professional recommendation"
+        },
+        {
+          "facet": "activity",
+          "label": "peer review"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 11
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2010)' date: '2010-04-20' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Colleague (now in investor relations)); names left out on purpose' relationship: 'worked with Yann on the same team' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- Yann is responsible and very cooperative person. He is motivated b",
+      "item_id": "linkedin-recommendations-2010-04-20-recommendation-12-md-7e6e0a80bb:0001-0011",
+      "source_id": "linkedin-recommendations-2010-04-20-recommendation-12-md-7e6e0a80bb",
+      "path": "linkedin-recommendations/2010-04-20-recommendation-12.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn recommendation for Yann Thepaut",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "professional endorsement"
+        },
+        {
+          "facet": "activity",
+          "label": "recommendation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 11
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2021)' date: '2021-02-28' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Sales Manager, JLR dealer); names left out on purpose' relationship: 'was Yann's client' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- Yann is extremely professional and one of very supportive Regional Managers I have worked with",
+      "item_id": "linkedin-recommendations-2021-02-28-recommendation-09-md-b7b1a697a5:0001-0011",
+      "source_id": "linkedin-recommendations-2021-02-28-recommendation-09-md-b7b1a697a5",
+      "path": "linkedin-recommendations/2021-02-28-recommendation-09.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn recommendation for Yann Thepaut",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "stakeholder relationship and regional performance management"
+        },
+        {
+          "facet": "activity",
+          "label": "recommendation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 11
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2021)' date: '2021-03-10' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Business consultant, coach and trainer (ex Jaguar Land Rover)); names left out on purpose' relationship: 'worked with Yann but on different teams' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- Goal oriented, team player, dedicate",
+      "item_id": "linkedin-recommendations-2021-03-10-recommendation-05-md-f65e287ed5:0001-0011",
+      "source_id": "linkedin-recommendations-2021-03-10-recommendation-05-md-f65e287ed5",
+      "path": "linkedin-recommendations/2021-03-10-recommendation-05.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Recommendation for Yann Thepaut's automotive industry expertise and drive",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive business expertise"
+        },
+        {
+          "facet": "activity",
+          "label": "professional recommendation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 11
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2008)' date: '2008-06-22' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Partner at an advisory firm); names left out on purpose' relationship: 'worked with Yann on the same team' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- Yann is a dedicated individual who has taught me a great deal about the auto",
+      "item_id": "linkedin-recommendations-2008-06-22-recommendation-15-md-aca0ba780f:0001-0011",
+      "source_id": "linkedin-recommendations-2008-06-22-recommendation-15-md-aca0ba780f",
+      "path": "linkedin-recommendations/2008-06-22-recommendation-15.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn recommendation for Yann Thepaut (2021)",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "professional recommendation"
+        },
+        {
+          "facet": "activity",
+          "label": "performance endorsement"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 13
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2021)' date: '2021-03-10' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Manager, Jaguar Land Rover MENA); names left out on purpose' relationship: 'managed Yann directly' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- I have worked with Yann for nearly 6 years. Throughout this time, we always had a ve",
+      "item_id": "linkedin-recommendations-2021-03-10-recommendation-06-md-ac2fa13911:0001-0013",
+      "source_id": "linkedin-recommendations-2021-03-10-recommendation-06-md-ac2fa13911",
+      "path": "linkedin-recommendations/2021-03-10-recommendation-06.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn recommendation for Yann Thepaut (2021)",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "professional recommendation"
+        },
+        {
+          "facet": "activity",
+          "label": "recommendation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 15
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2021)' date: '2021-03-07' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (JLR Sales Manager at a dealer); names left out on purpose' relationship: 'worked with Yann but at different companies' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- Yann is a very committed and dedicated person when it comes to g",
+      "item_id": "linkedin-recommendations-2021-03-07-recommendation-07-md-1c0292190c:0001-0015",
+      "source_id": "linkedin-recommendations-2021-03-07-recommendation-07-md-1c0292190c",
+      "path": "linkedin-recommendations/2021-03-07-recommendation-07.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Professional recommendation for Yann Thepaut's performance and management skills at Jaguar Land Rover MENA",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "sales management"
+        },
+        {
+          "facet": "topic",
+          "label": "performance assessment"
+        },
+        {
+          "facet": "activity",
+          "label": "professional recommendation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 12
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2021)' date: '2021-03-11' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Sales Director, Jaguar Land Rover MENA); names left out on purpose' relationship: 'managed Yann directly' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- I have worked with Yann closely over the last 5 years through his time at Jag",
+      "item_id": "linkedin-recommendations-2021-03-11-recommendation-04-md-741d0c296c:0001-0012",
+      "source_id": "linkedin-recommendations-2021-03-11-recommendation-04-md-741d0c296c",
+      "path": "linkedin-recommendations/2021-03-11-recommendation-04.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Professional recommendation for Yann Thepaut",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive KPI and business performance"
+        },
+        {
+          "facet": "activity",
+          "label": "professional recommendation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 12
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2021)' date: '2021-03-27' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Business transformation professional); names left out on purpose' relationship: 'worked with Yann but on different teams' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- I have worked with Yann for 7 years, always finding him appro",
+      "item_id": "linkedin-recommendations-2021-03-27-recommendation-02-md-8666fd733f:0001-0012",
+      "source_id": "linkedin-recommendations-2021-03-27-recommendation-02-md-8666fd733f",
+      "path": "linkedin-recommendations/2021-03-27-recommendation-02.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn recommendation for Yann Thepaut",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive retail professional competencies"
+        },
+        {
+          "facet": "activity",
+          "label": "peer recommendation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 11
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2021)' date: '2021-03-16' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Chief Sales Officer, automotive retail group); names left out on purpose' relationship: 'worked with Yann but on different teams' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- I have worked with Yann for 6 years. He is a very exp",
+      "item_id": "linkedin-recommendations-2021-03-16-recommendation-03-md-a1db17ec4f:0001-0011",
+      "source_id": "linkedin-recommendations-2021-03-16-recommendation-03-md-a1db17ec4f",
+      "path": "linkedin-recommendations/2021-03-16-recommendation-03.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "LinkedIn recommendation for Yann Thepaut",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "process excellence and NPS coaching"
+        },
+        {
+          "facet": "activity",
+          "label": "recommendation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 15
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2026)' date: '2026-05-05' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Customer-experience and business-excellence professional); names left out on purpose' relationship: 'worked with Yann but at different companies' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- I've had the pleasure of working with",
+      "item_id": "linkedin-recommendations-2026-05-05-recommendation-01-md-f5eea5414f:0001-0015",
+      "source_id": "linkedin-recommendations-2026-05-05-recommendation-01-md-f5eea5414f",
+      "path": "linkedin-recommendations/2026-05-05-recommendation-01.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "iCARe Automotive Retail Performance Consultancy Overview",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive retail performance consulting"
+        },
+        {
+          "facet": "activity",
+          "label": "operational improvement and coaching"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 10
+      },
+      "quote": "--- title: 'iCARe | Automotive Retail Performance Consultancy' url: https://icareconsultancy.netlify.app/ date: '2026-12-01' source: website author: Yann Thepaut (iCARe) note: 'Live site, fetched 1 Dec 2026. English version only (the site also has French).' --- iCARe | Automotive Retail Performance Consultancy About Services Results Engagements Contact FR Automotive retail performance consultancy Driving performance across the automotive retail value chain. Strategic guidance, operational improv",
+      "item_id": "website-2026-icare-home-md-7c84e08a56:0001-0010",
+      "source_id": "website-2026-icare-home-md-7c84e08a56",
+      "path": "website-2026/icare-home.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "iCARe services and competency framework",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "automotive dealership consultancy services"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 100
+      },
+      "quote": "--- title: 'iCARe services and competency framework' url: https://icareconsultancy.netlify.app/#services date: '2026-12-01' source: website author: Yann Thepaut (iCARe) note: 'Live site, fetched 1 Dec 2026. English version only (the site also has French).' --- Organization Yann Thepaut PostalAddress addressLocality addressCountry ]} var PILLARS={ Strategy & Governance Set direction, monitor delivery, enforce standards. Business Planning Build a credible plan grounded in market reality, then keep",
+      "item_id": "website-2026-icare-services-md-4836654b0a:0001-0100",
+      "source_id": "website-2026-icare-services-md-4836654b0a",
+      "path": "website-2026/icare-services.md",
+      "prev": null,
+      "next": null
+    },
+    {
+      "title": "Recommendation for Yann Thepaut",
+      "tags": [
+        {
+          "facet": "topic",
+          "label": "colleague endorsement"
+        },
+        {
+          "facet": "activity",
+          "label": "LinkedIn recommendation"
+        }
+      ],
+      "span": {
+        "start_line": 1,
+        "end_line": 12
+      },
+      "quote": "--- title: 'LinkedIn recommendation for Yann Thepaut (2008)' date: '2008-08-02' source: linkedin-recommendation url: https://www.linkedin.com/in/yannthepaut/details/recommendations/ author: 'Not Yann: a recommender (Colleague at Chrysler/Jeep Europe); names left out on purpose' relationship: 'worked with Yann on the same team' note: 'Words of someone else about Yann, copied word for word on 1 Dec 2026. Not his own words.' --- I had the pleasure to have Yann as a colleague Yann during the set-up ",
+      "item_id": "linkedin-recommendations-2008-08-02-recommendation-13-md-11bb2631df:0001-0012",
+      "source_id": "linkedin-recommendations-2008-08-02-recommendation-13-md-11bb2631df",
+      "path": "linkedin-recommendations/2008-08-02-recommendation-13.md",
       "prev": null,
       "next": null
     }

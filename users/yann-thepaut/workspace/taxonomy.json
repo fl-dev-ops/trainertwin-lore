@@ -1,5 +1,13 @@
 {
   "activity": {
+    "recommendation": {
+      "id": "recommendation",
+      "preferred": "recommendation",
+      "aliases": [
+        "recommendation"
+      ],
+      "count": 6
+    },
     "job-posting": {
       "id": "job-posting",
       "preferred": "job posting",
@@ -9,11 +17,27 @@
       ],
       "count": 4
     },
+    "professional-recommendation": {
+      "id": "professional-recommendation",
+      "preferred": "professional recommendation",
+      "aliases": [
+        "professional recommendation"
+      ],
+      "count": 3
+    },
     "social-media-update": {
       "id": "social-media-update",
       "preferred": "social media update",
       "aliases": [
         "social media update"
+      ],
+      "count": 2
+    },
+    "peer-recommendation": {
+      "id": "peer-recommendation",
+      "preferred": "peer recommendation",
+      "aliases": [
+        "peer recommendation"
       ],
       "count": 2
     },
@@ -176,6 +200,46 @@
         "product launch interview"
       ],
       "count": 1
+    },
+    "professional-endorsement": {
+      "id": "professional-endorsement",
+      "preferred": "professional endorsement",
+      "aliases": [
+        "professional endorsement"
+      ],
+      "count": 1
+    },
+    "peer-review": {
+      "id": "peer-review",
+      "preferred": "peer review",
+      "aliases": [
+        "peer review"
+      ],
+      "count": 1
+    },
+    "performance-endorsement": {
+      "id": "performance-endorsement",
+      "preferred": "performance endorsement",
+      "aliases": [
+        "performance endorsement"
+      ],
+      "count": 1
+    },
+    "operational-improvement-and-coaching": {
+      "id": "operational-improvement-and-coaching",
+      "preferred": "operational improvement and coaching",
+      "aliases": [
+        "operational improvement and coaching"
+      ],
+      "count": 1
+    },
+    "linkedin-recommendation": {
+      "id": "linkedin-recommendation",
+      "preferred": "LinkedIn recommendation",
+      "aliases": [
+        "LinkedIn recommendation"
+      ],
+      "count": 1
     }
   },
   "situation": {
@@ -268,6 +332,15 @@
         "Land Rover Defender"
       ],
       "count": 10
+    },
+    "professional-recommendation": {
+      "id": "professional-recommendation",
+      "preferred": "professional recommendation",
+      "aliases": [
+        "professional endorsement",
+        "professional recommendation"
+      ],
+      "count": 5
     },
     "social-media-metadata": {
       "id": "social-media-metadata",
@@ -374,6 +447,15 @@
       "aliases": [
         "French Rugby Team (XV de France)",
         "XV de France"
+      ],
+      "count": 2
+    },
+    "colleague-recommendation": {
+      "id": "colleague-recommendation",
+      "preferred": "colleague recommendation",
+      "aliases": [
+        "colleague endorsement",
+        "colleague recommendation"
       ],
       "count": 2
     },
@@ -1598,6 +1680,94 @@
       "preferred": "Range Rover Evoque",
       "aliases": [
         "Range Rover Evoque"
+      ],
+      "count": 1
+    },
+    "professional-skills-assessment": {
+      "id": "professional-skills-assessment",
+      "preferred": "professional skills assessment",
+      "aliases": [
+        "professional skills assessment"
+      ],
+      "count": 1
+    },
+    "leadership-and-work-ethic": {
+      "id": "leadership-and-work-ethic",
+      "preferred": "leadership and work ethic",
+      "aliases": [
+        "leadership and work ethic"
+      ],
+      "count": 1
+    },
+    "stakeholder-relationship-and-regional-performance-management": {
+      "id": "stakeholder-relationship-and-regional-performance-management",
+      "preferred": "stakeholder relationship and regional performance management",
+      "aliases": [
+        "stakeholder relationship and regional performance management"
+      ],
+      "count": 1
+    },
+    "automotive-business-expertise": {
+      "id": "automotive-business-expertise",
+      "preferred": "automotive business expertise",
+      "aliases": [
+        "automotive business expertise"
+      ],
+      "count": 1
+    },
+    "sales-management": {
+      "id": "sales-management",
+      "preferred": "sales management",
+      "aliases": [
+        "sales management"
+      ],
+      "count": 1
+    },
+    "performance-assessment": {
+      "id": "performance-assessment",
+      "preferred": "performance assessment",
+      "aliases": [
+        "performance assessment"
+      ],
+      "count": 1
+    },
+    "automotive-kpi-and-business-performance": {
+      "id": "automotive-kpi-and-business-performance",
+      "preferred": "automotive KPI and business performance",
+      "aliases": [
+        "automotive KPI and business performance"
+      ],
+      "count": 1
+    },
+    "automotive-retail-professional-competencies": {
+      "id": "automotive-retail-professional-competencies",
+      "preferred": "automotive retail professional competencies",
+      "aliases": [
+        "automotive retail professional competencies"
+      ],
+      "count": 1
+    },
+    "process-excellence-and-nps-coaching": {
+      "id": "process-excellence-and-nps-coaching",
+      "preferred": "process excellence and NPS coaching",
+      "aliases": [
+        "process excellence and NPS coaching"
+      ],
+      "count": 1
+    },
+    "automotive-retail-performance-consulting": {
+      "id": "automotive-retail-performance-consulting",
+      "preferred": "automotive retail performance consulting",
+      "aliases": [
+        "automotive retail performance consulting"
+      ],
+      "count": 1
+    },
+    "automotive-dealership-consultancy-services": {
+      "id": "automotive-dealership-consultancy-services",
+      "preferred": "automotive dealership consultancy services",
+      "aliases": [
+        "automotive dealership consultancy services"
       ],
       "count": 1
     }
