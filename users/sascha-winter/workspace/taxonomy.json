@@ -1,0 +1,2392 @@
+{
+  "activity": {
+    "public-speaking": {
+      "id": "public-speaking",
+      "preferred": "public speaking",
+      "aliases": [
+        "public speaking"
+      ],
+      "count": 17
+    },
+    "executive-communication": {
+      "id": "executive-communication",
+      "preferred": "executive communication",
+      "aliases": [
+        "executive communication"
+      ],
+      "count": 8
+    },
+    "media-training": {
+      "id": "media-training",
+      "preferred": "media training",
+      "aliases": [
+        "media training"
+      ],
+      "count": 6
+    },
+    "boardroom-presentation": {
+      "id": "boardroom-presentation",
+      "preferred": "boardroom presentation",
+      "aliases": [
+        "boardroom presentation",
+        "boardroom presentations"
+      ],
+      "count": 5
+    },
+    "business-presentations": {
+      "id": "business-presentations",
+      "preferred": "business presentations",
+      "aliases": [
+        "business presentations"
+      ],
+      "count": 5
+    },
+    "leadership-communication": {
+      "id": "leadership-communication",
+      "preferred": "leadership communication",
+      "aliases": [
+        "leadership communication"
+      ],
+      "count": 5
+    },
+    "executive-coaching": {
+      "id": "executive-coaching",
+      "preferred": "executive coaching",
+      "aliases": [
+        "executive coaching"
+      ],
+      "count": 4
+    },
+    "presentation-q-a": {
+      "id": "presentation-q-a",
+      "preferred": "presentation Q&A",
+      "aliases": [
+        "presentation Q&A"
+      ],
+      "count": 4
+    },
+    "presentation-preparation": {
+      "id": "presentation-preparation",
+      "preferred": "presentation preparation",
+      "aliases": [
+        "presentation preparation"
+      ],
+      "count": 4
+    },
+    "presenting": {
+      "id": "presenting",
+      "preferred": "presenting",
+      "aliases": [
+        "presenting"
+      ],
+      "count": 3
+    },
+    "q-a-handling": {
+      "id": "q-a-handling",
+      "preferred": "Q&A handling",
+      "aliases": [
+        "Q&A handling"
+      ],
+      "count": 3
+    },
+    "executive-presentation": {
+      "id": "executive-presentation",
+      "preferred": "executive presentation",
+      "aliases": [
+        "executive presentation"
+      ],
+      "count": 3
+    },
+    "presentation-training": {
+      "id": "presentation-training",
+      "preferred": "presentation training",
+      "aliases": [
+        "presentation training"
+      ],
+      "count": 2
+    },
+    "media-interview-preparation": {
+      "id": "media-interview-preparation",
+      "preferred": "media interview preparation",
+      "aliases": [
+        "media interview preparation"
+      ],
+      "count": 2
+    },
+    "presentation-closing": {
+      "id": "presentation-closing",
+      "preferred": "presentation closing",
+      "aliases": [
+        "presentation closing"
+      ],
+      "count": 2
+    },
+    "team-celebration": {
+      "id": "team-celebration",
+      "preferred": "team celebration",
+      "aliases": [
+        "team celebration"
+      ],
+      "count": 1
+    },
+    "business-launch-announcement": {
+      "id": "business-launch-announcement",
+      "preferred": "business launch announcement",
+      "aliases": [
+        "business launch announcement"
+      ],
+      "count": 1
+    },
+    "product-launch": {
+      "id": "product-launch",
+      "preferred": "product launch",
+      "aliases": [
+        "product launch"
+      ],
+      "count": 1
+    },
+    "facility-opening": {
+      "id": "facility-opening",
+      "preferred": "facility opening",
+      "aliases": [
+        "facility opening"
+      ],
+      "count": 1
+    },
+    "executive-recognition-announcement": {
+      "id": "executive-recognition-announcement",
+      "preferred": "executive recognition announcement",
+      "aliases": [
+        "executive recognition announcement"
+      ],
+      "count": 1
+    },
+    "recruitment": {
+      "id": "recruitment",
+      "preferred": "recruitment",
+      "aliases": [
+        "recruitment"
+      ],
+      "count": 1
+    },
+    "event-announcement": {
+      "id": "event-announcement",
+      "preferred": "event announcement",
+      "aliases": [
+        "event announcement"
+      ],
+      "count": 1
+    },
+    "company-milestone": {
+      "id": "company-milestone",
+      "preferred": "company milestone",
+      "aliases": [
+        "company milestone"
+      ],
+      "count": 1
+    },
+    "product-launch-event": {
+      "id": "product-launch-event",
+      "preferred": "product launch event",
+      "aliases": [
+        "product launch event"
+      ],
+      "count": 1
+    },
+    "site-opening-event": {
+      "id": "site-opening-event",
+      "preferred": "site opening event",
+      "aliases": [
+        "site opening event"
+      ],
+      "count": 1
+    },
+    "team-video": {
+      "id": "team-video",
+      "preferred": "team video",
+      "aliases": [
+        "team video"
+      ],
+      "count": 1
+    },
+    "podcast-guest-invitation": {
+      "id": "podcast-guest-invitation",
+      "preferred": "podcast guest invitation",
+      "aliases": [
+        "podcast guest invitation"
+      ],
+      "count": 1
+    },
+    "corporate-training-workshop": {
+      "id": "corporate-training-workshop",
+      "preferred": "corporate training workshop",
+      "aliases": [
+        "corporate training workshop"
+      ],
+      "count": 1
+    },
+    "professional-recommendation": {
+      "id": "professional-recommendation",
+      "preferred": "professional recommendation",
+      "aliases": [
+        "professional recommendation"
+      ],
+      "count": 1
+    },
+    "meeting-preparation": {
+      "id": "meeting-preparation",
+      "preferred": "meeting preparation",
+      "aliases": [
+        "meeting preparation"
+      ],
+      "count": 1
+    },
+    "masterclass-launch": {
+      "id": "masterclass-launch",
+      "preferred": "masterclass launch",
+      "aliases": [
+        "masterclass launch"
+      ],
+      "count": 1
+    },
+    "podcast-interview": {
+      "id": "podcast-interview",
+      "preferred": "podcast interview",
+      "aliases": [
+        "podcast interview"
+      ],
+      "count": 1
+    },
+    "course-creation": {
+      "id": "course-creation",
+      "preferred": "course creation",
+      "aliases": [
+        "course creation"
+      ],
+      "count": 1
+    },
+    "creator-recruitment": {
+      "id": "creator-recruitment",
+      "preferred": "creator recruitment",
+      "aliases": [
+        "creator recruitment"
+      ],
+      "count": 1
+    },
+    "executive-education": {
+      "id": "executive-education",
+      "preferred": "Executive Education",
+      "aliases": [
+        "Executive Education"
+      ],
+      "count": 1
+    },
+    "expert-recruitment": {
+      "id": "expert-recruitment",
+      "preferred": "expert recruitment",
+      "aliases": [
+        "expert recruitment"
+      ],
+      "count": 1
+    },
+    "presentation": {
+      "id": "presentation",
+      "preferred": "presentation",
+      "aliases": [
+        "presentation"
+      ],
+      "count": 1
+    },
+    "executive-masterclass": {
+      "id": "executive-masterclass",
+      "preferred": "executive masterclass",
+      "aliases": [
+        "executive masterclass"
+      ],
+      "count": 1
+    },
+    "pausing-before-answering": {
+      "id": "pausing-before-answering",
+      "preferred": "pausing before answering",
+      "aliases": [
+        "pausing before answering"
+      ],
+      "count": 1
+    },
+    "asking-questions": {
+      "id": "asking-questions",
+      "preferred": "asking questions",
+      "aliases": [
+        "asking questions"
+      ],
+      "count": 1
+    },
+    "expert-network-recruitment": {
+      "id": "expert-network-recruitment",
+      "preferred": "expert network recruitment",
+      "aliases": [
+        "expert network recruitment"
+      ],
+      "count": 1
+    },
+    "course-completion": {
+      "id": "course-completion",
+      "preferred": "course completion",
+      "aliases": [
+        "course completion"
+      ],
+      "count": 1
+    },
+    "masterclass": {
+      "id": "masterclass",
+      "preferred": "masterclass",
+      "aliases": [
+        "masterclass"
+      ],
+      "count": 1
+    },
+    "rehearsal": {
+      "id": "rehearsal",
+      "preferred": "rehearsal",
+      "aliases": [
+        "rehearsal"
+      ],
+      "count": 1
+    },
+    "finding-a-tutor": {
+      "id": "finding-a-tutor",
+      "preferred": "finding a tutor",
+      "aliases": [
+        "finding a tutor"
+      ],
+      "count": 1
+    },
+    "sales-training-course": {
+      "id": "sales-training-course",
+      "preferred": "sales training course",
+      "aliases": [
+        "sales training course"
+      ],
+      "count": 1
+    },
+    "executive-presenting": {
+      "id": "executive-presenting",
+      "preferred": "executive presenting",
+      "aliases": [
+        "executive presenting"
+      ],
+      "count": 1
+    },
+    "media-interview": {
+      "id": "media-interview",
+      "preferred": "media interview",
+      "aliases": [
+        "media interview"
+      ],
+      "count": 1
+    },
+    "meeting-facilitation": {
+      "id": "meeting-facilitation",
+      "preferred": "meeting facilitation",
+      "aliases": [
+        "meeting facilitation"
+      ],
+      "count": 1
+    },
+    "leadership-development": {
+      "id": "leadership-development",
+      "preferred": "leadership development",
+      "aliases": [
+        "leadership development"
+      ],
+      "count": 1
+    },
+    "leadership-communication-training": {
+      "id": "leadership-communication-training",
+      "preferred": "leadership communication training",
+      "aliases": [
+        "leadership communication training"
+      ],
+      "count": 1
+    },
+    "radio-interview": {
+      "id": "radio-interview",
+      "preferred": "radio interview",
+      "aliases": [
+        "radio interview"
+      ],
+      "count": 1
+    },
+    "competition-structure": {
+      "id": "competition-structure",
+      "preferred": "competition structure",
+      "aliases": [
+        "competition structure"
+      ],
+      "count": 1
+    },
+    "live-cooking-showcase": {
+      "id": "live-cooking-showcase",
+      "preferred": "live cooking showcase",
+      "aliases": [
+        "live cooking showcase"
+      ],
+      "count": 1
+    },
+    "recipe-planning": {
+      "id": "recipe-planning",
+      "preferred": "recipe planning",
+      "aliases": [
+        "recipe planning"
+      ],
+      "count": 1
+    },
+    "live-culinary-performance": {
+      "id": "live-culinary-performance",
+      "preferred": "live culinary performance",
+      "aliases": [
+        "live culinary performance"
+      ],
+      "count": 1
+    },
+    "radio-show-wrap-up": {
+      "id": "radio-show-wrap-up",
+      "preferred": "radio show wrap-up",
+      "aliases": [
+        "radio show wrap-up"
+      ],
+      "count": 1
+    },
+    "broadcast-outro": {
+      "id": "broadcast-outro",
+      "preferred": "broadcast outro",
+      "aliases": [
+        "broadcast outro"
+      ],
+      "count": 1
+    }
+  },
+  "situation": {
+    "crisis-management": {
+      "id": "crisis-management",
+      "preferred": "crisis management",
+      "aliases": [
+        "crisis management"
+      ],
+      "count": 5
+    },
+    "crisis-hits": {
+      "id": "crisis-hits",
+      "preferred": "crisis hits",
+      "aliases": [
+        "crisis hits"
+      ],
+      "count": 4
+    },
+    "when-something-goes-wrong": {
+      "id": "when-something-goes-wrong",
+      "preferred": "when something goes wrong",
+      "aliases": [
+        "when something goes wrong"
+      ],
+      "count": 3
+    },
+    "presenting-or-negotiating-in-the-gcc": {
+      "id": "presenting-or-negotiating-in-the-gcc",
+      "preferred": "presenting or negotiating in the GCC",
+      "aliases": [
+        "presenting or negotiating in the GCC"
+      ],
+      "count": 3
+    },
+    "high-stakes-meeting": {
+      "id": "high-stakes-meeting",
+      "preferred": "high-stakes meeting",
+      "aliases": [
+        "high-stakes meeting"
+      ],
+      "count": 3
+    },
+    "multinational-audience": {
+      "id": "multinational-audience",
+      "preferred": "multinational audience",
+      "aliases": [
+        "multinational audience"
+      ],
+      "count": 2
+    },
+    "silent-audience": {
+      "id": "silent-audience",
+      "preferred": "silent audience",
+      "aliases": [
+        "silent audience"
+      ],
+      "count": 2
+    },
+    "customer-service-call-routing-failure": {
+      "id": "customer-service-call-routing-failure",
+      "preferred": "customer service call routing failure",
+      "aliases": [
+        "customer service call routing failure"
+      ],
+      "count": 1
+    },
+    "western-criticism-of-alcohol-ban-at-saudi-world-cup-2034": {
+      "id": "western-criticism-of-alcohol-ban-at-saudi-world-cup-2034",
+      "preferred": "Western criticism of alcohol ban at Saudi World Cup 2034",
+      "aliases": [
+        "Western criticism of alcohol ban at Saudi World Cup 2034"
+      ],
+      "count": 1
+    },
+    "ramadan": {
+      "id": "ramadan",
+      "preferred": "Ramadan",
+      "aliases": [
+        "Ramadan"
+      ],
+      "count": 1
+    },
+    "banks-closing-branches-and-withdrawing-safe-deposit-box-serv": {
+      "id": "banks-closing-branches-and-withdrawing-safe-deposit-box-serv",
+      "preferred": "banks closing branches and withdrawing safe deposit box services",
+      "aliases": [
+        "banks closing branches and withdrawing safe deposit box services"
+      ],
+      "count": 1
+    },
+    "traveling-through-dubai-immigration": {
+      "id": "traveling-through-dubai-immigration",
+      "preferred": "traveling through Dubai immigration",
+      "aliases": [
+        "traveling through Dubai immigration"
+      ],
+      "count": 1
+    },
+    "storing-gold-and-high-value-assets": {
+      "id": "storing-gold-and-high-value-assets",
+      "preferred": "storing gold and high-value assets",
+      "aliases": [
+        "storing gold and high-value assets"
+      ],
+      "count": 1
+    },
+    "managing-team-morale-without-having-all-the-answers": {
+      "id": "managing-team-morale-without-having-all-the-answers",
+      "preferred": "managing team morale without having all the answers",
+      "aliases": [
+        "managing team morale without having all the answers"
+      ],
+      "count": 1
+    },
+    "work-anniversary": {
+      "id": "work-anniversary",
+      "preferred": "work anniversary",
+      "aliases": [
+        "work anniversary"
+      ],
+      "count": 1
+    },
+    "financial-crisis": {
+      "id": "financial-crisis",
+      "preferred": "financial crisis",
+      "aliases": [
+        "financial crisis"
+      ],
+      "count": 1
+    },
+    "fear-of-judgment-while-presenting": {
+      "id": "fear-of-judgment-while-presenting",
+      "preferred": "fear of judgment while presenting",
+      "aliases": [
+        "fear of judgment while presenting"
+      ],
+      "count": 1
+    },
+    "banks-exiting-safe-deposit-box-services": {
+      "id": "banks-exiting-safe-deposit-box-services",
+      "preferred": "banks exiting safe deposit box services",
+      "aliases": [
+        "banks exiting safe deposit box services"
+      ],
+      "count": 1
+    },
+    "job-redundancy": {
+      "id": "job-redundancy",
+      "preferred": "job redundancy",
+      "aliases": [
+        "job redundancy"
+      ],
+      "count": 1
+    },
+    "insecure-leadership": {
+      "id": "insecure-leadership",
+      "preferred": "insecure leadership",
+      "aliases": [
+        "insecure leadership"
+      ],
+      "count": 1
+    },
+    "natural-disasters-and-pandemic-response": {
+      "id": "natural-disasters-and-pandemic-response",
+      "preferred": "natural disasters and pandemic response",
+      "aliases": [
+        "natural disasters and pandemic response"
+      ],
+      "count": 1
+    },
+    "job-loss-or-career-transition": {
+      "id": "job-loss-or-career-transition",
+      "preferred": "job loss or career transition",
+      "aliases": [
+        "job loss or career transition"
+      ],
+      "count": 1
+    },
+    "navigating-severe-storms-and-disruption": {
+      "id": "navigating-severe-storms-and-disruption",
+      "preferred": "navigating severe storms and disruption",
+      "aliases": [
+        "navigating severe storms and disruption"
+      ],
+      "count": 1
+    },
+    "feeling-not-good-enough-or-judged": {
+      "id": "feeling-not-good-enough-or-judged",
+      "preferred": "feeling not good enough or judged",
+      "aliases": [
+        "feeling not good enough or judged"
+      ],
+      "count": 1
+    },
+    "long-term-residence-and-cultural-integration": {
+      "id": "long-term-residence-and-cultural-integration",
+      "preferred": "long-term residence and cultural integration",
+      "aliases": [
+        "long-term residence and cultural integration"
+      ],
+      "count": 1
+    },
+    "navigating-global-uncertainty-and-building-a-life-abroad": {
+      "id": "navigating-global-uncertainty-and-building-a-life-abroad",
+      "preferred": "navigating global uncertainty and building a life abroad",
+      "aliases": [
+        "navigating global uncertainty and building a life abroad"
+      ],
+      "count": 1
+    },
+    "communicating-under-pressure": {
+      "id": "communicating-under-pressure",
+      "preferred": "communicating under pressure",
+      "aliases": [
+        "communicating under pressure"
+      ],
+      "count": 1
+    },
+    "freezing-and-nerves-during-presentations": {
+      "id": "freezing-and-nerves-during-presentations",
+      "preferred": "freezing and nerves during presentations",
+      "aliases": [
+        "freezing and nerves during presentations"
+      ],
+      "count": 1
+    },
+    "preparing-for-boardroom-meetings": {
+      "id": "preparing-for-boardroom-meetings",
+      "preferred": "preparing for boardroom meetings",
+      "aliases": [
+        "preparing for boardroom meetings"
+      ],
+      "count": 1
+    },
+    "teams-failing-slowly-due-to-unclear-briefs-and-vague-feedbac": {
+      "id": "teams-failing-slowly-due-to-unclear-briefs-and-vague-feedbac",
+      "preferred": "teams failing slowly due to unclear briefs and vague feedback",
+      "aliases": [
+        "teams failing slowly due to unclear briefs and vague feedback"
+      ],
+      "count": 1
+    },
+    "freezing-in-front-of-a-room": {
+      "id": "freezing-in-front-of-a-room",
+      "preferred": "freezing in front of a room",
+      "aliases": [
+        "freezing in front of a room"
+      ],
+      "count": 1
+    },
+    "opening-a-presentation": {
+      "id": "opening-a-presentation",
+      "preferred": "opening a presentation",
+      "aliases": [
+        "opening a presentation"
+      ],
+      "count": 1
+    },
+    "public-speaking-anxiety": {
+      "id": "public-speaking-anxiety",
+      "preferred": "public speaking anxiety",
+      "aliases": [
+        "public speaking anxiety"
+      ],
+      "count": 1
+    },
+    "pressure-rises": {
+      "id": "pressure-rises",
+      "preferred": "pressure rises",
+      "aliases": [
+        "pressure rises"
+      ],
+      "count": 1
+    },
+    "being-interviewed-on-camera-podcast-or-panel": {
+      "id": "being-interviewed-on-camera-podcast-or-panel",
+      "preferred": "being interviewed on camera, podcast, or panel",
+      "aliases": [
+        "being interviewed on camera, podcast, or panel"
+      ],
+      "count": 1
+    },
+    "expats-speaking-negatively-about-host-culture": {
+      "id": "expats-speaking-negatively-about-host-culture",
+      "preferred": "expats speaking negatively about host culture",
+      "aliases": [
+        "expats speaking negatively about host culture"
+      ],
+      "count": 1
+    },
+    "preparing-startups-for-fundraising": {
+      "id": "preparing-startups-for-fundraising",
+      "preferred": "preparing startups for fundraising",
+      "aliases": [
+        "preparing startups for fundraising"
+      ],
+      "count": 1
+    },
+    "urgent-media-statement-response": {
+      "id": "urgent-media-statement-response",
+      "preferred": "urgent media statement response",
+      "aliases": [
+        "urgent media statement response"
+      ],
+      "count": 1
+    },
+    "slow-driving-on-highways": {
+      "id": "slow-driving-on-highways",
+      "preferred": "slow driving on highways",
+      "aliases": [
+        "slow driving on highways"
+      ],
+      "count": 1
+    },
+    "blocking-passing-lanes": {
+      "id": "blocking-passing-lanes",
+      "preferred": "blocking passing lanes",
+      "aliases": [
+        "blocking passing lanes"
+      ],
+      "count": 1
+    },
+    "running-out-of-time-with-slides-remaining": {
+      "id": "running-out-of-time-with-slides-remaining",
+      "preferred": "running out of time with slides remaining",
+      "aliases": [
+        "running out of time with slides remaining"
+      ],
+      "count": 1
+    },
+    "multilingual-audience": {
+      "id": "multilingual-audience",
+      "preferred": "multilingual audience",
+      "aliases": [
+        "multilingual audience"
+      ],
+      "count": 1
+    },
+    "hesitant-audience": {
+      "id": "hesitant-audience",
+      "preferred": "hesitant audience",
+      "aliases": [
+        "hesitant audience"
+      ],
+      "count": 1
+    },
+    "hierarchical-business-culture": {
+      "id": "hierarchical-business-culture",
+      "preferred": "hierarchical business culture",
+      "aliases": [
+        "hierarchical business culture"
+      ],
+      "count": 1
+    },
+    "executive-questions-in-meetings": {
+      "id": "executive-questions-in-meetings",
+      "preferred": "executive questions in meetings",
+      "aliases": [
+        "executive questions in meetings"
+      ],
+      "count": 1
+    },
+    "presenting-to-leadership-teams-in-the-gcc": {
+      "id": "presenting-to-leadership-teams-in-the-gcc",
+      "preferred": "presenting to leadership teams in the GCC",
+      "aliases": [
+        "presenting to leadership teams in the GCC"
+      ],
+      "count": 1
+    },
+    "delegated-work-returns-not-meeting-expectations": {
+      "id": "delegated-work-returns-not-meeting-expectations",
+      "preferred": "delegated work returns not meeting expectations",
+      "aliases": [
+        "delegated work returns not meeting expectations"
+      ],
+      "count": 1
+    },
+    "announcing-a-decision-to-a-doubtful-audience": {
+      "id": "announcing-a-decision-to-a-doubtful-audience",
+      "preferred": "announcing a decision to a doubtful audience",
+      "aliases": [
+        "announcing a decision to a doubtful audience"
+      ],
+      "count": 1
+    },
+    "feeling-uncomfortable-at-networking-receptions": {
+      "id": "feeling-uncomfortable-at-networking-receptions",
+      "preferred": "feeling uncomfortable at networking receptions",
+      "aliases": [
+        "feeling uncomfortable at networking receptions"
+      ],
+      "count": 1
+    },
+    "media-appearance": {
+      "id": "media-appearance",
+      "preferred": "media appearance",
+      "aliases": [
+        "media appearance"
+      ],
+      "count": 1
+    },
+    "speaking-with-journalists": {
+      "id": "speaking-with-journalists",
+      "preferred": "speaking with journalists",
+      "aliases": [
+        "speaking with journalists"
+      ],
+      "count": 1
+    },
+    "small-talk-with-reporters": {
+      "id": "small-talk-with-reporters",
+      "preferred": "small talk with reporters",
+      "aliases": [
+        "small talk with reporters"
+      ],
+      "count": 1
+    },
+    "journalist-follow-up-after-formal-interview": {
+      "id": "journalist-follow-up-after-formal-interview",
+      "preferred": "journalist follow-up after formal interview",
+      "aliases": [
+        "journalist follow-up after formal interview"
+      ],
+      "count": 1
+    },
+    "leading-discussions-where-junior-team-members-hold-back": {
+      "id": "leading-discussions-where-junior-team-members-hold-back",
+      "preferred": "leading discussions where junior team members hold back",
+      "aliases": [
+        "leading discussions where junior team members hold back"
+      ],
+      "count": 1
+    },
+    "aligning-time-allocation-with-stated-leadership-priorities": {
+      "id": "aligning-time-allocation-with-stated-leadership-priorities",
+      "preferred": "aligning time allocation with stated leadership priorities",
+      "aliases": [
+        "aligning time allocation with stated leadership priorities"
+      ],
+      "count": 1
+    },
+    "handling-pressure-in-a-crisis-update": {
+      "id": "handling-pressure-in-a-crisis-update",
+      "preferred": "handling pressure in a crisis update",
+      "aliases": [
+        "handling pressure in a crisis update"
+      ],
+      "count": 1
+    },
+    "uncertainty-during-an-incident": {
+      "id": "uncertainty-during-an-incident",
+      "preferred": "uncertainty during an incident",
+      "aliases": [
+        "uncertainty during an incident"
+      ],
+      "count": 1
+    },
+    "setting-expectations-under-pressure": {
+      "id": "setting-expectations-under-pressure",
+      "preferred": "setting expectations under pressure",
+      "aliases": [
+        "setting expectations under pressure"
+      ],
+      "count": 1
+    },
+    "board-presentation": {
+      "id": "board-presentation",
+      "preferred": "board presentation",
+      "aliases": [
+        "board presentation"
+      ],
+      "count": 1
+    },
+    "performance-anxiety": {
+      "id": "performance-anxiety",
+      "preferred": "performance anxiety",
+      "aliases": [
+        "performance anxiety"
+      ],
+      "count": 1
+    },
+    "uae-national-day-celebration": {
+      "id": "uae-national-day-celebration",
+      "preferred": "UAE National Day celebration",
+      "aliases": [
+        "UAE National Day celebration"
+      ],
+      "count": 1
+    },
+    "regional-geopolitical-tension": {
+      "id": "regional-geopolitical-tension",
+      "preferred": "regional geopolitical tension",
+      "aliases": [
+        "regional geopolitical tension"
+      ],
+      "count": 1
+    },
+    "handling-curveball-ingredients": {
+      "id": "handling-curveball-ingredients",
+      "preferred": "handling curveball ingredients",
+      "aliases": [
+        "handling curveball ingredients"
+      ],
+      "count": 1
+    },
+    "international-culinary-techniques": {
+      "id": "international-culinary-techniques",
+      "preferred": "international culinary techniques",
+      "aliases": [
+        "international culinary techniques"
+      ],
+      "count": 1
+    },
+    "kitchen-concentration": {
+      "id": "kitchen-concentration",
+      "preferred": "kitchen concentration",
+      "aliases": [
+        "kitchen concentration"
+      ],
+      "count": 1
+    }
+  },
+  "topic": {
+    "safe-deposit-boxes": {
+      "id": "safe-deposit-boxes",
+      "preferred": "safe deposit boxes",
+      "aliases": [
+        "safe deposit boxes",
+        "safe deposit lockers",
+        "safety deposit boxes"
+      ],
+      "count": 11
+    },
+    "executive-presence": {
+      "id": "executive-presence",
+      "preferred": "executive presence",
+      "aliases": [
+        "executive presence"
+      ],
+      "count": 10
+    },
+    "crisis-communication": {
+      "id": "crisis-communication",
+      "preferred": "crisis communication",
+      "aliases": [
+        "crisis communication"
+      ],
+      "count": 9
+    },
+    "executive-communication": {
+      "id": "executive-communication",
+      "preferred": "executive communication",
+      "aliases": [
+        "executive communication"
+      ],
+      "count": 8
+    },
+    "public-speaking": {
+      "id": "public-speaking",
+      "preferred": "public speaking",
+      "aliases": [
+        "public speaking"
+      ],
+      "count": 4
+    },
+    "executive-storytelling": {
+      "id": "executive-storytelling",
+      "preferred": "executive storytelling",
+      "aliases": [
+        "executive storytelling"
+      ],
+      "count": 4
+    },
+    "crisis-communication-statement": {
+      "id": "crisis-communication-statement",
+      "preferred": "crisis communication statement",
+      "aliases": [
+        "crisis communication statement"
+      ],
+      "count": 4
+    },
+    "storytelling-structure": {
+      "id": "storytelling-structure",
+      "preferred": "storytelling structure",
+      "aliases": [
+        "storytelling structure"
+      ],
+      "count": 4
+    },
+    "market-expansion": {
+      "id": "market-expansion",
+      "preferred": "market expansion",
+      "aliases": [
+        "market expansion"
+      ],
+      "count": 3
+    },
+    "automated-safe-deposit-boxes": {
+      "id": "automated-safe-deposit-boxes",
+      "preferred": "automated safe deposit boxes",
+      "aliases": [
+        "automated safe deposit boxes"
+      ],
+      "count": 3
+    },
+    "pausing": {
+      "id": "pausing",
+      "preferred": "pausing",
+      "aliases": [
+        "pausing"
+      ],
+      "count": 3
+    },
+    "data-storytelling": {
+      "id": "data-storytelling",
+      "preferred": "data storytelling",
+      "aliases": [
+        "data storytelling"
+      ],
+      "count": 3
+    },
+    "office-culture": {
+      "id": "office-culture",
+      "preferred": "office culture",
+      "aliases": [
+        "company culture",
+        "office culture"
+      ],
+      "count": 3
+    },
+    "employee-recognition": {
+      "id": "employee-recognition",
+      "preferred": "employee recognition",
+      "aliases": [
+        "employee recognition"
+      ],
+      "count": 2
+    },
+    "leadership-development": {
+      "id": "leadership-development",
+      "preferred": "leadership development",
+      "aliases": [
+        "leadership development"
+      ],
+      "count": 2
+    },
+    "public-speaking-anxiety": {
+      "id": "public-speaking-anxiety",
+      "preferred": "public speaking anxiety",
+      "aliases": [
+        "public speaking anxiety"
+      ],
+      "count": 2
+    },
+    "executive-coaching": {
+      "id": "executive-coaching",
+      "preferred": "executive coaching",
+      "aliases": [
+        "executive coaching"
+      ],
+      "count": 2
+    },
+    "call-to-action": {
+      "id": "call-to-action",
+      "preferred": "call to action",
+      "aliases": [
+        "call to action"
+      ],
+      "count": 2
+    },
+    "active-listening": {
+      "id": "active-listening",
+      "preferred": "active listening",
+      "aliases": [
+        "active listening"
+      ],
+      "count": 2
+    },
+    "bridging-techniques": {
+      "id": "bridging-techniques",
+      "preferred": "bridging techniques",
+      "aliases": [
+        "bridging techniques"
+      ],
+      "count": 2
+    },
+    "presentation-messaging": {
+      "id": "presentation-messaging",
+      "preferred": "presentation messaging",
+      "aliases": [
+        "presentation messaging"
+      ],
+      "count": 2
+    },
+    "expatriate-life-in-the-uae": {
+      "id": "expatriate-life-in-the-uae",
+      "preferred": "expatriate life in the UAE",
+      "aliases": [
+        "expat life in the UAE",
+        "expatriate life in the UAE"
+      ],
+      "count": 2
+    },
+    "expert-based-online-masterclasses": {
+      "id": "expert-based-online-masterclasses",
+      "preferred": "expert-based online masterclasses",
+      "aliases": [
+        "expert-based online masterclasses",
+        "expert-led Masterclasses"
+      ],
+      "count": 2
+    },
+    "presentation-closing": {
+      "id": "presentation-closing",
+      "preferred": "presentation closing",
+      "aliases": [
+        "closing remarks",
+        "presentation closing"
+      ],
+      "count": 2
+    },
+    "presentation-delivery": {
+      "id": "presentation-delivery",
+      "preferred": "presentation delivery",
+      "aliases": [
+        "presentation delivery",
+        "speech delivery"
+      ],
+      "count": 2
+    },
+    "automated-storage": {
+      "id": "automated-storage",
+      "preferred": "automated storage",
+      "aliases": [
+        "automated storage"
+      ],
+      "count": 1
+    },
+    "phone-menu-options": {
+      "id": "phone-menu-options",
+      "preferred": "phone menu options",
+      "aliases": [
+        "phone menu options"
+      ],
+      "count": 1
+    },
+    "etihad-rail": {
+      "id": "etihad-rail",
+      "preferred": "Etihad Rail",
+      "aliases": [
+        "Etihad Rail"
+      ],
+      "count": 1
+    },
+    "global-expansion": {
+      "id": "global-expansion",
+      "preferred": "global expansion",
+      "aliases": [
+        "global expansion"
+      ],
+      "count": 1
+    },
+    "cultural-relativism-and-traditions": {
+      "id": "cultural-relativism-and-traditions",
+      "preferred": "cultural relativism and traditions",
+      "aliases": [
+        "cultural relativism and traditions"
+      ],
+      "count": 1
+    },
+    "market-launch": {
+      "id": "market-launch",
+      "preferred": "market launch",
+      "aliases": [
+        "market launch"
+      ],
+      "count": 1
+    },
+    "event-promotion": {
+      "id": "event-promotion",
+      "preferred": "event promotion",
+      "aliases": [
+        "event promotion"
+      ],
+      "count": 1
+    },
+    "business-expansion": {
+      "id": "business-expansion",
+      "preferred": "business expansion",
+      "aliases": [
+        "business expansion"
+      ],
+      "count": 1
+    },
+    "expansion-into-india": {
+      "id": "expansion-into-india",
+      "preferred": "expansion into India",
+      "aliases": [
+        "expansion into India"
+      ],
+      "count": 1
+    },
+    "valuable-security": {
+      "id": "valuable-security",
+      "preferred": "valuable security",
+      "aliases": [
+        "valuable security"
+      ],
+      "count": 1
+    },
+    "workplace-resilience": {
+      "id": "workplace-resilience",
+      "preferred": "workplace resilience",
+      "aliases": [
+        "workplace resilience"
+      ],
+      "count": 1
+    },
+    "automated-secure-storage": {
+      "id": "automated-secure-storage",
+      "preferred": "automated secure storage",
+      "aliases": [
+        "automated secure storage"
+      ],
+      "count": 1
+    },
+    "corporate-security-recognition": {
+      "id": "corporate-security-recognition",
+      "preferred": "corporate security recognition",
+      "aliases": [
+        "corporate security recognition"
+      ],
+      "count": 1
+    },
+    "job-opportunity": {
+      "id": "job-opportunity",
+      "preferred": "job opportunity",
+      "aliases": [
+        "job opportunity"
+      ],
+      "count": 1
+    },
+    "valuables-and-jewellery-protection": {
+      "id": "valuables-and-jewellery-protection",
+      "preferred": "valuables and jewellery protection",
+      "aliases": [
+        "valuables and jewellery protection"
+      ],
+      "count": 1
+    },
+    "ras-al-khaimah": {
+      "id": "ras-al-khaimah",
+      "preferred": "Ras Al Khaimah",
+      "aliases": [
+        "Ras Al Khaimah"
+      ],
+      "count": 1
+    },
+    "sustainability-and-environmental-protection": {
+      "id": "sustainability-and-environmental-protection",
+      "preferred": "sustainability and environmental protection",
+      "aliases": [
+        "sustainability and environmental protection"
+      ],
+      "count": 1
+    },
+    "smart-locker-launch": {
+      "id": "smart-locker-launch",
+      "preferred": "smart locker launch",
+      "aliases": [
+        "smart locker launch"
+      ],
+      "count": 1
+    },
+    "secure-storage-innovation": {
+      "id": "secure-storage-innovation",
+      "preferred": "secure storage innovation",
+      "aliases": [
+        "secure storage innovation"
+      ],
+      "count": 1
+    },
+    "automated-smart-locker-system": {
+      "id": "automated-smart-locker-system",
+      "preferred": "automated smart locker system",
+      "aliases": [
+        "automated smart locker system"
+      ],
+      "count": 1
+    },
+    "sense-of-belonging": {
+      "id": "sense-of-belonging",
+      "preferred": "sense of belonging",
+      "aliases": [
+        "sense of belonging"
+      ],
+      "count": 1
+    },
+    "team-collaboration": {
+      "id": "team-collaboration",
+      "preferred": "team collaboration",
+      "aliases": [
+        "team collaboration"
+      ],
+      "count": 1
+    },
+    "project-execution": {
+      "id": "project-execution",
+      "preferred": "project execution",
+      "aliases": [
+        "project execution"
+      ],
+      "count": 1
+    },
+    "secure-storage": {
+      "id": "secure-storage",
+      "preferred": "secure storage",
+      "aliases": [
+        "secure storage"
+      ],
+      "count": 1
+    },
+    "valuable-storage-security": {
+      "id": "valuable-storage-security",
+      "preferred": "valuable storage security",
+      "aliases": [
+        "valuable storage security"
+      ],
+      "count": 1
+    },
+    "workplace-appreciation": {
+      "id": "workplace-appreciation",
+      "preferred": "workplace appreciation",
+      "aliases": [
+        "workplace appreciation"
+      ],
+      "count": 1
+    },
+    "team-culture": {
+      "id": "team-culture",
+      "preferred": "team culture",
+      "aliases": [
+        "team culture"
+      ],
+      "count": 1
+    },
+    "active-listening-in-leadership": {
+      "id": "active-listening-in-leadership",
+      "preferred": "active listening in leadership",
+      "aliases": [
+        "active listening in leadership"
+      ],
+      "count": 1
+    },
+    "summer-business-insights": {
+      "id": "summer-business-insights",
+      "preferred": "summer business insights",
+      "aliases": [
+        "summer business insights"
+      ],
+      "count": 1
+    },
+    "indian-independence-day-celebration": {
+      "id": "indian-independence-day-celebration",
+      "preferred": "Indian Independence Day celebration",
+      "aliases": [
+        "Indian Independence Day celebration"
+      ],
+      "count": 1
+    },
+    "asset-protection": {
+      "id": "asset-protection",
+      "preferred": "asset protection",
+      "aliases": [
+        "asset protection"
+      ],
+      "count": 1
+    },
+    "pakistan-independence-day": {
+      "id": "pakistan-independence-day",
+      "preferred": "Pakistan Independence Day",
+      "aliases": [
+        "Pakistan Independence Day"
+      ],
+      "count": 1
+    },
+    "glossophobia": {
+      "id": "glossophobia",
+      "preferred": "glossophobia",
+      "aliases": [
+        "glossophobia"
+      ],
+      "count": 1
+    },
+    "public-speaking-confidence": {
+      "id": "public-speaking-confidence",
+      "preferred": "public speaking confidence",
+      "aliases": [
+        "public speaking confidence"
+      ],
+      "count": 1
+    },
+    "emirates-customer-experience": {
+      "id": "emirates-customer-experience",
+      "preferred": "Emirates customer experience",
+      "aliases": [
+        "Emirates customer experience"
+      ],
+      "count": 1
+    },
+    "social-media-update": {
+      "id": "social-media-update",
+      "preferred": "social media update",
+      "aliases": [
+        "social media update"
+      ],
+      "count": 1
+    },
+    "handling-redundancy": {
+      "id": "handling-redundancy",
+      "preferred": "handling redundancy",
+      "aliases": [
+        "handling redundancy"
+      ],
+      "count": 1
+    },
+    "leadership-insights": {
+      "id": "leadership-insights",
+      "preferred": "leadership insights",
+      "aliases": [
+        "leadership insights"
+      ],
+      "count": 1
+    },
+    "succession-and-legacy": {
+      "id": "succession-and-legacy",
+      "preferred": "succession and legacy",
+      "aliases": [
+        "succession and legacy"
+      ],
+      "count": 1
+    },
+    "mental-health": {
+      "id": "mental-health",
+      "preferred": "mental health",
+      "aliases": [
+        "mental health"
+      ],
+      "count": 1
+    },
+    "micromanagement": {
+      "id": "micromanagement",
+      "preferred": "micromanagement",
+      "aliases": [
+        "micromanagement"
+      ],
+      "count": 1
+    },
+    "crisis-management": {
+      "id": "crisis-management",
+      "preferred": "crisis management",
+      "aliases": [
+        "crisis management"
+      ],
+      "count": 1
+    },
+    "professional-identity": {
+      "id": "professional-identity",
+      "preferred": "professional identity",
+      "aliases": [
+        "professional identity"
+      ],
+      "count": 1
+    },
+    "self-worth": {
+      "id": "self-worth",
+      "preferred": "self-worth",
+      "aliases": [
+        "self-worth"
+      ],
+      "count": 1
+    },
+    "community-resilience": {
+      "id": "community-resilience",
+      "preferred": "community resilience",
+      "aliases": [
+        "community resilience"
+      ],
+      "count": 1
+    },
+    "imposter-syndrome": {
+      "id": "imposter-syndrome",
+      "preferred": "imposter syndrome",
+      "aliases": [
+        "imposter syndrome"
+      ],
+      "count": 1
+    },
+    "inner-critic": {
+      "id": "inner-critic",
+      "preferred": "inner critic",
+      "aliases": [
+        "inner critic"
+      ],
+      "count": 1
+    },
+    "barrakah-in-business": {
+      "id": "barrakah-in-business",
+      "preferred": "Barrakah in business",
+      "aliases": [
+        "Barrakah in business"
+      ],
+      "count": 1
+    },
+    "executive-leadership": {
+      "id": "executive-leadership",
+      "preferred": "executive leadership",
+      "aliases": [
+        "executive leadership"
+      ],
+      "count": 1
+    },
+    "talent-endorsement": {
+      "id": "talent-endorsement",
+      "preferred": "talent endorsement",
+      "aliases": [
+        "talent endorsement"
+      ],
+      "count": 1
+    },
+    "leadership-credibility": {
+      "id": "leadership-credibility",
+      "preferred": "leadership credibility",
+      "aliases": [
+        "leadership credibility"
+      ],
+      "count": 1
+    },
+    "clear-leadership-communication": {
+      "id": "clear-leadership-communication",
+      "preferred": "clear leadership communication",
+      "aliases": [
+        "clear leadership communication"
+      ],
+      "count": 1
+    },
+    "public-speaking-for-executives": {
+      "id": "public-speaking-for-executives",
+      "preferred": "public speaking for executives",
+      "aliases": [
+        "public speaking for executives"
+      ],
+      "count": 1
+    },
+    "public-speaking-training": {
+      "id": "public-speaking-training",
+      "preferred": "public speaking training",
+      "aliases": [
+        "public speaking training"
+      ],
+      "count": 1
+    },
+    "presentation-skills": {
+      "id": "presentation-skills",
+      "preferred": "presentation skills",
+      "aliases": [
+        "presentation skills"
+      ],
+      "count": 1
+    },
+    "hospitality-leadership": {
+      "id": "hospitality-leadership",
+      "preferred": "hospitality leadership",
+      "aliases": [
+        "hospitality leadership"
+      ],
+      "count": 1
+    },
+    "instructor-recruitment": {
+      "id": "instructor-recruitment",
+      "preferred": "instructor recruitment",
+      "aliases": [
+        "instructor recruitment"
+      ],
+      "count": 1
+    },
+    "education-training-management": {
+      "id": "education-training-management",
+      "preferred": "Education & Training Management",
+      "aliases": [
+        "Education & Training Management"
+      ],
+      "count": 1
+    },
+    "body-language": {
+      "id": "body-language",
+      "preferred": "body language",
+      "aliases": [
+        "body language"
+      ],
+      "count": 1
+    },
+    "toyota-building-demolition": {
+      "id": "toyota-building-demolition",
+      "preferred": "Toyota Building demolition",
+      "aliases": [
+        "Toyota Building demolition"
+      ],
+      "count": 1
+    },
+    "urban-heritage": {
+      "id": "urban-heritage",
+      "preferred": "urban heritage",
+      "aliases": [
+        "urban heritage"
+      ],
+      "count": 1
+    },
+    "leadership-blind-spots": {
+      "id": "leadership-blind-spots",
+      "preferred": "leadership blind spots",
+      "aliases": [
+        "leadership blind spots"
+      ],
+      "count": 1
+    },
+    "managing-nerves": {
+      "id": "managing-nerves",
+      "preferred": "managing nerves",
+      "aliases": [
+        "managing nerves"
+      ],
+      "count": 1
+    },
+    "presentation-openings": {
+      "id": "presentation-openings",
+      "preferred": "presentation openings",
+      "aliases": [
+        "presentation openings"
+      ],
+      "count": 1
+    },
+    "audience-connection": {
+      "id": "audience-connection",
+      "preferred": "audience connection",
+      "aliases": [
+        "audience connection"
+      ],
+      "count": 1
+    },
+    "quiet-discipline": {
+      "id": "quiet-discipline",
+      "preferred": "quiet discipline",
+      "aliases": [
+        "quiet discipline"
+      ],
+      "count": 1
+    },
+    "personal-growth": {
+      "id": "personal-growth",
+      "preferred": "personal growth",
+      "aliases": [
+        "personal growth"
+      ],
+      "count": 1
+    },
+    "media-interview-preparation": {
+      "id": "media-interview-preparation",
+      "preferred": "media interview preparation",
+      "aliases": [
+        "media interview preparation"
+      ],
+      "count": 1
+    },
+    "knowledge-sharing": {
+      "id": "knowledge-sharing",
+      "preferred": "knowledge sharing",
+      "aliases": [
+        "knowledge sharing"
+      ],
+      "count": 1
+    },
+    "presentation-evidence": {
+      "id": "presentation-evidence",
+      "preferred": "presentation evidence",
+      "aliases": [
+        "presentation evidence"
+      ],
+      "count": 1
+    },
+    "emirati-culture": {
+      "id": "emirati-culture",
+      "preferred": "Emirati culture",
+      "aliases": [
+        "Emirati culture"
+      ],
+      "count": 1
+    },
+    "startup-finance": {
+      "id": "startup-finance",
+      "preferred": "startup finance",
+      "aliases": [
+        "startup finance"
+      ],
+      "count": 1
+    },
+    "investor-readiness": {
+      "id": "investor-readiness",
+      "preferred": "investor readiness",
+      "aliases": [
+        "investor readiness"
+      ],
+      "count": 1
+    },
+    "relationship-building": {
+      "id": "relationship-building",
+      "preferred": "relationship building",
+      "aliases": [
+        "relationship building"
+      ],
+      "count": 1
+    },
+    "hierarchy-and-saving-face": {
+      "id": "hierarchy-and-saving-face",
+      "preferred": "hierarchy and saving face",
+      "aliases": [
+        "hierarchy and saving face"
+      ],
+      "count": 1
+    },
+    "indirect-communication": {
+      "id": "indirect-communication",
+      "preferred": "indirect communication",
+      "aliases": [
+        "indirect communication"
+      ],
+      "count": 1
+    },
+    "driving-under-the-speed-limit": {
+      "id": "driving-under-the-speed-limit",
+      "preferred": "driving under the speed limit",
+      "aliases": [
+        "driving under the speed limit"
+      ],
+      "count": 1
+    },
+    "lane-discipline-and-overtaking": {
+      "id": "lane-discipline-and-overtaking",
+      "preferred": "lane discipline and overtaking",
+      "aliases": [
+        "lane discipline and overtaking"
+      ],
+      "count": 1
+    },
+    "business-storytelling-structure": {
+      "id": "business-storytelling-structure",
+      "preferred": "business storytelling structure",
+      "aliases": [
+        "business storytelling structure"
+      ],
+      "count": 1
+    },
+    "story-tension": {
+      "id": "story-tension",
+      "preferred": "story tension",
+      "aliases": [
+        "story tension"
+      ],
+      "count": 1
+    },
+    "story-turning-point": {
+      "id": "story-turning-point",
+      "preferred": "story turning point",
+      "aliases": [
+        "story turning point"
+      ],
+      "count": 1
+    },
+    "story-conclusion-and-key-takeaway": {
+      "id": "story-conclusion-and-key-takeaway",
+      "preferred": "story conclusion and key takeaway",
+      "aliases": [
+        "story conclusion and key takeaway"
+      ],
+      "count": 1
+    },
+    "filler-words": {
+      "id": "filler-words",
+      "preferred": "filler words",
+      "aliases": [
+        "filler words"
+      ],
+      "count": 1
+    },
+    "constructive-communication": {
+      "id": "constructive-communication",
+      "preferred": "constructive communication",
+      "aliases": [
+        "constructive communication"
+      ],
+      "count": 1
+    },
+    "messaging": {
+      "id": "messaging",
+      "preferred": "messaging",
+      "aliases": [
+        "messaging"
+      ],
+      "count": 1
+    },
+    "handling-tough-questions": {
+      "id": "handling-tough-questions",
+      "preferred": "handling tough questions",
+      "aliases": [
+        "handling tough questions"
+      ],
+      "count": 1
+    },
+    "time-management-in-presentations": {
+      "id": "time-management-in-presentations",
+      "preferred": "time management in presentations",
+      "aliases": [
+        "time management in presentations"
+      ],
+      "count": 1
+    },
+    "pacing-and-pausing": {
+      "id": "pacing-and-pausing",
+      "preferred": "pacing and pausing",
+      "aliases": [
+        "pacing and pausing"
+      ],
+      "count": 1
+    },
+    "plain-language": {
+      "id": "plain-language",
+      "preferred": "plain language",
+      "aliases": [
+        "plain language"
+      ],
+      "count": 1
+    },
+    "visual-presentation": {
+      "id": "visual-presentation",
+      "preferred": "visual presentation",
+      "aliases": [
+        "visual presentation"
+      ],
+      "count": 1
+    },
+    "key-message-delivery": {
+      "id": "key-message-delivery",
+      "preferred": "key message delivery",
+      "aliases": [
+        "key message delivery"
+      ],
+      "count": 1
+    },
+    "q-a-timing": {
+      "id": "q-a-timing",
+      "preferred": "Q&A timing",
+      "aliases": [
+        "Q&A timing"
+      ],
+      "count": 1
+    },
+    "delivering-the-final-line": {
+      "id": "delivering-the-final-line",
+      "preferred": "delivering the final line",
+      "aliases": [
+        "delivering the final line"
+      ],
+      "count": 1
+    },
+    "presentation-structure": {
+      "id": "presentation-structure",
+      "preferred": "presentation structure",
+      "aliases": [
+        "presentation structure"
+      ],
+      "count": 1
+    },
+    "evidence-and-proof-points": {
+      "id": "evidence-and-proof-points",
+      "preferred": "evidence and proof points",
+      "aliases": [
+        "evidence and proof points"
+      ],
+      "count": 1
+    },
+    "handling-risks": {
+      "id": "handling-risks",
+      "preferred": "handling risks",
+      "aliases": [
+        "handling risks"
+      ],
+      "count": 1
+    },
+    "closing-the-ask": {
+      "id": "closing-the-ask",
+      "preferred": "closing the ask",
+      "aliases": [
+        "closing the ask"
+      ],
+      "count": 1
+    },
+    "python-tutoring": {
+      "id": "python-tutoring",
+      "preferred": "Python tutoring",
+      "aliases": [
+        "Python tutoring"
+      ],
+      "count": 1
+    },
+    "mehrabian-s-7-38-55-rule": {
+      "id": "mehrabian-s-7-38-55-rule",
+      "preferred": "Mehrabian's 7-38-55 rule",
+      "aliases": [
+        "Mehrabian's 7-38-55 rule"
+      ],
+      "count": 1
+    },
+    "verbal-and-nonverbal-alignment": {
+      "id": "verbal-and-nonverbal-alignment",
+      "preferred": "verbal and nonverbal alignment",
+      "aliases": [
+        "verbal and nonverbal alignment"
+      ],
+      "count": 1
+    },
+    "asking-specific-questions": {
+      "id": "asking-specific-questions",
+      "preferred": "asking specific questions",
+      "aliases": [
+        "asking specific questions"
+      ],
+      "count": 1
+    },
+    "priming-questions": {
+      "id": "priming-questions",
+      "preferred": "priming questions",
+      "aliases": [
+        "priming questions"
+      ],
+      "count": 1
+    },
+    "private-follow-up-channels": {
+      "id": "private-follow-up-channels",
+      "preferred": "private follow-up channels",
+      "aliases": [
+        "private follow-up channels"
+      ],
+      "count": 1
+    },
+    "senior-stakeholder-engagement": {
+      "id": "senior-stakeholder-engagement",
+      "preferred": "senior stakeholder engagement",
+      "aliases": [
+        "senior stakeholder engagement"
+      ],
+      "count": 1
+    },
+    "core-messaging": {
+      "id": "core-messaging",
+      "preferred": "core messaging",
+      "aliases": [
+        "core messaging"
+      ],
+      "count": 1
+    },
+    "difficult-question-preparation": {
+      "id": "difficult-question-preparation",
+      "preferred": "difficult question preparation",
+      "aliases": [
+        "difficult question preparation"
+      ],
+      "count": 1
+    },
+    "soundbites": {
+      "id": "soundbites",
+      "preferred": "soundbites",
+      "aliases": [
+        "soundbites"
+      ],
+      "count": 1
+    },
+    "hot-mic-awareness": {
+      "id": "hot-mic-awareness",
+      "preferred": "hot mic awareness",
+      "aliases": [
+        "hot mic awareness"
+      ],
+      "count": 1
+    },
+    "sales-mindset-and-disc-behavior-styles": {
+      "id": "sales-mindset-and-disc-behavior-styles",
+      "preferred": "sales mindset and DISC behavior styles",
+      "aliases": [
+        "sales mindset and DISC behavior styles"
+      ],
+      "count": 1
+    },
+    "internal-communication": {
+      "id": "internal-communication",
+      "preferred": "internal communication",
+      "aliases": [
+        "internal communication"
+      ],
+      "count": 1
+    },
+    "front-line-briefing": {
+      "id": "front-line-briefing",
+      "preferred": "front line briefing",
+      "aliases": [
+        "front line briefing"
+      ],
+      "count": 1
+    },
+    "stakeholder-communication": {
+      "id": "stakeholder-communication",
+      "preferred": "stakeholder communication",
+      "aliases": [
+        "stakeholder communication"
+      ],
+      "count": 1
+    },
+    "public-relations": {
+      "id": "public-relations",
+      "preferred": "public relations",
+      "aliases": [
+        "public relations"
+      ],
+      "count": 1
+    },
+    "slide-deck-design": {
+      "id": "slide-deck-design",
+      "preferred": "slide deck design",
+      "aliases": [
+        "slide deck design"
+      ],
+      "count": 1
+    },
+    "peer-appreciation": {
+      "id": "peer-appreciation",
+      "preferred": "peer appreciation",
+      "aliases": [
+        "peer appreciation"
+      ],
+      "count": 1
+    },
+    "verbal-softeners": {
+      "id": "verbal-softeners",
+      "preferred": "verbal softeners",
+      "aliases": [
+        "verbal softeners"
+      ],
+      "count": 1
+    },
+    "concise-speaking": {
+      "id": "concise-speaking",
+      "preferred": "concise speaking",
+      "aliases": [
+        "concise speaking"
+      ],
+      "count": 1
+    },
+    "data-presentation": {
+      "id": "data-presentation",
+      "preferred": "data presentation",
+      "aliases": [
+        "data presentation"
+      ],
+      "count": 1
+    },
+    "direct-answering": {
+      "id": "direct-answering",
+      "preferred": "direct answering",
+      "aliases": [
+        "direct answering"
+      ],
+      "count": 1
+    },
+    "uae-government-initiatives": {
+      "id": "uae-government-initiatives",
+      "preferred": "UAE Government initiatives",
+      "aliases": [
+        "UAE Government initiatives"
+      ],
+      "count": 1
+    },
+    "cross-cultural-communication": {
+      "id": "cross-cultural-communication",
+      "preferred": "cross-cultural communication",
+      "aliases": [
+        "cross-cultural communication"
+      ],
+      "count": 1
+    },
+    "delegation": {
+      "id": "delegation",
+      "preferred": "delegation",
+      "aliases": [
+        "delegation"
+      ],
+      "count": 1
+    },
+    "decision-communication": {
+      "id": "decision-communication",
+      "preferred": "decision communication",
+      "aliases": [
+        "decision communication"
+      ],
+      "count": 1
+    },
+    "q-a-rehearsal": {
+      "id": "q-a-rehearsal",
+      "preferred": "Q&A rehearsal",
+      "aliases": [
+        "Q&A rehearsal"
+      ],
+      "count": 1
+    },
+    "listening-techniques": {
+      "id": "listening-techniques",
+      "preferred": "listening techniques",
+      "aliases": [
+        "listening techniques"
+      ],
+      "count": 1
+    },
+    "rephrasing-questions": {
+      "id": "rephrasing-questions",
+      "preferred": "rephrasing questions",
+      "aliases": [
+        "rephrasing questions"
+      ],
+      "count": 1
+    },
+    "handling-unknown-answers": {
+      "id": "handling-unknown-answers",
+      "preferred": "handling unknown answers",
+      "aliases": [
+        "handling unknown answers"
+      ],
+      "count": 1
+    },
+    "executive-presence-at-networking-events": {
+      "id": "executive-presence-at-networking-events",
+      "preferred": "executive presence at networking events",
+      "aliases": [
+        "executive presence at networking events"
+      ],
+      "count": 1
+    },
+    "microphone-discipline": {
+      "id": "microphone-discipline",
+      "preferred": "microphone discipline",
+      "aliases": [
+        "microphone discipline"
+      ],
+      "count": 1
+    },
+    "off-the-record-statements": {
+      "id": "off-the-record-statements",
+      "preferred": "off the record statements",
+      "aliases": [
+        "off the record statements"
+      ],
+      "count": 1
+    },
+    "informal-media-interactions": {
+      "id": "informal-media-interactions",
+      "preferred": "informal media interactions",
+      "aliases": [
+        "informal media interactions"
+      ],
+      "count": 1
+    },
+    "key-messaging": {
+      "id": "key-messaging",
+      "preferred": "key messaging",
+      "aliases": [
+        "key messaging"
+      ],
+      "count": 1
+    },
+    "post-interview-questioning": {
+      "id": "post-interview-questioning",
+      "preferred": "post-interview questioning",
+      "aliases": [
+        "post-interview questioning"
+      ],
+      "count": 1
+    },
+    "speaking-last-in-meetings": {
+      "id": "speaking-last-in-meetings",
+      "preferred": "speaking last in meetings",
+      "aliases": [
+        "speaking last in meetings"
+      ],
+      "count": 1
+    },
+    "calendar-management": {
+      "id": "calendar-management",
+      "preferred": "calendar management",
+      "aliases": [
+        "calendar management"
+      ],
+      "count": 1
+    },
+    "eid-al-etihad": {
+      "id": "eid-al-etihad",
+      "preferred": "Eid Al Etihad",
+      "aliases": [
+        "Eid Al Etihad"
+      ],
+      "count": 1
+    },
+    "executive-public-speaking": {
+      "id": "executive-public-speaking",
+      "preferred": "executive public speaking",
+      "aliases": [
+        "executive public speaking"
+      ],
+      "count": 1
+    },
+    "leadership-communication": {
+      "id": "leadership-communication",
+      "preferred": "leadership communication",
+      "aliases": [
+        "leadership communication"
+      ],
+      "count": 1
+    },
+    "arab-cultural-values-and-belonging": {
+      "id": "arab-cultural-values-and-belonging",
+      "preferred": "Arab cultural values and belonging",
+      "aliases": [
+        "Arab cultural values and belonging"
+      ],
+      "count": 1
+    },
+    "culinary-competitions": {
+      "id": "culinary-competitions",
+      "preferred": "culinary competitions",
+      "aliases": [
+        "culinary competitions"
+      ],
+      "count": 1
+    },
+    "black-box-challenge": {
+      "id": "black-box-challenge",
+      "preferred": "black box challenge",
+      "aliases": [
+        "black box challenge"
+      ],
+      "count": 1
+    },
+    "culinary-leadership": {
+      "id": "culinary-leadership",
+      "preferred": "culinary leadership",
+      "aliases": [
+        "culinary leadership"
+      ],
+      "count": 1
+    },
+    "ingredient-improvization": {
+      "id": "ingredient-improvization",
+      "preferred": "ingredient improvization",
+      "aliases": [
+        "ingredient improvization"
+      ],
+      "count": 1
+    },
+    "dish-conceptualization": {
+      "id": "dish-conceptualization",
+      "preferred": "dish conceptualization",
+      "aliases": [
+        "dish conceptualization"
+      ],
+      "count": 1
+    },
+    "flavor-profiling": {
+      "id": "flavor-profiling",
+      "preferred": "flavor profiling",
+      "aliases": [
+        "flavor profiling"
+      ],
+      "count": 1
+    },
+    "event-sponsors": {
+      "id": "event-sponsors",
+      "preferred": "event sponsors",
+      "aliases": [
+        "event sponsors"
+      ],
+      "count": 1
+    },
+    "sensory-evaluation": {
+      "id": "sensory-evaluation",
+      "preferred": "sensory evaluation",
+      "aliases": [
+        "sensory evaluation"
+      ],
+      "count": 1
+    },
+    "event-scheduling": {
+      "id": "event-scheduling",
+      "preferred": "event scheduling",
+      "aliases": [
+        "event scheduling"
+      ],
+      "count": 1
+    },
+    "local-weekend-preview": {
+      "id": "local-weekend-preview",
+      "preferred": "local weekend preview",
+      "aliases": [
+        "local weekend preview"
+      ],
+      "count": 1
+    }
+  }
+}
