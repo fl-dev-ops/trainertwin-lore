@@ -6,7 +6,7 @@
       "aliases": [
         "public speaking"
       ],
-      "count": 17
+      "count": 18
     },
     "executive-communication": {
       "id": "executive-communication",
@@ -23,6 +23,22 @@
         "media training"
       ],
       "count": 6
+    },
+    "leadership-communication": {
+      "id": "leadership-communication",
+      "preferred": "leadership communication",
+      "aliases": [
+        "leadership communication"
+      ],
+      "count": 6
+    },
+    "executive-coaching": {
+      "id": "executive-coaching",
+      "preferred": "executive coaching",
+      "aliases": [
+        "executive coaching"
+      ],
+      "count": 5
     },
     "boardroom-presentation": {
       "id": "boardroom-presentation",
@@ -41,22 +57,6 @@
       ],
       "count": 5
     },
-    "leadership-communication": {
-      "id": "leadership-communication",
-      "preferred": "leadership communication",
-      "aliases": [
-        "leadership communication"
-      ],
-      "count": 5
-    },
-    "executive-coaching": {
-      "id": "executive-coaching",
-      "preferred": "executive coaching",
-      "aliases": [
-        "executive coaching"
-      ],
-      "count": 4
-    },
     "presentation-q-a": {
       "id": "presentation-q-a",
       "preferred": "presentation Q&A",
@@ -70,6 +70,14 @@
       "preferred": "presentation preparation",
       "aliases": [
         "presentation preparation"
+      ],
+      "count": 4
+    },
+    "job-posting": {
+      "id": "job-posting",
+      "preferred": "job posting",
+      "aliases": [
+        "job posting"
       ],
       "count": 4
     },
@@ -97,6 +105,23 @@
       ],
       "count": 3
     },
+    "recruitment": {
+      "id": "recruitment",
+      "preferred": "recruitment",
+      "aliases": [
+        "recruitment"
+      ],
+      "count": 2
+    },
+    "presentation": {
+      "id": "presentation",
+      "preferred": "presentation",
+      "aliases": [
+        "presentation",
+        "presentations"
+      ],
+      "count": 2
+    },
     "presentation-training": {
       "id": "presentation-training",
       "preferred": "presentation training",
@@ -121,6 +146,24 @@
       ],
       "count": 2
     },
+    "facility-opening": {
+      "id": "facility-opening",
+      "preferred": "facility opening",
+      "aliases": [
+        "facility launch",
+        "facility opening"
+      ],
+      "count": 2
+    },
+    "product-launch-event": {
+      "id": "product-launch-event",
+      "preferred": "product launch event",
+      "aliases": [
+        "product launch",
+        "product launch event"
+      ],
+      "count": 2
+    },
     "team-celebration": {
       "id": "team-celebration",
       "preferred": "team celebration",
@@ -137,35 +180,11 @@
       ],
       "count": 1
     },
-    "product-launch": {
-      "id": "product-launch",
-      "preferred": "product launch",
-      "aliases": [
-        "product launch"
-      ],
-      "count": 1
-    },
-    "facility-opening": {
-      "id": "facility-opening",
-      "preferred": "facility opening",
-      "aliases": [
-        "facility opening"
-      ],
-      "count": 1
-    },
     "executive-recognition-announcement": {
       "id": "executive-recognition-announcement",
       "preferred": "executive recognition announcement",
       "aliases": [
         "executive recognition announcement"
-      ],
-      "count": 1
-    },
-    "recruitment": {
-      "id": "recruitment",
-      "preferred": "recruitment",
-      "aliases": [
-        "recruitment"
       ],
       "count": 1
     },
@@ -185,27 +204,11 @@
       ],
       "count": 1
     },
-    "product-launch-event": {
-      "id": "product-launch-event",
-      "preferred": "product launch event",
-      "aliases": [
-        "product launch event"
-      ],
-      "count": 1
-    },
     "site-opening-event": {
       "id": "site-opening-event",
       "preferred": "site opening event",
       "aliases": [
         "site opening event"
-      ],
-      "count": 1
-    },
-    "team-video": {
-      "id": "team-video",
-      "preferred": "team video",
-      "aliases": [
-        "team video"
       ],
       "count": 1
     },
@@ -286,14 +289,6 @@
       "preferred": "expert recruitment",
       "aliases": [
         "expert recruitment"
-      ],
-      "count": 1
-    },
-    "presentation": {
-      "id": "presentation",
-      "preferred": "presentation",
-      "aliases": [
-        "presentation"
       ],
       "count": 1
     },
@@ -464,6 +459,246 @@
         "broadcast outro"
       ],
       "count": 1
+    },
+    "event-attendance": {
+      "id": "event-attendance",
+      "preferred": "event attendance",
+      "aliases": [
+        "event attendance"
+      ],
+      "count": 1
+    },
+    "charitable-giving-pledge": {
+      "id": "charitable-giving-pledge",
+      "preferred": "charitable giving pledge",
+      "aliases": [
+        "charitable giving pledge"
+      ],
+      "count": 1
+    },
+    "donation-request": {
+      "id": "donation-request",
+      "preferred": "donation request",
+      "aliases": [
+        "donation request"
+      ],
+      "count": 1
+    },
+    "supplier-onboarding": {
+      "id": "supplier-onboarding",
+      "preferred": "supplier onboarding",
+      "aliases": [
+        "supplier onboarding"
+      ],
+      "count": 1
+    },
+    "team-appreciation": {
+      "id": "team-appreciation",
+      "preferred": "team appreciation",
+      "aliases": [
+        "team appreciation"
+      ],
+      "count": 1
+    },
+    "team-building": {
+      "id": "team-building",
+      "preferred": "team building",
+      "aliases": [
+        "team building"
+      ],
+      "count": 1
+    },
+    "acknowledging-a-gift": {
+      "id": "acknowledging-a-gift",
+      "preferred": "acknowledging a gift",
+      "aliases": [
+        "acknowledging a gift"
+      ],
+      "count": 1
+    },
+    "job-recommendation": {
+      "id": "job-recommendation",
+      "preferred": "job recommendation",
+      "aliases": [
+        "job recommendation"
+      ],
+      "count": 1
+    },
+    "vendor-screening": {
+      "id": "vendor-screening",
+      "preferred": "vendor screening",
+      "aliases": [
+        "vendor screening"
+      ],
+      "count": 1
+    },
+    "social-media-challenge": {
+      "id": "social-media-challenge",
+      "preferred": "social media challenge",
+      "aliases": [
+        "social media challenge"
+      ],
+      "count": 1
+    },
+    "networking": {
+      "id": "networking",
+      "preferred": "networking",
+      "aliases": [
+        "networking"
+      ],
+      "count": 1
+    },
+    "fundraising": {
+      "id": "fundraising",
+      "preferred": "fundraising",
+      "aliases": [
+        "fundraising"
+      ],
+      "count": 1
+    },
+    "conference-chat": {
+      "id": "conference-chat",
+      "preferred": "conference chat",
+      "aliases": [
+        "conference chat"
+      ],
+      "count": 1
+    },
+    "promotional-video-production": {
+      "id": "promotional-video-production",
+      "preferred": "promotional video production",
+      "aliases": [
+        "promotional video production"
+      ],
+      "count": 1
+    },
+    "healthcare-exhibition": {
+      "id": "healthcare-exhibition",
+      "preferred": "healthcare exhibition",
+      "aliases": [
+        "healthcare exhibition"
+      ],
+      "count": 1
+    },
+    "support-group": {
+      "id": "support-group",
+      "preferred": "support group",
+      "aliases": [
+        "support group"
+      ],
+      "count": 1
+    },
+    "panel-discussion": {
+      "id": "panel-discussion",
+      "preferred": "panel discussion",
+      "aliases": [
+        "panel discussion"
+      ],
+      "count": 1
+    },
+    "outreach": {
+      "id": "outreach",
+      "preferred": "outreach",
+      "aliases": [
+        "outreach"
+      ],
+      "count": 1
+    },
+    "announcement": {
+      "id": "announcement",
+      "preferred": "announcement",
+      "aliases": [
+        "announcement"
+      ],
+      "count": 1
+    },
+    "self-reflection": {
+      "id": "self-reflection",
+      "preferred": "self-reflection",
+      "aliases": [
+        "self-reflection"
+      ],
+      "count": 1
+    },
+    "asking-for-recommendations": {
+      "id": "asking-for-recommendations",
+      "preferred": "asking for recommendations",
+      "aliases": [
+        "asking for recommendations"
+      ],
+      "count": 1
+    },
+    "submitting-cv": {
+      "id": "submitting-cv",
+      "preferred": "submitting CV",
+      "aliases": [
+        "submitting CV"
+      ],
+      "count": 1
+    },
+    "product-marketing": {
+      "id": "product-marketing",
+      "preferred": "product marketing",
+      "aliases": [
+        "product marketing"
+      ],
+      "count": 1
+    },
+    "grand-opening-announcement": {
+      "id": "grand-opening-announcement",
+      "preferred": "grand opening announcement",
+      "aliases": [
+        "grand opening announcement"
+      ],
+      "count": 1
+    },
+    "holiday-message": {
+      "id": "holiday-message",
+      "preferred": "holiday message",
+      "aliases": [
+        "holiday message"
+      ],
+      "count": 1
+    },
+    "store-opening": {
+      "id": "store-opening",
+      "preferred": "store opening",
+      "aliases": [
+        "store opening"
+      ],
+      "count": 1
+    },
+    "partnership-announcement": {
+      "id": "partnership-announcement",
+      "preferred": "partnership announcement",
+      "aliases": [
+        "partnership announcement"
+      ],
+      "count": 1
+    },
+    "company-announcement": {
+      "id": "company-announcement",
+      "preferred": "company announcement",
+      "aliases": [
+        "company announcement"
+      ],
+      "count": 1
+    },
+    "interview": {
+      "id": "interview",
+      "preferred": "interview",
+      "aliases": [
+        "interview"
+      ],
+      "count": 1
+    },
+    "workplace-skit": {
+      "id": "workplace-skit",
+      "preferred": "workplace skit",
+      "aliases": [
+        "workplace skit"
+      ],
+      "count": 1
     }
   },
   "situation": {
@@ -474,6 +709,14 @@
         "crisis management"
       ],
       "count": 5
+    },
+    "public-speaking-anxiety": {
+      "id": "public-speaking-anxiety",
+      "preferred": "public speaking anxiety",
+      "aliases": [
+        "public speaking anxiety"
+      ],
+      "count": 4
     },
     "crisis-hits": {
       "id": "crisis-hits",
@@ -507,6 +750,16 @@
       ],
       "count": 3
     },
+    "freezing-in-front-of-a-room": {
+      "id": "freezing-in-front-of-a-room",
+      "preferred": "freezing in front of a room",
+      "aliases": [
+        "freezing in front of a room",
+        "freezing on stage",
+        "stage panic"
+      ],
+      "count": 3
+    },
     "multinational-audience": {
       "id": "multinational-audience",
       "preferred": "multinational audience",
@@ -520,6 +773,33 @@
       "preferred": "silent audience",
       "aliases": [
         "silent audience"
+      ],
+      "count": 2
+    },
+    "dealing-with-toxic-bosses": {
+      "id": "dealing-with-toxic-bosses",
+      "preferred": "dealing with toxic bosses",
+      "aliases": [
+        "dealing with horrible bosses",
+        "dealing with toxic bosses"
+      ],
+      "count": 2
+    },
+    "nervousness-and-fear-of-speaking": {
+      "id": "nervousness-and-fear-of-speaking",
+      "preferred": "nervousness and fear of speaking",
+      "aliases": [
+        "fear of judgment and exposure when speaking",
+        "nervousness and fear of speaking"
+      ],
+      "count": 2
+    },
+    "job-loss-and-redundancy": {
+      "id": "job-loss-and-redundancy",
+      "preferred": "job loss and redundancy",
+      "aliases": [
+        "job loss and redundancy",
+        "job loss or redundancy"
       ],
       "count": 2
     },
@@ -547,14 +827,6 @@
       ],
       "count": 1
     },
-    "banks-closing-branches-and-withdrawing-safe-deposit-box-serv": {
-      "id": "banks-closing-branches-and-withdrawing-safe-deposit-box-serv",
-      "preferred": "banks closing branches and withdrawing safe deposit box services",
-      "aliases": [
-        "banks closing branches and withdrawing safe deposit box services"
-      ],
-      "count": 1
-    },
     "traveling-through-dubai-immigration": {
       "id": "traveling-through-dubai-immigration",
       "preferred": "traveling through Dubai immigration",
@@ -571,14 +843,6 @@
       ],
       "count": 1
     },
-    "managing-team-morale-without-having-all-the-answers": {
-      "id": "managing-team-morale-without-having-all-the-answers",
-      "preferred": "managing team morale without having all the answers",
-      "aliases": [
-        "managing team morale without having all the answers"
-      ],
-      "count": 1
-    },
     "work-anniversary": {
       "id": "work-anniversary",
       "preferred": "work anniversary",
@@ -592,14 +856,6 @@
       "preferred": "financial crisis",
       "aliases": [
         "financial crisis"
-      ],
-      "count": 1
-    },
-    "fear-of-judgment-while-presenting": {
-      "id": "fear-of-judgment-while-presenting",
-      "preferred": "fear of judgment while presenting",
-      "aliases": [
-        "fear of judgment while presenting"
       ],
       "count": 1
     },
@@ -707,27 +963,11 @@
       ],
       "count": 1
     },
-    "freezing-in-front-of-a-room": {
-      "id": "freezing-in-front-of-a-room",
-      "preferred": "freezing in front of a room",
-      "aliases": [
-        "freezing in front of a room"
-      ],
-      "count": 1
-    },
     "opening-a-presentation": {
       "id": "opening-a-presentation",
       "preferred": "opening a presentation",
       "aliases": [
         "opening a presentation"
-      ],
-      "count": 1
-    },
-    "public-speaking-anxiety": {
-      "id": "public-speaking-anxiety",
-      "preferred": "public speaking anxiety",
-      "aliases": [
-        "public speaking anxiety"
       ],
       "count": 1
     },
@@ -939,30 +1179,6 @@
       ],
       "count": 1
     },
-    "performance-anxiety": {
-      "id": "performance-anxiety",
-      "preferred": "performance anxiety",
-      "aliases": [
-        "performance anxiety"
-      ],
-      "count": 1
-    },
-    "uae-national-day-celebration": {
-      "id": "uae-national-day-celebration",
-      "preferred": "UAE National Day celebration",
-      "aliases": [
-        "UAE National Day celebration"
-      ],
-      "count": 1
-    },
-    "regional-geopolitical-tension": {
-      "id": "regional-geopolitical-tension",
-      "preferred": "regional geopolitical tension",
-      "aliases": [
-        "regional geopolitical tension"
-      ],
-      "count": 1
-    },
     "handling-curveball-ingredients": {
       "id": "handling-curveball-ingredients",
       "preferred": "handling curveball ingredients",
@@ -986,6 +1202,550 @@
         "kitchen concentration"
       ],
       "count": 1
+    },
+    "covid-19-pandemic": {
+      "id": "covid-19-pandemic",
+      "preferred": "COVID-19 pandemic",
+      "aliases": [
+        "COVID-19 pandemic"
+      ],
+      "count": 1
+    },
+    "global-shortages": {
+      "id": "global-shortages",
+      "preferred": "global shortages",
+      "aliases": [
+        "global shortages"
+      ],
+      "count": 1
+    },
+    "hospital-stock-replenishment-during-covid-19": {
+      "id": "hospital-stock-replenishment-during-covid-19",
+      "preferred": "hospital stock replenishment during COVID-19",
+      "aliases": [
+        "hospital stock replenishment during COVID-19"
+      ],
+      "count": 1
+    },
+    "covid-19-pandemic-mask-shortages": {
+      "id": "covid-19-pandemic-mask-shortages",
+      "preferred": "COVID-19 pandemic mask shortages",
+      "aliases": [
+        "COVID-19 pandemic mask shortages"
+      ],
+      "count": 1
+    },
+    "overloading-and-yelling-at-employees": {
+      "id": "overloading-and-yelling-at-employees",
+      "preferred": "overloading and yelling at employees",
+      "aliases": [
+        "overloading and yelling at employees"
+      ],
+      "count": 1
+    },
+    "mindset-shift-through-reminders": {
+      "id": "mindset-shift-through-reminders",
+      "preferred": "mindset shift through reminders",
+      "aliases": [
+        "mindset shift through reminders"
+      ],
+      "count": 1
+    },
+    "living-as-an-expatriate-in-the-uae": {
+      "id": "living-as-an-expatriate-in-the-uae",
+      "preferred": "living as an expatriate in the UAE",
+      "aliases": [
+        "living as an expatriate in the UAE"
+      ],
+      "count": 1
+    },
+    "youth-trapped-in-hopelessness-and-extremism": {
+      "id": "youth-trapped-in-hopelessness-and-extremism",
+      "preferred": "youth trapped in hopelessness and extremism",
+      "aliases": [
+        "youth trapped in hopelessness and extremism"
+      ],
+      "count": 1
+    },
+    "environmental-impact-of-disposable-masks": {
+      "id": "environmental-impact-of-disposable-masks",
+      "preferred": "environmental impact of disposable masks",
+      "aliases": [
+        "environmental impact of disposable masks"
+      ],
+      "count": 1
+    },
+    "complacency-during-healthcare-crisis": {
+      "id": "complacency-during-healthcare-crisis",
+      "preferred": "complacency during healthcare crisis",
+      "aliases": [
+        "complacency during healthcare crisis"
+      ],
+      "count": 1
+    },
+    "pandemic-related-fraudulent-schemes": {
+      "id": "pandemic-related-fraudulent-schemes",
+      "preferred": "pandemic-related fraudulent schemes",
+      "aliases": [
+        "pandemic-related fraudulent schemes"
+      ],
+      "count": 1
+    },
+    "microphone-failure-during-call": {
+      "id": "microphone-failure-during-call",
+      "preferred": "microphone failure during call",
+      "aliases": [
+        "microphone failure during call"
+      ],
+      "count": 1
+    },
+    "pandemic-response": {
+      "id": "pandemic-response",
+      "preferred": "pandemic response",
+      "aliases": [
+        "pandemic response"
+      ],
+      "count": 1
+    },
+    "investors-claiming-it-is-too-early-despite-six-figure-revenu": {
+      "id": "investors-claiming-it-is-too-early-despite-six-figure-revenu",
+      "preferred": "investors claiming it is too early despite six-figure revenue",
+      "aliases": [
+        "investors claiming it is too early despite six-figure revenue"
+      ],
+      "count": 1
+    },
+    "racist-attacks-against-asians": {
+      "id": "racist-attacks-against-asians",
+      "preferred": "racist attacks against Asians",
+      "aliases": [
+        "racist attacks against Asians"
+      ],
+      "count": 1
+    },
+    "empty-chair-at-christmas-table": {
+      "id": "empty-chair-at-christmas-table",
+      "preferred": "empty chair at Christmas table",
+      "aliases": [
+        "empty chair at Christmas table"
+      ],
+      "count": 1
+    },
+    "speaking-out-against-discrimination-and-violence": {
+      "id": "speaking-out-against-discrimination-and-violence",
+      "preferred": "speaking out against discrimination and violence",
+      "aliases": [
+        "speaking out against discrimination and violence"
+      ],
+      "count": 1
+    },
+    "toxic-co-worker": {
+      "id": "toxic-co-worker",
+      "preferred": "toxic co-worker",
+      "aliases": [
+        "toxic co-worker"
+      ],
+      "count": 1
+    },
+    "experiencing-a-toxic-work-environment": {
+      "id": "experiencing-a-toxic-work-environment",
+      "preferred": "experiencing a toxic work environment",
+      "aliases": [
+        "experiencing a toxic work environment"
+      ],
+      "count": 1
+    },
+    "reflecting-on-racial-innocence-and-white-supremacy": {
+      "id": "reflecting-on-racial-innocence-and-white-supremacy",
+      "preferred": "reflecting on racial innocence and white supremacy",
+      "aliases": [
+        "reflecting on racial innocence and white supremacy"
+      ],
+      "count": 1
+    },
+    "feeling-discouraged-by-errors": {
+      "id": "feeling-discouraged-by-errors",
+      "preferred": "feeling discouraged by errors",
+      "aliases": [
+        "feeling discouraged by errors"
+      ],
+      "count": 1
+    },
+    "bosses-being-overly-hard-on-team-members": {
+      "id": "bosses-being-overly-hard-on-team-members",
+      "preferred": "bosses being overly hard on team members",
+      "aliases": [
+        "bosses being overly hard on team members"
+      ],
+      "count": 1
+    },
+    "getting-second-vaccine-shot": {
+      "id": "getting-second-vaccine-shot",
+      "preferred": "getting second vaccine shot",
+      "aliases": [
+        "getting second vaccine shot"
+      ],
+      "count": 1
+    },
+    "sourcing-website-imagery": {
+      "id": "sourcing-website-imagery",
+      "preferred": "sourcing website imagery",
+      "aliases": [
+        "sourcing website imagery"
+      ],
+      "count": 1
+    },
+    "hearing-i-m-not-a-racist-but": {
+      "id": "hearing-i-m-not-a-racist-but",
+      "preferred": "hearing 'I’m not a racist, but …'",
+      "aliases": [
+        "hearing 'I’m not a racist, but …'"
+      ],
+      "count": 1
+    },
+    "pandemic-supply-chain-challenges": {
+      "id": "pandemic-supply-chain-challenges",
+      "preferred": "pandemic supply chain challenges",
+      "aliases": [
+        "pandemic supply chain challenges"
+      ],
+      "count": 1
+    },
+    "following-up-on-pitch-deck": {
+      "id": "following-up-on-pitch-deck",
+      "preferred": "following up on pitch deck",
+      "aliases": [
+        "following up on pitch deck"
+      ],
+      "count": 1
+    },
+    "hospital-stay-and-surgery": {
+      "id": "hospital-stay-and-surgery",
+      "preferred": "hospital stay and surgery",
+      "aliases": [
+        "hospital stay and surgery"
+      ],
+      "count": 1
+    },
+    "delivering-supplies-to-south-sudan": {
+      "id": "delivering-supplies-to-south-sudan",
+      "preferred": "delivering supplies to South Sudan",
+      "aliases": [
+        "delivering supplies to South Sudan"
+      ],
+      "count": 1
+    },
+    "work-anniversary-celebration": {
+      "id": "work-anniversary-celebration",
+      "preferred": "work anniversary celebration",
+      "aliases": [
+        "work anniversary celebration"
+      ],
+      "count": 1
+    },
+    "england-euro-final-penalty-defeat": {
+      "id": "england-euro-final-penalty-defeat",
+      "preferred": "England Euro final penalty defeat",
+      "aliases": [
+        "England Euro final penalty defeat"
+      ],
+      "count": 1
+    },
+    "handling-questions-or-concerns-about-yazidi-refugees": {
+      "id": "handling-questions-or-concerns-about-yazidi-refugees",
+      "preferred": "handling questions or concerns about Yazidi refugees",
+      "aliases": [
+        "handling questions or concerns about Yazidi refugees"
+      ],
+      "count": 1
+    },
+    "debatte-ber-asyl-und-r-ckkehr-in-deutschland": {
+      "id": "debatte-ber-asyl-und-r-ckkehr-in-deutschland",
+      "preferred": "Debatte über Asyl und Rückkehr in Deutschland",
+      "aliases": [
+        "Debatte über Asyl und Rückkehr in Deutschland"
+      ],
+      "count": 1
+    },
+    "addressing-skepticism-about-covid-health-measures": {
+      "id": "addressing-skepticism-about-covid-health-measures",
+      "preferred": "addressing skepticism about covid health measures",
+      "aliases": [
+        "addressing skepticism about covid health measures"
+      ],
+      "count": 1
+    },
+    "stress-anxiety-and-high-workload-in-the-uae": {
+      "id": "stress-anxiety-and-high-workload-in-the-uae",
+      "preferred": "stress, anxiety, and high workload in the UAE",
+      "aliases": [
+        "stress, anxiety, and high workload in the UAE"
+      ],
+      "count": 1
+    },
+    "observing-destroyed-buildings-in-europe": {
+      "id": "observing-destroyed-buildings-in-europe",
+      "preferred": "observing destroyed buildings in Europe",
+      "aliases": [
+        "observing destroyed buildings in Europe"
+      ],
+      "count": 1
+    },
+    "struggling-with-service-providers-in-facility-management": {
+      "id": "struggling-with-service-providers-in-facility-management",
+      "preferred": "struggling with service providers in facility management",
+      "aliases": [
+        "struggling with service providers in facility management"
+      ],
+      "count": 1
+    },
+    "passing-of-uae-president": {
+      "id": "passing-of-uae-president",
+      "preferred": "passing of UAE President",
+      "aliases": [
+        "passing of UAE President"
+      ],
+      "count": 1
+    },
+    "international-nurses-day": {
+      "id": "international-nurses-day",
+      "preferred": "International Nurses Day",
+      "aliases": [
+        "International Nurses Day"
+      ],
+      "count": 1
+    },
+    "joining-dynamic-team": {
+      "id": "joining-dynamic-team",
+      "preferred": "joining dynamic team",
+      "aliases": [
+        "joining dynamic team"
+      ],
+      "count": 1
+    },
+    "national-holiday-celebration": {
+      "id": "national-holiday-celebration",
+      "preferred": "national holiday celebration",
+      "aliases": [
+        "national holiday celebration"
+      ],
+      "count": 1
+    },
+    "doing-things-to-fit-societal-expectations": {
+      "id": "doing-things-to-fit-societal-expectations",
+      "preferred": "doing things to fit societal expectations",
+      "aliases": [
+        "doing things to fit societal expectations"
+      ],
+      "count": 1
+    },
+    "feeling-lost-or-unmotivated": {
+      "id": "feeling-lost-or-unmotivated",
+      "preferred": "feeling lost or unmotivated",
+      "aliases": [
+        "feeling lost or unmotivated"
+      ],
+      "count": 1
+    },
+    "experiencing-failure-and-blaming-others": {
+      "id": "experiencing-failure-and-blaming-others",
+      "preferred": "experiencing failure and blaming others",
+      "aliases": [
+        "experiencing failure and blaming others"
+      ],
+      "count": 1
+    },
+    "social-conditioning-from-childhood": {
+      "id": "social-conditioning-from-childhood",
+      "preferred": "social conditioning from childhood",
+      "aliases": [
+        "social conditioning from childhood"
+      ],
+      "count": 1
+    },
+    "someone-tries-to-trigger-or-insult-you": {
+      "id": "someone-tries-to-trigger-or-insult-you",
+      "preferred": "someone tries to trigger or insult you",
+      "aliases": [
+        "someone tries to trigger or insult you"
+      ],
+      "count": 1
+    },
+    "worrying-about-others-opinions": {
+      "id": "worrying-about-others-opinions",
+      "preferred": "worrying about others' opinions",
+      "aliases": [
+        "worrying about others' opinions"
+      ],
+      "count": 1
+    },
+    "feeling-stressed": {
+      "id": "feeling-stressed",
+      "preferred": "feeling stressed",
+      "aliases": [
+        "feeling stressed"
+      ],
+      "count": 1
+    },
+    "derogatory-comments-about-messi-wearing-bisht": {
+      "id": "derogatory-comments-about-messi-wearing-bisht",
+      "preferred": "derogatory comments about Messi wearing bisht",
+      "aliases": [
+        "derogatory comments about Messi wearing bisht"
+      ],
+      "count": 1
+    },
+    "comparing-yourself-to-others-on-social-media": {
+      "id": "comparing-yourself-to-others-on-social-media",
+      "preferred": "comparing yourself to others on social media",
+      "aliases": [
+        "comparing yourself to others on social media"
+      ],
+      "count": 1
+    },
+    "girls-deprived-of-education": {
+      "id": "girls-deprived-of-education",
+      "preferred": "girls deprived of education",
+      "aliases": [
+        "girls deprived of education"
+      ],
+      "count": 1
+    },
+    "approaching-the-new-year": {
+      "id": "approaching-the-new-year",
+      "preferred": "approaching the new year",
+      "aliases": [
+        "approaching the new year"
+      ],
+      "count": 1
+    },
+    "lifting-of-social-restrictions": {
+      "id": "lifting-of-social-restrictions",
+      "preferred": "lifting of social restrictions",
+      "aliases": [
+        "lifting of social restrictions"
+      ],
+      "count": 1
+    },
+    "uae-commemoration-day": {
+      "id": "uae-commemoration-day",
+      "preferred": "UAE Commemoration Day",
+      "aliases": [
+        "UAE Commemoration Day"
+      ],
+      "count": 1
+    },
+    "company-expansion-to-las-vegas": {
+      "id": "company-expansion-to-las-vegas",
+      "preferred": "company expansion to Las Vegas",
+      "aliases": [
+        "company expansion to Las Vegas"
+      ],
+      "count": 1
+    },
+    "receiving-poorly-personalized-automated-emails": {
+      "id": "receiving-poorly-personalized-automated-emails",
+      "preferred": "receiving poorly personalized automated emails",
+      "aliases": [
+        "receiving poorly personalized automated emails"
+      ],
+      "count": 1
+    },
+    "company-expansion": {
+      "id": "company-expansion",
+      "preferred": "company expansion",
+      "aliases": [
+        "company expansion"
+      ],
+      "count": 1
+    },
+    "banks-closing-branches-and-withdrawing-safe-deposit-services": {
+      "id": "banks-closing-branches-and-withdrawing-safe-deposit-services",
+      "preferred": "banks closing branches and withdrawing safe deposit services",
+      "aliases": [
+        "banks closing branches and withdrawing safe deposit services"
+      ],
+      "count": 1
+    },
+    "uae-national-day-celebration": {
+      "id": "uae-national-day-celebration",
+      "preferred": "UAE National Day celebration",
+      "aliases": [
+        "UAE National Day celebration"
+      ],
+      "count": 1
+    },
+    "bad-press-or-viral-complaint": {
+      "id": "bad-press-or-viral-complaint",
+      "preferred": "bad press or viral complaint",
+      "aliases": [
+        "bad press or viral complaint"
+      ],
+      "count": 1
+    },
+    "bad-hygiene-reviews": {
+      "id": "bad-hygiene-reviews",
+      "preferred": "bad hygiene reviews",
+      "aliases": [
+        "bad hygiene reviews"
+      ],
+      "count": 1
+    },
+    "negative-online-review": {
+      "id": "negative-online-review",
+      "preferred": "negative online review",
+      "aliases": [
+        "negative online review"
+      ],
+      "count": 1
+    },
+    "cash-flow-crunch-or-restructuring": {
+      "id": "cash-flow-crunch-or-restructuring",
+      "preferred": "cash flow crunch or restructuring",
+      "aliases": [
+        "cash flow crunch or restructuring"
+      ],
+      "count": 1
+    },
+    "burnout-recovery": {
+      "id": "burnout-recovery",
+      "preferred": "burnout recovery",
+      "aliases": [
+        "burnout recovery"
+      ],
+      "count": 1
+    },
+    "feeling-like-a-fraud-despite-achievements": {
+      "id": "feeling-like-a-fraud-despite-achievements",
+      "preferred": "feeling like a fraud despite achievements",
+      "aliases": [
+        "feeling like a fraud despite achievements"
+      ],
+      "count": 1
+    },
+    "making-mistakes": {
+      "id": "making-mistakes",
+      "preferred": "making mistakes",
+      "aliases": [
+        "making mistakes"
+      ],
+      "count": 1
+    },
+    "career-stagnation": {
+      "id": "career-stagnation",
+      "preferred": "career stagnation",
+      "aliases": [
+        "career stagnation"
+      ],
+      "count": 1
+    },
+    "regional-conflict-and-crisis-in-the-middle-east": {
+      "id": "regional-conflict-and-crisis-in-the-middle-east",
+      "preferred": "regional conflict and crisis in the Middle East",
+      "aliases": [
+        "regional conflict and crisis in the Middle East"
+      ],
+      "count": 1
     }
   },
   "topic": {
@@ -993,11 +1753,12 @@
       "id": "safe-deposit-boxes",
       "preferred": "safe deposit boxes",
       "aliases": [
+        "safe deposit box",
         "safe deposit boxes",
         "safe deposit lockers",
         "safety deposit boxes"
       ],
-      "count": 11
+      "count": 15
     },
     "executive-presence": {
       "id": "executive-presence",
@@ -1005,7 +1766,7 @@
       "aliases": [
         "executive presence"
       ],
-      "count": 10
+      "count": 12
     },
     "crisis-communication": {
       "id": "crisis-communication",
@@ -1013,7 +1774,7 @@
       "aliases": [
         "crisis communication"
       ],
-      "count": 9
+      "count": 10
     },
     "executive-communication": {
       "id": "executive-communication",
@@ -1023,11 +1784,45 @@
       ],
       "count": 8
     },
+    "market-expansion": {
+      "id": "market-expansion",
+      "preferred": "market expansion",
+      "aliases": [
+        "market expansion"
+      ],
+      "count": 5
+    },
     "public-speaking": {
       "id": "public-speaking",
       "preferred": "public speaking",
       "aliases": [
         "public speaking"
+      ],
+      "count": 5
+    },
+    "office-culture": {
+      "id": "office-culture",
+      "preferred": "office culture",
+      "aliases": [
+        "company culture",
+        "office culture",
+        "workplace culture"
+      ],
+      "count": 5
+    },
+    "automated-safe-deposit-boxes": {
+      "id": "automated-safe-deposit-boxes",
+      "preferred": "automated safe deposit boxes",
+      "aliases": [
+        "automated safe deposit boxes"
+      ],
+      "count": 4
+    },
+    "employee-recognition": {
+      "id": "employee-recognition",
+      "preferred": "employee recognition",
+      "aliases": [
+        "employee recognition"
       ],
       "count": 4
     },
@@ -1055,19 +1850,28 @@
       ],
       "count": 4
     },
-    "market-expansion": {
-      "id": "market-expansion",
-      "preferred": "market expansion",
+    "team-recognition": {
+      "id": "team-recognition",
+      "preferred": "team recognition",
       "aliases": [
-        "market expansion"
+        "team appreciation",
+        "team recognition"
+      ],
+      "count": 4
+    },
+    "leadership-development": {
+      "id": "leadership-development",
+      "preferred": "leadership development",
+      "aliases": [
+        "leadership development"
       ],
       "count": 3
     },
-    "automated-safe-deposit-boxes": {
-      "id": "automated-safe-deposit-boxes",
-      "preferred": "automated safe deposit boxes",
+    "presentation-skills": {
+      "id": "presentation-skills",
+      "preferred": "presentation skills",
       "aliases": [
-        "automated safe deposit boxes"
+        "presentation skills"
       ],
       "count": 3
     },
@@ -1079,6 +1883,14 @@
       ],
       "count": 3
     },
+    "active-listening": {
+      "id": "active-listening",
+      "preferred": "active listening",
+      "aliases": [
+        "active listening"
+      ],
+      "count": 3
+    },
     "data-storytelling": {
       "id": "data-storytelling",
       "preferred": "data storytelling",
@@ -1087,28 +1899,53 @@
       ],
       "count": 3
     },
-    "office-culture": {
-      "id": "office-culture",
-      "preferred": "office culture",
+    "gender-equality": {
+      "id": "gender-equality",
+      "preferred": "gender equality",
       "aliases": [
-        "company culture",
-        "office culture"
+        "gender equality"
       ],
       "count": 3
     },
-    "employee-recognition": {
-      "id": "employee-recognition",
-      "preferred": "employee recognition",
+    "presentation-delivery": {
+      "id": "presentation-delivery",
+      "preferred": "presentation delivery",
       "aliases": [
-        "employee recognition"
+        "presentation delivery",
+        "public speaking delivery",
+        "speech delivery"
+      ],
+      "count": 3
+    },
+    "job-opportunity": {
+      "id": "job-opportunity",
+      "preferred": "job opportunity",
+      "aliases": [
+        "job opportunity"
       ],
       "count": 2
     },
-    "leadership-development": {
-      "id": "leadership-development",
-      "preferred": "leadership development",
+    "handling-redundancy": {
+      "id": "handling-redundancy",
+      "preferred": "handling redundancy",
       "aliases": [
-        "leadership development"
+        "handling redundancy"
+      ],
+      "count": 2
+    },
+    "mental-health": {
+      "id": "mental-health",
+      "preferred": "mental health",
+      "aliases": [
+        "mental health"
+      ],
+      "count": 2
+    },
+    "imposter-syndrome": {
+      "id": "imposter-syndrome",
+      "preferred": "imposter syndrome",
+      "aliases": [
+        "imposter syndrome"
       ],
       "count": 2
     },
@@ -1117,6 +1954,14 @@
       "preferred": "public speaking anxiety",
       "aliases": [
         "public speaking anxiety"
+      ],
+      "count": 2
+    },
+    "body-language": {
+      "id": "body-language",
+      "preferred": "body language",
+      "aliases": [
+        "body language"
       ],
       "count": 2
     },
@@ -1136,11 +1981,11 @@
       ],
       "count": 2
     },
-    "active-listening": {
-      "id": "active-listening",
-      "preferred": "active listening",
+    "messaging": {
+      "id": "messaging",
+      "preferred": "messaging",
       "aliases": [
-        "active listening"
+        "messaging"
       ],
       "count": 2
     },
@@ -1157,6 +2002,102 @@
       "preferred": "presentation messaging",
       "aliases": [
         "presentation messaging"
+      ],
+      "count": 2
+    },
+    "leadership-communication": {
+      "id": "leadership-communication",
+      "preferred": "leadership communication",
+      "aliases": [
+        "leadership communication"
+      ],
+      "count": 2
+    },
+    "supplier-vetting": {
+      "id": "supplier-vetting",
+      "preferred": "supplier vetting",
+      "aliases": [
+        "supplier vetting"
+      ],
+      "count": 2
+    },
+    "toxic-leadership": {
+      "id": "toxic-leadership",
+      "preferred": "toxic leadership",
+      "aliases": [
+        "toxic leadership"
+      ],
+      "count": 2
+    },
+    "remote-work": {
+      "id": "remote-work",
+      "preferred": "remote work",
+      "aliases": [
+        "remote work"
+      ],
+      "count": 2
+    },
+    "mindset": {
+      "id": "mindset",
+      "preferred": "mindset",
+      "aliases": [
+        "mindset"
+      ],
+      "count": 2
+    },
+    "workplace-diversity-and-inclusion": {
+      "id": "workplace-diversity-and-inclusion",
+      "preferred": "workplace diversity and inclusion",
+      "aliases": [
+        "workplace diversity and inclusion"
+      ],
+      "count": 2
+    },
+    "recruitment": {
+      "id": "recruitment",
+      "preferred": "recruitment",
+      "aliases": [
+        "recruitment"
+      ],
+      "count": 2
+    },
+    "medical-procurement": {
+      "id": "medical-procurement",
+      "preferred": "medical procurement",
+      "aliases": [
+        "medical procurement"
+      ],
+      "count": 2
+    },
+    "nursing-care": {
+      "id": "nursing-care",
+      "preferred": "nursing care",
+      "aliases": [
+        "nursing care"
+      ],
+      "count": 2
+    },
+    "mental-health-awareness": {
+      "id": "mental-health-awareness",
+      "preferred": "mental health awareness",
+      "aliases": [
+        "mental health awareness"
+      ],
+      "count": 2
+    },
+    "empathy-in-leadership": {
+      "id": "empathy-in-leadership",
+      "preferred": "empathy in leadership",
+      "aliases": [
+        "empathy in leadership"
+      ],
+      "count": 2
+    },
+    "glossophobia": {
+      "id": "glossophobia",
+      "preferred": "glossophobia",
+      "aliases": [
+        "glossophobia"
       ],
       "count": 2
     },
@@ -1187,12 +2128,12 @@
       ],
       "count": 2
     },
-    "presentation-delivery": {
-      "id": "presentation-delivery",
-      "preferred": "presentation delivery",
+    "slide-deck-design": {
+      "id": "slide-deck-design",
+      "preferred": "slide deck design",
       "aliases": [
-        "presentation delivery",
-        "speech delivery"
+        "presentation design",
+        "slide deck design"
       ],
       "count": 2
     },
@@ -1268,14 +2209,6 @@
       ],
       "count": 1
     },
-    "valuable-security": {
-      "id": "valuable-security",
-      "preferred": "valuable security",
-      "aliases": [
-        "valuable security"
-      ],
-      "count": 1
-    },
     "workplace-resilience": {
       "id": "workplace-resilience",
       "preferred": "workplace resilience",
@@ -1297,14 +2230,6 @@
       "preferred": "corporate security recognition",
       "aliases": [
         "corporate security recognition"
-      ],
-      "count": 1
-    },
-    "job-opportunity": {
-      "id": "job-opportunity",
-      "preferred": "job opportunity",
-      "aliases": [
-        "job opportunity"
       ],
       "count": 1
     },
@@ -1380,14 +2305,6 @@
       ],
       "count": 1
     },
-    "secure-storage": {
-      "id": "secure-storage",
-      "preferred": "secure storage",
-      "aliases": [
-        "secure storage"
-      ],
-      "count": 1
-    },
     "valuable-storage-security": {
       "id": "valuable-storage-security",
       "preferred": "valuable storage security",
@@ -1409,14 +2326,6 @@
       "preferred": "team culture",
       "aliases": [
         "team culture"
-      ],
-      "count": 1
-    },
-    "active-listening-in-leadership": {
-      "id": "active-listening-in-leadership",
-      "preferred": "active listening in leadership",
-      "aliases": [
-        "active listening in leadership"
       ],
       "count": 1
     },
@@ -1452,43 +2361,11 @@
       ],
       "count": 1
     },
-    "glossophobia": {
-      "id": "glossophobia",
-      "preferred": "glossophobia",
-      "aliases": [
-        "glossophobia"
-      ],
-      "count": 1
-    },
-    "public-speaking-confidence": {
-      "id": "public-speaking-confidence",
-      "preferred": "public speaking confidence",
-      "aliases": [
-        "public speaking confidence"
-      ],
-      "count": 1
-    },
     "emirates-customer-experience": {
       "id": "emirates-customer-experience",
       "preferred": "Emirates customer experience",
       "aliases": [
         "Emirates customer experience"
-      ],
-      "count": 1
-    },
-    "social-media-update": {
-      "id": "social-media-update",
-      "preferred": "social media update",
-      "aliases": [
-        "social media update"
-      ],
-      "count": 1
-    },
-    "handling-redundancy": {
-      "id": "handling-redundancy",
-      "preferred": "handling redundancy",
-      "aliases": [
-        "handling redundancy"
       ],
       "count": 1
     },
@@ -1505,14 +2382,6 @@
       "preferred": "succession and legacy",
       "aliases": [
         "succession and legacy"
-      ],
-      "count": 1
-    },
-    "mental-health": {
-      "id": "mental-health",
-      "preferred": "mental health",
-      "aliases": [
-        "mental health"
       ],
       "count": 1
     },
@@ -1553,14 +2422,6 @@
       "preferred": "community resilience",
       "aliases": [
         "community resilience"
-      ],
-      "count": 1
-    },
-    "imposter-syndrome": {
-      "id": "imposter-syndrome",
-      "preferred": "imposter syndrome",
-      "aliases": [
-        "imposter syndrome"
       ],
       "count": 1
     },
@@ -1612,27 +2473,11 @@
       ],
       "count": 1
     },
-    "public-speaking-for-executives": {
-      "id": "public-speaking-for-executives",
-      "preferred": "public speaking for executives",
-      "aliases": [
-        "public speaking for executives"
-      ],
-      "count": 1
-    },
     "public-speaking-training": {
       "id": "public-speaking-training",
       "preferred": "public speaking training",
       "aliases": [
         "public speaking training"
-      ],
-      "count": 1
-    },
-    "presentation-skills": {
-      "id": "presentation-skills",
-      "preferred": "presentation skills",
-      "aliases": [
-        "presentation skills"
       ],
       "count": 1
     },
@@ -1657,14 +2502,6 @@
       "preferred": "Education & Training Management",
       "aliases": [
         "Education & Training Management"
-      ],
-      "count": 1
-    },
-    "body-language": {
-      "id": "body-language",
-      "preferred": "body language",
-      "aliases": [
-        "body language"
       ],
       "count": 1
     },
@@ -1865,14 +2702,6 @@
       "preferred": "constructive communication",
       "aliases": [
         "constructive communication"
-      ],
-      "count": 1
-    },
-    "messaging": {
-      "id": "messaging",
-      "preferred": "messaging",
-      "aliases": [
-        "messaging"
       ],
       "count": 1
     },
@@ -2100,14 +2929,6 @@
       ],
       "count": 1
     },
-    "slide-deck-design": {
-      "id": "slide-deck-design",
-      "preferred": "slide deck design",
-      "aliases": [
-        "slide deck design"
-      ],
-      "count": 1
-    },
     "peer-appreciation": {
       "id": "peer-appreciation",
       "preferred": "peer appreciation",
@@ -2276,35 +3097,11 @@
       ],
       "count": 1
     },
-    "eid-al-etihad": {
-      "id": "eid-al-etihad",
-      "preferred": "Eid Al Etihad",
-      "aliases": [
-        "Eid Al Etihad"
-      ],
-      "count": 1
-    },
     "executive-public-speaking": {
       "id": "executive-public-speaking",
       "preferred": "executive public speaking",
       "aliases": [
         "executive public speaking"
-      ],
-      "count": 1
-    },
-    "leadership-communication": {
-      "id": "leadership-communication",
-      "preferred": "leadership communication",
-      "aliases": [
-        "leadership communication"
-      ],
-      "count": 1
-    },
-    "arab-cultural-values-and-belonging": {
-      "id": "arab-cultural-values-and-belonging",
-      "preferred": "Arab cultural values and belonging",
-      "aliases": [
-        "Arab cultural values and belonging"
       ],
       "count": 1
     },
@@ -2385,6 +3182,1310 @@
       "preferred": "local weekend preview",
       "aliases": [
         "local weekend preview"
+      ],
+      "count": 1
+    },
+    "healthcare-workers-appreciation": {
+      "id": "healthcare-workers-appreciation",
+      "preferred": "healthcare workers appreciation",
+      "aliases": [
+        "healthcare workers appreciation"
+      ],
+      "count": 1
+    },
+    "medlab-middle-east-2020": {
+      "id": "medlab-middle-east-2020",
+      "preferred": "Medlab Middle East 2020",
+      "aliases": [
+        "Medlab Middle East 2020"
+      ],
+      "count": 1
+    },
+    "medical-supply-chain": {
+      "id": "medical-supply-chain",
+      "preferred": "medical supply chain",
+      "aliases": [
+        "medical supply chain"
+      ],
+      "count": 1
+    },
+    "autism-research-donations": {
+      "id": "autism-research-donations",
+      "preferred": "autism research donations",
+      "aliases": [
+        "autism research donations"
+      ],
+      "count": 1
+    },
+    "mask-usage-and-allocation": {
+      "id": "mask-usage-and-allocation",
+      "preferred": "mask usage and allocation",
+      "aliases": [
+        "mask usage and allocation"
+      ],
+      "count": 1
+    },
+    "following-instinct": {
+      "id": "following-instinct",
+      "preferred": "following instinct",
+      "aliases": [
+        "following instinct"
+      ],
+      "count": 1
+    },
+    "team-management": {
+      "id": "team-management",
+      "preferred": "team management",
+      "aliases": [
+        "team management"
+      ],
+      "count": 1
+    },
+    "leadership": {
+      "id": "leadership",
+      "preferred": "leadership",
+      "aliases": [
+        "leadership"
+      ],
+      "count": 1
+    },
+    "medical-supply-chain-sourcing": {
+      "id": "medical-supply-chain-sourcing",
+      "preferred": "medical supply chain sourcing",
+      "aliases": [
+        "medical supply chain sourcing"
+      ],
+      "count": 1
+    },
+    "engineering-and-ingenuity": {
+      "id": "engineering-and-ingenuity",
+      "preferred": "engineering and ingenuity",
+      "aliases": [
+        "engineering and ingenuity"
+      ],
+      "count": 1
+    },
+    "systemic-racism-and-workplace-equality": {
+      "id": "systemic-racism-and-workplace-equality",
+      "preferred": "systemic racism and workplace equality",
+      "aliases": [
+        "systemic racism and workplace equality"
+      ],
+      "count": 1
+    },
+    "information-inquiry": {
+      "id": "information-inquiry",
+      "preferred": "information inquiry",
+      "aliases": [
+        "information inquiry"
+      ],
+      "count": 1
+    },
+    "four-day-work-week": {
+      "id": "four-day-work-week",
+      "preferred": "four-day work week",
+      "aliases": [
+        "four-day work week"
+      ],
+      "count": 1
+    },
+    "fundraising": {
+      "id": "fundraising",
+      "preferred": "fundraising",
+      "aliases": [
+        "fundraising"
+      ],
+      "count": 1
+    },
+    "medical-industry-supply-challenges": {
+      "id": "medical-industry-supply-challenges",
+      "preferred": "medical industry supply challenges",
+      "aliases": [
+        "medical industry supply challenges"
+      ],
+      "count": 1
+    },
+    "testing-and-experimentation": {
+      "id": "testing-and-experimentation",
+      "preferred": "testing and experimentation",
+      "aliases": [
+        "testing and experimentation"
+      ],
+      "count": 1
+    },
+    "medical-procurement-compliance": {
+      "id": "medical-procurement-compliance",
+      "preferred": "medical procurement compliance",
+      "aliases": [
+        "medical procurement compliance"
+      ],
+      "count": 1
+    },
+    "healthcare-innovation": {
+      "id": "healthcare-innovation",
+      "preferred": "healthcare innovation",
+      "aliases": [
+        "healthcare innovation"
+      ],
+      "count": 1
+    },
+    "ai-in-healthcare-supply-chain": {
+      "id": "ai-in-healthcare-supply-chain",
+      "preferred": "AI in healthcare supply chain",
+      "aliases": [
+        "AI in healthcare supply chain"
+      ],
+      "count": 1
+    },
+    "covid-19-awareness": {
+      "id": "covid-19-awareness",
+      "preferred": "covid-19 awareness",
+      "aliases": [
+        "covid-19 awareness"
+      ],
+      "count": 1
+    },
+    "cultural-tolerance": {
+      "id": "cultural-tolerance",
+      "preferred": "cultural tolerance",
+      "aliases": [
+        "cultural tolerance"
+      ],
+      "count": 1
+    },
+    "common-quotes-in-2020": {
+      "id": "common-quotes-in-2020",
+      "preferred": "common quotes in 2020",
+      "aliases": [
+        "common quotes in 2020"
+      ],
+      "count": 1
+    },
+    "medical-products-procurement": {
+      "id": "medical-products-procurement",
+      "preferred": "medical products procurement",
+      "aliases": [
+        "medical products procurement"
+      ],
+      "count": 1
+    },
+    "team-building": {
+      "id": "team-building",
+      "preferred": "team building",
+      "aliases": [
+        "team building"
+      ],
+      "count": 1
+    },
+    "using-your-voice": {
+      "id": "using-your-voice",
+      "preferred": "using your voice",
+      "aliases": [
+        "using your voice"
+      ],
+      "count": 1
+    },
+    "education-initiatives": {
+      "id": "education-initiatives",
+      "preferred": "education initiatives",
+      "aliases": [
+        "education initiatives"
+      ],
+      "count": 1
+    },
+    "waste-reduction": {
+      "id": "waste-reduction",
+      "preferred": "waste reduction",
+      "aliases": [
+        "waste reduction"
+      ],
+      "count": 1
+    },
+    "wildlife-protection": {
+      "id": "wildlife-protection",
+      "preferred": "wildlife protection",
+      "aliases": [
+        "wildlife protection"
+      ],
+      "count": 1
+    },
+    "mask-pollution": {
+      "id": "mask-pollution",
+      "preferred": "mask pollution",
+      "aliases": [
+        "mask pollution"
+      ],
+      "count": 1
+    },
+    "uae-national-day": {
+      "id": "uae-national-day",
+      "preferred": "UAE National Day",
+      "aliases": [
+        "UAE National Day"
+      ],
+      "count": 1
+    },
+    "overworking": {
+      "id": "overworking",
+      "preferred": "overworking",
+      "aliases": [
+        "overworking"
+      ],
+      "count": 1
+    },
+    "procurement-management": {
+      "id": "procurement-management",
+      "preferred": "procurement management",
+      "aliases": [
+        "procurement management"
+      ],
+      "count": 1
+    },
+    "hospital-supply-chain": {
+      "id": "hospital-supply-chain",
+      "preferred": "hospital supply chain",
+      "aliases": [
+        "hospital supply chain"
+      ],
+      "count": 1
+    },
+    "pandemic-responsibility": {
+      "id": "pandemic-responsibility",
+      "preferred": "pandemic responsibility",
+      "aliases": [
+        "pandemic responsibility"
+      ],
+      "count": 1
+    },
+    "gift-appreciation": {
+      "id": "gift-appreciation",
+      "preferred": "gift appreciation",
+      "aliases": [
+        "gift appreciation"
+      ],
+      "count": 1
+    },
+    "workplace-diversity": {
+      "id": "workplace-diversity",
+      "preferred": "workplace diversity",
+      "aliases": [
+        "workplace diversity"
+      ],
+      "count": 1
+    },
+    "vaccine-scams": {
+      "id": "vaccine-scams",
+      "preferred": "vaccine scams",
+      "aliases": [
+        "vaccine scams"
+      ],
+      "count": 1
+    },
+    "training-recruitment": {
+      "id": "training-recruitment",
+      "preferred": "training recruitment",
+      "aliases": [
+        "training recruitment"
+      ],
+      "count": 1
+    },
+    "video-call-mishaps": {
+      "id": "video-call-mishaps",
+      "preferred": "video call mishaps",
+      "aliases": [
+        "video call mishaps"
+      ],
+      "count": 1
+    },
+    "human-behavior-during-crises": {
+      "id": "human-behavior-during-crises",
+      "preferred": "human behavior during crises",
+      "aliases": [
+        "human behavior during crises"
+      ],
+      "count": 1
+    },
+    "uae-mars-mission": {
+      "id": "uae-mars-mission",
+      "preferred": "UAE Mars Mission",
+      "aliases": [
+        "UAE Mars Mission"
+      ],
+      "count": 1
+    },
+    "early-stage-investment": {
+      "id": "early-stage-investment",
+      "preferred": "early-stage investment",
+      "aliases": [
+        "early-stage investment"
+      ],
+      "count": 1
+    },
+    "anti-racism": {
+      "id": "anti-racism",
+      "preferred": "anti-racism",
+      "aliases": [
+        "anti-racism"
+      ],
+      "count": 1
+    },
+    "female-role-models": {
+      "id": "female-role-models",
+      "preferred": "female role models",
+      "aliases": [
+        "female role models"
+      ],
+      "count": 1
+    },
+    "grief-during-holidays": {
+      "id": "grief-during-holidays",
+      "preferred": "grief during holidays",
+      "aliases": [
+        "grief during holidays"
+      ],
+      "count": 1
+    },
+    "golf-in-dubai": {
+      "id": "golf-in-dubai",
+      "preferred": "Golf in Dubai",
+      "aliases": [
+        "Golf in Dubai"
+      ],
+      "count": 1
+    },
+    "anti-asian-hate": {
+      "id": "anti-asian-hate",
+      "preferred": "anti-Asian hate",
+      "aliases": [
+        "anti-Asian hate"
+      ],
+      "count": 1
+    },
+    "media-coverage-of-shooters": {
+      "id": "media-coverage-of-shooters",
+      "preferred": "media coverage of shooters",
+      "aliases": [
+        "media coverage of shooters"
+      ],
+      "count": 1
+    },
+    "covid-19-vaccination-decision": {
+      "id": "covid-19-vaccination-decision",
+      "preferred": "COVID-19 vaccination decision",
+      "aliases": [
+        "COVID-19 vaccination decision"
+      ],
+      "count": 1
+    },
+    "toxic-workplaces": {
+      "id": "toxic-workplaces",
+      "preferred": "toxic workplaces",
+      "aliases": [
+        "toxic workplaces"
+      ],
+      "count": 1
+    },
+    "toxic-workplace": {
+      "id": "toxic-workplace",
+      "preferred": "toxic workplace",
+      "aliases": [
+        "toxic workplace"
+      ],
+      "count": 1
+    },
+    "toxic-workplaces-and-ptsd": {
+      "id": "toxic-workplaces-and-ptsd",
+      "preferred": "toxic workplaces and PTSD",
+      "aliases": [
+        "toxic workplaces and PTSD"
+      ],
+      "count": 1
+    },
+    "racism-and-bias": {
+      "id": "racism-and-bias",
+      "preferred": "racism and bias",
+      "aliases": [
+        "racism and bias"
+      ],
+      "count": 1
+    },
+    "making-mistakes": {
+      "id": "making-mistakes",
+      "preferred": "making mistakes",
+      "aliases": [
+        "making mistakes"
+      ],
+      "count": 1
+    },
+    "covid-19-vaccination": {
+      "id": "covid-19-vaccination",
+      "preferred": "COVID-19 vaccination",
+      "aliases": [
+        "COVID-19 vaccination"
+      ],
+      "count": 1
+    },
+    "stock-photography": {
+      "id": "stock-photography",
+      "preferred": "stock photography",
+      "aliases": [
+        "stock photography"
+      ],
+      "count": 1
+    },
+    "racism": {
+      "id": "racism",
+      "preferred": "racism",
+      "aliases": [
+        "racism"
+      ],
+      "count": 1
+    },
+    "academy-awards-diversity-and-representation": {
+      "id": "academy-awards-diversity-and-representation",
+      "preferred": "Academy Awards diversity and representation",
+      "aliases": [
+        "Academy Awards diversity and representation"
+      ],
+      "count": 1
+    },
+    "fraudulent-suppliers": {
+      "id": "fraudulent-suppliers",
+      "preferred": "fraudulent suppliers",
+      "aliases": [
+        "fraudulent suppliers"
+      ],
+      "count": 1
+    },
+    "investor-relations": {
+      "id": "investor-relations",
+      "preferred": "investor relations",
+      "aliases": [
+        "investor relations"
+      ],
+      "count": 1
+    },
+    "george-floyd-verdict": {
+      "id": "george-floyd-verdict",
+      "preferred": "George Floyd verdict",
+      "aliases": [
+        "George Floyd verdict"
+      ],
+      "count": 1
+    },
+    "systemic-accountability": {
+      "id": "systemic-accountability",
+      "preferred": "systemic accountability",
+      "aliases": [
+        "systemic accountability"
+      ],
+      "count": 1
+    },
+    "patient-care-and-hospital-service": {
+      "id": "patient-care-and-hospital-service",
+      "preferred": "patient care and hospital service",
+      "aliases": [
+        "patient care and hospital service"
+      ],
+      "count": 1
+    },
+    "aibc-summit": {
+      "id": "aibc-summit",
+      "preferred": "AIBC Summit",
+      "aliases": [
+        "AIBC Summit"
+      ],
+      "count": 1
+    },
+    "medical-procurement-logistics": {
+      "id": "medical-procurement-logistics",
+      "preferred": "medical procurement logistics",
+      "aliases": [
+        "medical procurement logistics"
+      ],
+      "count": 1
+    },
+    "ras-al-khaimah-tourism": {
+      "id": "ras-al-khaimah-tourism",
+      "preferred": "Ras Al Khaimah tourism",
+      "aliases": [
+        "Ras Al Khaimah tourism"
+      ],
+      "count": 1
+    },
+    "arab-health-2021": {
+      "id": "arab-health-2021",
+      "preferred": "Arab Health 2021",
+      "aliases": [
+        "Arab Health 2021"
+      ],
+      "count": 1
+    },
+    "personal-mission": {
+      "id": "personal-mission",
+      "preferred": "personal mission",
+      "aliases": [
+        "personal mission"
+      ],
+      "count": 1
+    },
+    "racist-abuse-in-football": {
+      "id": "racist-abuse-in-football",
+      "preferred": "racist abuse in football",
+      "aliases": [
+        "racist abuse in football"
+      ],
+      "count": 1
+    },
+    "work-life-balance": {
+      "id": "work-life-balance",
+      "preferred": "work-life balance",
+      "aliases": [
+        "work-life balance"
+      ],
+      "count": 1
+    },
+    "mental-wellbeing": {
+      "id": "mental-wellbeing",
+      "preferred": "mental wellbeing",
+      "aliases": [
+        "mental wellbeing"
+      ],
+      "count": 1
+    },
+    "hospitality-industry-insight": {
+      "id": "hospitality-industry-insight",
+      "preferred": "hospitality industry insight",
+      "aliases": [
+        "hospitality industry insight"
+      ],
+      "count": 1
+    },
+    "yazidi-genocide-awareness": {
+      "id": "yazidi-genocide-awareness",
+      "preferred": "Yazidi genocide awareness",
+      "aliases": [
+        "Yazidi genocide awareness"
+      ],
+      "count": 1
+    },
+    "emirati-women-s-day": {
+      "id": "emirati-women-s-day",
+      "preferred": "Emirati Women's Day",
+      "aliases": [
+        "Emirati Women's Day"
+      ],
+      "count": 1
+    },
+    "female-street-art-in-afghanistan": {
+      "id": "female-street-art-in-afghanistan",
+      "preferred": "female street art in Afghanistan",
+      "aliases": [
+        "female street art in Afghanistan"
+      ],
+      "count": 1
+    },
+    "women-s-rights": {
+      "id": "women-s-rights",
+      "preferred": "women's rights",
+      "aliases": [
+        "women's rights"
+      ],
+      "count": 1
+    },
+    "einwanderungspolitik": {
+      "id": "einwanderungspolitik",
+      "preferred": "Einwanderungspolitik",
+      "aliases": [
+        "Einwanderungspolitik"
+      ],
+      "count": 1
+    },
+    "mask-mandates": {
+      "id": "mask-mandates",
+      "preferred": "mask mandates",
+      "aliases": [
+        "mask mandates"
+      ],
+      "count": 1
+    },
+    "men-s-mental-health": {
+      "id": "men-s-mental-health",
+      "preferred": "men's mental health",
+      "aliases": [
+        "men's mental health"
+      ],
+      "count": 1
+    },
+    "wtm-london-panel-discussion": {
+      "id": "wtm-london-panel-discussion",
+      "preferred": "WTM London panel discussion",
+      "aliases": [
+        "WTM London panel discussion"
+      ],
+      "count": 1
+    },
+    "november-9-remembrance": {
+      "id": "november-9-remembrance",
+      "preferred": "November 9 remembrance",
+      "aliases": [
+        "November 9 remembrance"
+      ],
+      "count": 1
+    },
+    "integration-und-gesellschaftliche-akzeptanz": {
+      "id": "integration-und-gesellschaftliche-akzeptanz",
+      "preferred": "Integration und gesellschaftliche Akzeptanz",
+      "aliases": [
+        "Integration und gesellschaftliche Akzeptanz"
+      ],
+      "count": 1
+    },
+    "investor-networking": {
+      "id": "investor-networking",
+      "preferred": "investor networking",
+      "aliases": [
+        "investor networking"
+      ],
+      "count": 1
+    },
+    "war-devastation": {
+      "id": "war-devastation",
+      "preferred": "war devastation",
+      "aliases": [
+        "war devastation"
+      ],
+      "count": 1
+    },
+    "landline-telephone": {
+      "id": "landline-telephone",
+      "preferred": "landline telephone",
+      "aliases": [
+        "landline telephone"
+      ],
+      "count": 1
+    },
+    "film-photography": {
+      "id": "film-photography",
+      "preferred": "film photography",
+      "aliases": [
+        "film photography"
+      ],
+      "count": 1
+    },
+    "being-unreachable": {
+      "id": "being-unreachable",
+      "preferred": "being unreachable",
+      "aliases": [
+        "being unreachable"
+      ],
+      "count": 1
+    },
+    "buying-music-albums": {
+      "id": "buying-music-albums",
+      "preferred": "buying music albums",
+      "aliases": [
+        "buying music albums"
+      ],
+      "count": 1
+    },
+    "tv-guide-schedules": {
+      "id": "tv-guide-schedules",
+      "preferred": "TV guide schedules",
+      "aliases": [
+        "TV guide schedules"
+      ],
+      "count": 1
+    },
+    "video-rental-stores": {
+      "id": "video-rental-stores",
+      "preferred": "video rental stores",
+      "aliases": [
+        "video rental stores"
+      ],
+      "count": 1
+    },
+    "childhood-curfews": {
+      "id": "childhood-curfews",
+      "preferred": "childhood curfews",
+      "aliases": [
+        "childhood curfews"
+      ],
+      "count": 1
+    },
+    "parental-trust": {
+      "id": "parental-trust",
+      "preferred": "parental trust",
+      "aliases": [
+        "parental trust"
+      ],
+      "count": 1
+    },
+    "navigation-without-gps": {
+      "id": "navigation-without-gps",
+      "preferred": "navigation without GPS",
+      "aliases": [
+        "navigation without GPS"
+      ],
+      "count": 1
+    },
+    "pay-phones": {
+      "id": "pay-phones",
+      "preferred": "pay phones",
+      "aliases": [
+        "pay phones"
+      ],
+      "count": 1
+    },
+    "medical-procurement-tenders": {
+      "id": "medical-procurement-tenders",
+      "preferred": "medical procurement tenders",
+      "aliases": [
+        "medical procurement tenders"
+      ],
+      "count": 1
+    },
+    "ukraine-conflict-commentary": {
+      "id": "ukraine-conflict-commentary",
+      "preferred": "Ukraine conflict commentary",
+      "aliases": [
+        "Ukraine conflict commentary"
+      ],
+      "count": 1
+    },
+    "partner-onboarding": {
+      "id": "partner-onboarding",
+      "preferred": "partner onboarding",
+      "aliases": [
+        "partner onboarding"
+      ],
+      "count": 1
+    },
+    "facility-management-service-providers": {
+      "id": "facility-management-service-providers",
+      "preferred": "facility management service providers",
+      "aliases": [
+        "facility management service providers"
+      ],
+      "count": 1
+    },
+    "rfq-module": {
+      "id": "rfq-module",
+      "preferred": "RFQ Module",
+      "aliases": [
+        "RFQ Module"
+      ],
+      "count": 1
+    },
+    "cost-savings": {
+      "id": "cost-savings",
+      "preferred": "cost savings",
+      "aliases": [
+        "cost savings"
+      ],
+      "count": 1
+    },
+    "sheikh-khalifa-bin-zayed": {
+      "id": "sheikh-khalifa-bin-zayed",
+      "preferred": "Sheikh Khalifa bin Zayed",
+      "aliases": [
+        "Sheikh Khalifa bin Zayed"
+      ],
+      "count": 1
+    },
+    "medical-procurement-platform": {
+      "id": "medical-procurement-platform",
+      "preferred": "medical procurement platform",
+      "aliases": [
+        "medical procurement platform"
+      ],
+      "count": 1
+    },
+    "rfq-automation": {
+      "id": "rfq-automation",
+      "preferred": "RFQ automation",
+      "aliases": [
+        "RFQ automation"
+      ],
+      "count": 1
+    },
+    "supplier-price-comparison": {
+      "id": "supplier-price-comparison",
+      "preferred": "supplier price comparison",
+      "aliases": [
+        "supplier price comparison"
+      ],
+      "count": 1
+    },
+    "leadership-appreciation": {
+      "id": "leadership-appreciation",
+      "preferred": "leadership appreciation",
+      "aliases": [
+        "leadership appreciation"
+      ],
+      "count": 1
+    },
+    "suicide-prevention": {
+      "id": "suicide-prevention",
+      "preferred": "suicide prevention",
+      "aliases": [
+        "suicide prevention"
+      ],
+      "count": 1
+    },
+    "hospital-procurement-software": {
+      "id": "hospital-procurement-software",
+      "preferred": "hospital procurement software",
+      "aliases": [
+        "hospital procurement software"
+      ],
+      "count": 1
+    },
+    "safe-deposit-box-availability": {
+      "id": "safe-deposit-box-availability",
+      "preferred": "safe deposit box availability",
+      "aliases": [
+        "safe deposit box availability"
+      ],
+      "count": 1
+    },
+    "environmental-photography": {
+      "id": "environmental-photography",
+      "preferred": "environmental photography",
+      "aliases": [
+        "environmental photography"
+      ],
+      "count": 1
+    },
+    "saudi-national-day": {
+      "id": "saudi-national-day",
+      "preferred": "Saudi National Day",
+      "aliases": [
+        "Saudi National Day"
+      ],
+      "count": 1
+    },
+    "leadership-gestures": {
+      "id": "leadership-gestures",
+      "preferred": "leadership gestures",
+      "aliases": [
+        "leadership gestures"
+      ],
+      "count": 1
+    },
+    "self-reliance": {
+      "id": "self-reliance",
+      "preferred": "self-reliance",
+      "aliases": [
+        "self-reliance"
+      ],
+      "count": 1
+    },
+    "self-prioritization": {
+      "id": "self-prioritization",
+      "preferred": "self-prioritization",
+      "aliases": [
+        "self-prioritization"
+      ],
+      "count": 1
+    },
+    "personal-growth-and-resilience": {
+      "id": "personal-growth-and-resilience",
+      "preferred": "personal growth and resilience",
+      "aliases": [
+        "personal growth and resilience"
+      ],
+      "count": 1
+    },
+    "personal-accountability": {
+      "id": "personal-accountability",
+      "preferred": "personal accountability",
+      "aliases": [
+        "personal accountability"
+      ],
+      "count": 1
+    },
+    "caring-what-others-think": {
+      "id": "caring-what-others-think",
+      "preferred": "caring what others think",
+      "aliases": [
+        "caring what others think"
+      ],
+      "count": 1
+    },
+    "hiring": {
+      "id": "hiring",
+      "preferred": "hiring",
+      "aliases": [
+        "hiring"
+      ],
+      "count": 1
+    },
+    "life-coaching-recommendations": {
+      "id": "life-coaching-recommendations",
+      "preferred": "life coaching recommendations",
+      "aliases": [
+        "life coaching recommendations"
+      ],
+      "count": 1
+    },
+    "emotional-control": {
+      "id": "emotional-control",
+      "preferred": "emotional control",
+      "aliases": [
+        "emotional control"
+      ],
+      "count": 1
+    },
+    "valuable-storage": {
+      "id": "valuable-storage",
+      "preferred": "valuable storage",
+      "aliases": [
+        "valuable storage"
+      ],
+      "count": 1
+    },
+    "stress-management": {
+      "id": "stress-management",
+      "preferred": "stress management",
+      "aliases": [
+        "stress management"
+      ],
+      "count": 1
+    },
+    "bisht": {
+      "id": "bisht",
+      "preferred": "bisht",
+      "aliases": [
+        "bisht"
+      ],
+      "count": 1
+    },
+    "social-media-comparison": {
+      "id": "social-media-comparison",
+      "preferred": "social media comparison",
+      "aliases": [
+        "social media comparison"
+      ],
+      "count": 1
+    },
+    "female-education-in-islam": {
+      "id": "female-education-in-islam",
+      "preferred": "female education in Islam",
+      "aliases": [
+        "female education in Islam"
+      ],
+      "count": 1
+    },
+    "education-support-for-afghan-women": {
+      "id": "education-support-for-afghan-women",
+      "preferred": "education support for Afghan women",
+      "aliases": [
+        "education support for Afghan women"
+      ],
+      "count": 1
+    },
+    "executive-leadership-accessibility": {
+      "id": "executive-leadership-accessibility",
+      "preferred": "executive leadership accessibility",
+      "aliases": [
+        "executive leadership accessibility"
+      ],
+      "count": 1
+    },
+    "holiday-greetings": {
+      "id": "holiday-greetings",
+      "preferred": "holiday greetings",
+      "aliases": [
+        "holiday greetings"
+      ],
+      "count": 1
+    },
+    "mindset-and-self-improvement": {
+      "id": "mindset-and-self-improvement",
+      "preferred": "mindset and self-improvement",
+      "aliases": [
+        "mindset and self-improvement"
+      ],
+      "count": 1
+    },
+    "ramadan": {
+      "id": "ramadan",
+      "preferred": "Ramadan",
+      "aliases": [
+        "Ramadan"
+      ],
+      "count": 1
+    },
+    "business-development-hiring": {
+      "id": "business-development-hiring",
+      "preferred": "business development hiring",
+      "aliases": [
+        "business development hiring"
+      ],
+      "count": 1
+    },
+    "martyrs-day-commemoration": {
+      "id": "martyrs-day-commemoration",
+      "preferred": "Martyrs' Day commemoration",
+      "aliases": [
+        "Martyrs' Day commemoration"
+      ],
+      "count": 1
+    },
+    "branch-opening": {
+      "id": "branch-opening",
+      "preferred": "branch opening",
+      "aliases": [
+        "branch opening"
+      ],
+      "count": 1
+    },
+    "marketing-campaign-launch": {
+      "id": "marketing-campaign-launch",
+      "preferred": "marketing campaign launch",
+      "aliases": [
+        "marketing campaign launch"
+      ],
+      "count": 1
+    },
+    "child-consumers": {
+      "id": "child-consumers",
+      "preferred": "child consumers",
+      "aliases": [
+        "child consumers"
+      ],
+      "count": 1
+    },
+    "year-end-reflection": {
+      "id": "year-end-reflection",
+      "preferred": "year-end reflection",
+      "aliases": [
+        "year-end reflection"
+      ],
+      "count": 1
+    },
+    "team-and-client-appreciation": {
+      "id": "team-and-client-appreciation",
+      "preferred": "team and client appreciation",
+      "aliases": [
+        "team and client appreciation"
+      ],
+      "count": 1
+    },
+    "ai-cold-email-outreach": {
+      "id": "ai-cold-email-outreach",
+      "preferred": "AI cold email outreach",
+      "aliases": [
+        "AI cold email outreach"
+      ],
+      "count": 1
+    },
+    "mysafe-rak": {
+      "id": "mysafe-rak",
+      "preferred": "MySafe RAK",
+      "aliases": [
+        "MySafe RAK"
+      ],
+      "count": 1
+    },
+    "safety-initiatives": {
+      "id": "safety-initiatives",
+      "preferred": "safety initiatives",
+      "aliases": [
+        "safety initiatives"
+      ],
+      "count": 1
+    },
+    "al-hamra-cooperation": {
+      "id": "al-hamra-cooperation",
+      "preferred": "Al Hamra cooperation",
+      "aliases": [
+        "Al Hamra cooperation"
+      ],
+      "count": 1
+    },
+    "peer-support-and-gratitude": {
+      "id": "peer-support-and-gratitude",
+      "preferred": "peer support and gratitude",
+      "aliases": [
+        "peer support and gratitude"
+      ],
+      "count": 1
+    },
+    "international-business-expansion": {
+      "id": "international-business-expansion",
+      "preferred": "international business expansion",
+      "aliases": [
+        "international business expansion"
+      ],
+      "count": 1
+    },
+    "series-a-fundraising": {
+      "id": "series-a-fundraising",
+      "preferred": "Series A fundraising",
+      "aliases": [
+        "Series A fundraising"
+      ],
+      "count": 1
+    },
+    "technical-supervisor-hiring": {
+      "id": "technical-supervisor-hiring",
+      "preferred": "technical supervisor hiring",
+      "aliases": [
+        "technical supervisor hiring"
+      ],
+      "count": 1
+    },
+    "secure-storage-facilities": {
+      "id": "secure-storage-facilities",
+      "preferred": "secure storage facilities",
+      "aliases": [
+        "secure storage facilities"
+      ],
+      "count": 1
+    },
+    "app-launch": {
+      "id": "app-launch",
+      "preferred": "app launch",
+      "aliases": [
+        "app launch"
+      ],
+      "count": 1
+    },
+    "safe-deposit-box-booking": {
+      "id": "safe-deposit-box-booking",
+      "preferred": "safe deposit box booking",
+      "aliases": [
+        "safe deposit box booking"
+      ],
+      "count": 1
+    },
+    "valuables-security": {
+      "id": "valuables-security",
+      "preferred": "valuables security",
+      "aliases": [
+        "valuables security"
+      ],
+      "count": 1
+    },
+    "secure-storage": {
+      "id": "secure-storage",
+      "preferred": "secure storage",
+      "aliases": [
+        "secure storage"
+      ],
+      "count": 1
+    },
+    "eid-al-etihad": {
+      "id": "eid-al-etihad",
+      "preferred": "Eid Al Etihad",
+      "aliases": [
+        "Eid Al Etihad"
+      ],
+      "count": 1
+    },
+    "overcoming-stage-fright": {
+      "id": "overcoming-stage-fright",
+      "preferred": "overcoming stage fright",
+      "aliases": [
+        "overcoming stage fright"
+      ],
+      "count": 1
+    },
+    "presentation-confidence": {
+      "id": "presentation-confidence",
+      "preferred": "presentation confidence",
+      "aliases": [
+        "presentation confidence"
+      ],
+      "count": 1
+    },
+    "identity-beyond-job-title": {
+      "id": "identity-beyond-job-title",
+      "preferred": "identity beyond job title",
+      "aliases": [
+        "identity beyond job title"
+      ],
+      "count": 1
+    },
+    "rapid-response": {
+      "id": "rapid-response",
+      "preferred": "rapid response",
+      "aliases": [
+        "rapid response"
+      ],
+      "count": 1
+    },
+    "taking-ownership": {
+      "id": "taking-ownership",
+      "preferred": "taking ownership",
+      "aliases": [
+        "taking ownership"
+      ],
+      "count": 1
+    },
+    "care-apology-model": {
+      "id": "care-apology-model",
+      "preferred": "CARE apology model",
+      "aliases": [
+        "CARE apology model"
+      ],
+      "count": 1
+    },
+    "transparency": {
+      "id": "transparency",
+      "preferred": "transparency",
+      "aliases": [
+        "transparency"
+      ],
+      "count": 1
+    },
+    "3-step-crisis-playbook": {
+      "id": "3-step-crisis-playbook",
+      "preferred": "3-step crisis playbook",
+      "aliases": [
+        "3-step crisis playbook"
+      ],
+      "count": 1
+    },
+    "finding-your-voice": {
+      "id": "finding-your-voice",
+      "preferred": "finding your voice",
+      "aliases": [
+        "finding your voice"
+      ],
+      "count": 1
+    },
+    "rebuilding-self-trust": {
+      "id": "rebuilding-self-trust",
+      "preferred": "rebuilding self-trust",
+      "aliases": [
+        "rebuilding self-trust"
+      ],
+      "count": 1
+    },
+    "self-criticism": {
+      "id": "self-criticism",
+      "preferred": "self-criticism",
+      "aliases": [
+        "self-criticism"
+      ],
+      "count": 1
+    },
+    "outgrowing-your-environment": {
+      "id": "outgrowing-your-environment",
+      "preferred": "outgrowing your environment",
+      "aliases": [
+        "outgrowing your environment"
+      ],
+      "count": 1
+    },
+    "belonging-and-cultural-values-in-the-uae": {
+      "id": "belonging-and-cultural-values-in-the-uae",
+      "preferred": "belonging and cultural values in the UAE",
+      "aliases": [
+        "belonging and cultural values in the UAE"
       ],
       "count": 1
     }

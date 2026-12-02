@@ -4,7 +4,7 @@ date: '2025-10-31T06:27:09.442Z'
 url: https://www.linkedin.com/posts/saschawinter_myinnerconfidence-publicspeaking-leadership-activity-7389910786657353729-rjvL
 likes: 22
 comments: 4
-videoUrl: https://dms.licdn.com/playlist/vid/dynamic/D5605AQGZRoyM6cFuBw/CeJxzMjWLyjexSI0q9zJxLdbVcULmB6LyXUzQ-BZo6h3R-J66AA5mGsU?e=1796803200&v=beta&t=8wIAncB-d9i5h0_GaSEjoUHS6zZXHifZKz__p9a_itY
+videoUrl: https://dms.licdn.com/playlist/vid/dynamic/D5605AQGZRoyM6cFuBw/CeJxzMjWLyjexSI0q9zJxLdbVcULmB6LyXUzQ-BZo6h3R-J66AA5mGsU?e=1796806800&v=beta&t=u3N_O_3gzAvNwNAKSl-vR3D26pHnN3n1QKWTFBN0JVI
 ---
 
 The fear of public speaking

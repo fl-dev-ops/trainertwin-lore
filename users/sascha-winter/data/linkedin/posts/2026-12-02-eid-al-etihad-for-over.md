@@ -2,7 +2,7 @@
 id: '7533750796966862848'
 date: '2026-12-02T04:36:00.318Z'
 url: https://www.linkedin.com/posts/saschawinter_uaenationalday-eidaletihad-uae55-activity-7533750796966862848-kUve
-likes: 7
+likes: 8
 comments: 0
 images_count: 1
 ---

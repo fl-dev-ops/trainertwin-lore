@@ -4,7 +4,7 @@ date: '2025-07-30T07:49:50.129Z'
 url: https://www.linkedin.com/posts/saschawinter_leadership-teamwork-peoplefirst-activity-7356229521785651200-TRUe
 likes: 25
 comments: 5
-videoUrl: https://dms.licdn.com/playlist/vid/dynamic/D4D05AQGFHJ-U6gGGGw/CeJxzMnGJykgMych18TBxddXVcULiuySj8l3R-C7paPKOaHxPXQBPhhwn?e=1796803200&v=beta&t=-jR9T_1N3x6awx1fYfX5fATY6bxFU436ckM6WvUgiv0
+videoUrl: https://dms.licdn.com/playlist/vid/dynamic/D4D05AQGFHJ-U6gGGGw/CeJxzMnGJykgMych18TBxddXVcULiuySj8l3R-C7paPKOaHxPXQBPhhwn?e=1796806800&v=beta&t=AGIJfmr4Q663eXKcGddpjgIEcb-8nGgotqnICrOaAXg
 ---
 
 Leadership Tip #243: Nod, smile, and pretend to listen.
